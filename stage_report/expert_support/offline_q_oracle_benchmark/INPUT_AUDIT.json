@@ -1,0 +1,317 @@
+{
+  "original_train": 40,
+  "original_validation": 10,
+  "original_evaluation": 50,
+  "new_screened": 50,
+  "new_collected": 50,
+  "new_successes": 24,
+  "new_failures": 26,
+  "oracle_development": 8,
+  "oracle_final": 4,
+  "split_intersection_count": 0,
+  "d_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "sft_checkpoint_directory_sha256": "b8ed39470704710071694ce1ca63c59c031f2ec0f3538ac93e6c70d8766487e9",
+  "full_checkpoint_rehashed": false,
+  "episodes": [
+    {
+      "scene_seed": 420000,
+      "success": true,
+      "query_count": 21,
+      "final_step": 203
+    },
+    {
+      "scene_seed": 420002,
+      "success": true,
+      "query_count": 21,
+      "final_step": 204
+    },
+    {
+      "scene_seed": 420003,
+      "success": true,
+      "query_count": 22,
+      "final_step": 217
+    },
+    {
+      "scene_seed": 420005,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420006,
+      "success": true,
+      "query_count": 23,
+      "final_step": 229
+    },
+    {
+      "scene_seed": 420007,
+      "success": true,
+      "query_count": 23,
+      "final_step": 228
+    },
+    {
+      "scene_seed": 420008,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420009,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420011,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420012,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420013,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420014,
+      "success": true,
+      "query_count": 24,
+      "final_step": 231
+    },
+    {
+      "scene_seed": 420015,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420016,
+      "success": true,
+      "query_count": 24,
+      "final_step": 234
+    },
+    {
+      "scene_seed": 420017,
+      "success": true,
+      "query_count": 33,
+      "final_step": 329
+    },
+    {
+      "scene_seed": 420019,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420020,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420021,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420025,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420026,
+      "success": true,
+      "query_count": 23,
+      "final_step": 221
+    },
+    {
+      "scene_seed": 420027,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420028,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420029,
+      "success": true,
+      "query_count": 39,
+      "final_step": 390
+    },
+    {
+      "scene_seed": 420030,
+      "success": true,
+      "query_count": 22,
+      "final_step": 212
+    },
+    {
+      "scene_seed": 420031,
+      "success": true,
+      "query_count": 25,
+      "final_step": 248
+    },
+    {
+      "scene_seed": 420032,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420033,
+      "success": true,
+      "query_count": 23,
+      "final_step": 221
+    },
+    {
+      "scene_seed": 420035,
+      "success": true,
+      "query_count": 24,
+      "final_step": 237
+    },
+    {
+      "scene_seed": 420036,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420038,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420041,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420042,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420043,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420044,
+      "success": true,
+      "query_count": 24,
+      "final_step": 231
+    },
+    {
+      "scene_seed": 420045,
+      "success": true,
+      "query_count": 23,
+      "final_step": 229
+    },
+    {
+      "scene_seed": 420046,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420047,
+      "success": true,
+      "query_count": 33,
+      "final_step": 321
+    },
+    {
+      "scene_seed": 420048,
+      "success": true,
+      "query_count": 22,
+      "final_step": 216
+    },
+    {
+      "scene_seed": 420051,
+      "success": true,
+      "query_count": 22,
+      "final_step": 212
+    },
+    {
+      "scene_seed": 420053,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420054,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420056,
+      "success": true,
+      "query_count": 23,
+      "final_step": 228
+    },
+    {
+      "scene_seed": 420057,
+      "success": true,
+      "query_count": 21,
+      "final_step": 209
+    },
+    {
+      "scene_seed": 420059,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420060,
+      "success": true,
+      "query_count": 22,
+      "final_step": 214
+    },
+    {
+      "scene_seed": 420061,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420063,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420065,
+      "success": false,
+      "query_count": 60,
+      "final_step": 600
+    },
+    {
+      "scene_seed": 420066,
+      "success": true,
+      "query_count": 23,
+      "final_step": 228
+    },
+    {
+      "scene_seed": 420067,
+      "success": true,
+      "query_count": 20,
+      "final_step": 200
+    }
+  ]
+}

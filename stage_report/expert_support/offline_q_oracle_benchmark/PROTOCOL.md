@@ -1,0 +1,41 @@
+# RESample offline Q and Oracle benchmark protocol
+
+Task: `place_dual_shoes`. Freeze the original H10 SFT checkpoint 4999, native Flow, the `failure_shoes_20261129` failure discriminator, ImageNet ResNet18 features, and original D50 normalization. All Q methods estimate the same query-level return, with reward `sigmoid(D(s_next))`, discount 0.9 per executed H10 chunk, and terminal return ending at actual task success or the 600-action limit. The actor and discriminator receive no updates.
+
+## Splits
+
+- D50: original 40 training and 10 validation scene IDs in `outputs/failure_shoes_20261129/place_dual_shoes/split.json`.
+- D100: original 40 training scenes plus 50 new native SFT scenes screened from seed 420000; the original 10 validation scenes stay fixed. All new success and failure rollouts are retained.
+- Oracle: 12 distinct scenes screened from seed 430000, fixed in `oracle12/anchor_plan.json` before their native SFT rollouts. Eight anchors are development, four are final. Historical scene seeds 100001 and 100002 are pilot cases only.
+
+## Training matrix
+
+SARSA, MC regression, 5-step TD, and IQL-style policy evaluation with τ=0.5 are each trained on D50 and D100 with seeds 1042, 2042, and 3042. The Q model is the original three-layer width-256 MLP with full H10×14 action input, 1536 visual features, 14 robot-state dimensions, and remaining-time scalar. AdamW learning rate and weight decay are 1e-4, batch size is 256, gradient clipping is 1.0, target EMA is 0.005 for bootstrapped methods, and updates stop at 10k. Checkpoints are 1k, 3k, 5k, and 10k. MC has no target network. IQL-style updates V once and Q once per iteration, without actor training.
+
+At τ=0.5, the expectile V objective has the same minimizer as ordinary squared error; the implementation uses MSE for V. This condition tests a separate state-value bootstrap, not the upper-expectile behavior of IQL at τ>0.5.
+
+Every method is scored against the same true Monte Carlo discounted returns on the fixed validation trajectories. Report query-weighted and episode-balanced MC MSE separately from training loss. Checkpoint selection uses validation MC MSE before Oracle final results are examined.
+
+## Oracle branches
+
+Each anchor uses 32 fixed candidate chunks and eight independent native SFT continuation seeds, paired across candidates. Before each branch, replay the archived action prefix and verify the anchor's RGB observation, 14-dimensional robot observation, rolling observation-history hash, full object poses and velocities, robot qpos/qvel, task step/stage, and remaining task budget. Any replay mismatch stops that branch. Execute one selected candidate chunk, then resume unmodified native SFT until task termination. The same branches yield Oracle Q-D (mean discounted discriminator return) and Oracle Q-F (empirical failure probability).
+
+The canonical Oracle protocol observes and updates the policy at every physical step through the anchor, so the archived observation-history hash is verified. After the selected candidate chunk begins, the simulator still executes every physical action, but RGB/state observation and `update_obs` occur only at the next action-query step. `Pi_05_RobotTwin.Model.update_obs` replaces its current observation window on each call; it does not accumulate intermediate frames. Reached query states and the terminal state are still observed for the frozen discriminator reward. Records from the previous full-step-observation protocol are preserved under `oracle_fullstep_archive_20261130/` and excluded from the canonical Oracle estimate.
+
+A repeated full-step run restored the same anchor and produced exactly the same first post-candidate physical state and RGB, yet its next native Flow action chunk differed by 0.001761 maximum absolute joint value and the eventual discounted return by 0.710. Repeated calls with identical explicit noise, and repeated native calls after resetting the seed within a single server process, returned identical actions. In a separate query-step-observation replay of scene 430004, candidate 0, stream 701001, the Ubuntu and TJU runs matched every action, every reward, and the final outcome exactly. This is one tuple, not a guarantee for all branches. The measurements are saved in `flow_replay_diagnostic.json` and `queryonly_reproducibility.json`.
+
+Run one branch process at a time per policy server. The current XPolicyLab WebSocket server holds one mutable policy model and observation window for all connections; concurrent branch clients would interleave resets and history updates. Parallel Oracle workers require separate isolated policy-server processes and independent GPU memory, followed by a replay-equivalence check before their results can be pooled.
+
+The interleaved Ubuntu/JG execution path uses streams 701001, 701003, 701005, 701007 on Ubuntu and 701002, 701004, 701006, 701008 on JG. This balances each independent four-stream noise half across machines. Both workers use the same canonical query-step-observation protocol. A cross-machine gate verifies checkpoint and code hashes, exact anchor restoration and first post-candidate physical state/RGB, plus fixed-noise candidate and first native chunk differences no larger than 0.005 joint units. The full trajectory and return are recorded but are not required to match exactly: the archived full-step protocol showed cross-run variation. This path is not activated until the comparison artifact exists and passes the gate.
+
+The JG cross-machine gate failed on scene 430004, candidate 0, stream 701001. The first native chunk differed from Ubuntu by 0.008806 maximum absolute joint value, while the anchor state and first post-candidate state/RGB matched exactly. An independent JG rerun reproduced all of its own actions, rewards, return, and outcome exactly. Thus the divergence is stable across these two JG runs, but its numerical cause has not been isolated. JG branch records are excluded from the canonical Oracle and the serial Ubuntu collector remains active. The evidence is in `jg_same_condition_check_v4.json` and `jg_repeat_diagnostic.json`. TJU had no spare GPU at the last resource check.
+
+A second isolated policy server on the local RTX 4090 was also tested to avoid cross-GPU differences. It ran out of device memory while restoring the frozen checkpoint, even with XLA preallocation disabled and memory fraction set to 0.30. It was stopped without collecting a branch; the original serial server continued. See `local_dual_memory_probe.json`.
+
+Streams 701001–701004 and 701005–701008 are independent noise halves. Analyze return variance, standard error, split-half ranking, and cross-half selection before interpreting Learned Q. Keep all uniform-success or uniform-failure anchors and flag them as saturated.
+
+The development Oracle is run and scored first. Candidate-level metrics are absolute MSE, within-anchor centered relative MSE, per-anchor Spearman, non-tied and statistically reliable pairwise accuracy, selection regret, and selection gain against uniform random. Relative MSE and Spearman are primary because same-anchor score offsets cannot change candidate selection. Freeze the model-selection rule before running the four final anchors. The final stage then tests the selected model, with no final-anchor hyperparameter tuning.
+
+For pairwise accuracy, Oracle ties with absolute mean-return difference at most 1e-9 are excluded. Learned-Q ties at most 1e-9 receive half credit and remain in the denominator. A pair is called reliable only when its absolute Oracle mean-return difference exceeds twice the standard error of the eight paired per-stream return differences. The same rule is used for every method and checkpoint. Exact argmax ties select the lowest candidate index.
+
+If the learned Q improves Oracle-relative value estimation and selection gain, run independent closed-loop Native SFT, Random K32, historical SARSA Max-Q, improved Max-Q, and improved Min-Q on the same 50–100 scenes. Report task success, discounted return, fixed-window mean reward, paired scene changes, failure modes, and scene-level 95% intervals. A negative Oracle result is reported as such; validation MSE alone is never treated as proof of active sampling benefit.
