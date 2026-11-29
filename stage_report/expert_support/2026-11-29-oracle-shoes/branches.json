@@ -1,0 +1,3577 @@
+{
+  "as_of": "2026-11-29T20:21:04+08:00",
+  "branches": [
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.354154759065611,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.0482373176952744,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8561050368602565,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5274368218692045,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2492405451480737,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.393271031529344,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.981181023095619,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.044349909557962,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.8437914053504711,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.635417150746738,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.188054365151579,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.9439858369613185,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.499760108124902,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.414738889348073,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.198379222454446,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4091436359942846,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2870682155865234,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.778386661218826,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9122278631002048,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.4615550107734854,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6289180166316672,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.12725849437332,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.483747001618596,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.1088584677667512,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3136339262169585,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.35617042047734,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8750019324662626,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.977708049949565,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3935175407483213,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.236823784541898,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.815556838579372,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701001,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6481978116994487,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.8827939934892075,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.40825690127108,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.609608283201048,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.7947207668502014,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3321676914055587,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6134989842651235,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.770095683509668,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.7187647027772435,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2460735080658885,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.56330319312125,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.291396842725743,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8115876701404376,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.637159104197565,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.91068871124562,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.400588411558477,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.1681830107563353,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.42689686950865,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.7701187668171157,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6697264635120748,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3466439793990133,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.321341256073051,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.3243461449140006,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7370164887773294,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7361043534789413,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.230326917812932,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.0215976337979784,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6427075237663122,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7907869749904277,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.2170990009059017,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.349997360817527,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.916838753933079,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701002,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.190137576582432,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.589522293592693,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7742173545293944,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2970017324774252,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.10808511016701,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5814758733062115,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.1223969657174906,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.447785107413977,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.2802503853378404,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.3472933357986412,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.7954352140599936,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 5.582015120591163,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.7691101724505953,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.7766562472788803,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.021777609882908,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.65619347559184,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.200170924720616,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.092441736839097,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.5192893156067093,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.172389862096859,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.4606985294072725,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.560393966426064,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.553342222382531,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.9535079671766618,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.0409529706870195,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9878049403299842,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9146866057969603,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.941345586889863,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.227789334649234,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3320273766915425,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4758764515647487,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.8936605140749825,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701003,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.1316423972557015,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.5486126049496276,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.727154889268216,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9105742310780083,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.433870269139498,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.8379126778226083,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.8768227293227553,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3762197168724017,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.7812257913877763,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.0213149315437553,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 5.458973157570409,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4887727293927915,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 1.9293696185633706,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.061832991397961,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4430121105047338,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.2250186145726305,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.349521712146716,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.067855287950902,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.006162252627048,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 4.187261052777492,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.9878037986617008,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.859352631658556,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2779807775266825,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8249576248399473,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5620792975156204,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.603674517036702,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.617038614230893,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3848074379445166,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.025016004723051,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.111431621024231,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 3.3030420345938087,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3289392181229536,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 701004,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7347787342335224,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801001,
+      "candidate": 3,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.139131916040817,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801001,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 5.552610211235704,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801001,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.2206177513389243,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801001,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.276383450609904,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801002,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.5358475473360778,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801002,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 1.9562801961729814,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801002,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.541024464184576,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801002,
+      "candidate": 24,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 1.8913708336909278,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801003,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 6.6302417141258205,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801003,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6676414006793214,
+      "methods": [
+        "learned",
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801003,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.09997737753461,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801004,
+      "candidate": 2,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.5714588931747198,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801004,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.5370170707520607,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801004,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.061478046105945,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801004,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.4445051689358825,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801005,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 5.340667352785278,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801005,
+      "candidate": 18,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.678514165178351,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801005,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 4.170915110729179,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801005,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.886006638213636,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801006,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.353018820579778,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801006,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.5195874063174966,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801006,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.4522693062988603,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801006,
+      "candidate": 30,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.008784789690823,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801007,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 5.7768171285476395,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801007,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 1.9074876838641504,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801007,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 1.6080059199606125,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801007,
+      "candidate": 23,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.920862433138997,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801008,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 4.330973378532917,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801008,
+      "candidate": 10,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6545609602839058,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801008,
+      "candidate": 21,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.7173134303495132,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100001,
+      "step": 50,
+      "stream": 801008,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6200951547927938,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8776715648325997,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5024003856084538,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8280616806358863,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8561911876828643,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.842470417153643,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.0788571586974047,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.898705897996079,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8564627064545993,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.84881604293032,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8561395570631041,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7683549299827703,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.67108956043035,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.753667641482707,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.79518767332186,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.830575553327777,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6419859054619974,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.49991333826125595,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7491388357588633,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.4839981658705946,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7950949626361457,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7764391196632383,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6391638152576365,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5858483077892642,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7428233617473032,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.99821114799126,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.870378901803202,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7942564025919134,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8664238189811813,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9244038672634716,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.875875114893543,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.600828994965833,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701001,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7722838062548143,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.326644721611007,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9846702243655026,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6873129908996934,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.841850505779453,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.9766693355902889,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.4407839091016541,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9490822393291154,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.9536873144448483,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.61738220081028,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5613803989183994,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 1.0839786133358356,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5365220630680034,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.3426627349280364,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5191096601975145,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6939841086732823,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4825464009871823,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7276489688858281,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.63095269831879,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2201816790742153,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.316700829912033,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9526989159303936,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5414172648298587,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.9799863288926045,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.255853587604453,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3207471572425193,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6890736029877838,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6825568198077316,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4762348205322637,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.469023339277527,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6337526388043644,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5199694003117665,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701002,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5123854572343951,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6791766931878082,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7683234713364477,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5528413461913884,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7976761937839572,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.674827635215162,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7153560499139284,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.698819125333934,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5673603170593028,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8813745834047824,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7071526950773799,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8470081034081767,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.41023024493904653,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7602451456314245,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.519299508505164,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7628662037485909,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9219081804298934,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.780072500370945,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.682862700972993,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.2786898725546363,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.502200004874752,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8274857511422669,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.4736196891671195,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7924118282261562,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.591001029648109,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.606491540630022,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5934659908376014,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8487424274241624,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.4952750189935866,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7253876926402097,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5439513215262206,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.9322242552954316,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701003,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.0526970811148297,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 0,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3025318833498196,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 1,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7843890883901707,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 2,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.3963759581000015,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 3,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6713931127561095,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 4,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8131436942055563,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 5,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8052930695455147,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 6,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8814681215044939,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 7,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.2598578883881926,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 8,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.4806041650399734,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 9,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5647222014765063,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 10,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.8234203193327474,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 11,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7008223905464472,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 12,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.4305189703020256,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 13,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5368998324286416,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 14,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5270085262848396,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 15,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6199313091362333,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 16,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.9229875379098189,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 17,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6363997580914527,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 18,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5879256369035821,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 19,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.7227744666398537,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 20,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6530580553660258,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 21,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.5873433042380902,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 22,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.7195607721501196,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 23,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.380642535918118,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 24,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.519411923402317,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 25,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.5626276053879735,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 26,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.8824108526189822,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 27,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.798264879816434,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 28,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6433849296476412,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 29,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.262471070309871,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 30,
+      "split": "discovery",
+      "failure": 1,
+      "discounted_return": 2.6699304967504776,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 701004,
+      "candidate": 31,
+      "split": "discovery",
+      "failure": 0,
+      "discounted_return": 0.6564577082059837,
+      "methods": [],
+      "included_in_paired_table": false
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801001,
+      "candidate": 7,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.49152788429111144,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801001,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.684489024410846,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801001,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.6091085501454874,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801001,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6266420766458816,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801002,
+      "candidate": 9,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.593630440844653,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801002,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.436887423009332,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801002,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.741579567062917,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801002,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.7049500407363477,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801003,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6874648058589923,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801003,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.7475560141047008,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801003,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.46026772295717333,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801003,
+      "candidate": 26,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.713032898836532,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801004,
+      "candidate": 6,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.5117277968557375,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801004,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.475537979544714,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801004,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.586771084689156,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801004,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.8258257305822916,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801005,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.689480155841428,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801005,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.955715755095421,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801005,
+      "candidate": 22,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 3.7978125279917725,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801005,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.8291196667713456,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801006,
+      "candidate": 2,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.49334745294733373,
+      "methods": [
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801006,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.8265607298175871,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801006,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6281154639067412,
+      "methods": [
+        "learned"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801006,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.4829179821603049,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801007,
+      "candidate": 19,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 0.48149356256647036,
+      "methods": [
+        "failure"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801007,
+      "candidate": 20,
+      "split": "verification",
+      "failure": 1,
+      "discounted_return": 2.6513310489301616,
+      "methods": [
+        "learned",
+        "random"
+      ],
+      "included_in_paired_table": true
+    },
+    {
+      "scene": 100002,
+      "step": 70,
+      "stream": 801007,
+      "candidate": 25,
+      "split": "verification",
+      "failure": 0,
+      "discounted_return": 1.1254173724893075,
+      "methods": [
+        "return"
+      ],
+      "included_in_paired_table": true
+    }
+  ]
+}

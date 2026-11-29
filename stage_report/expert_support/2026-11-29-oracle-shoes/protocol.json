@@ -1,0 +1,42 @@
+{
+  "task": "place_dual_shoes",
+  "anchors": [
+    [
+      100001,
+      5
+    ],
+    [
+      100002,
+      7
+    ]
+  ],
+  "discovery": [
+    701001,
+    701002,
+    701003,
+    701004
+  ],
+  "verification": [
+    801001,
+    801002,
+    801003,
+    801004,
+    801005,
+    801006,
+    801007,
+    801008,
+    801009,
+    801010,
+    801011,
+    801012
+  ],
+  "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/checkpoints/h10/tju_a800_eval_20261117/checkpoints/place_dual_shoes/full_h10_sft/4999",
+  "encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "q_sha256": "12a51deff5961e349b0af733f404127214c46ce65b0241fb02c733cfbdac905c",
+  "d_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "gamma": 0.9,
+  "K": 32,
+  "selection": "max empirical mean, seed-specific random tie order fixed independently of outcomes",
+  "random": "uniform index per state and held-out noise stream",
+  "continuation": "native SFT get_action with matched initial JAX key per continuation stream"
+}
