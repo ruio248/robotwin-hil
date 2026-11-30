@@ -1,0 +1,294 @@
+{
+  "mode": "dual local Ubuntu shared server",
+  "same_condition_check": null,
+  "local_multiplex_audit": {
+    "protocol": "one persistent Ubuntu policy server, query-step observations after exact anchor replay, independent per-branch JAX rng stream",
+    "same_server_exact_comparisons": [
+      {
+        "candidate": 0,
+        "reference": "serial_control",
+        "trial": "solo",
+        "exact_json": true,
+        "action_chunks": 60,
+        "rewards": 52,
+        "success": false,
+        "discounted_return": 1.1946321142160998
+      },
+      {
+        "candidate": 0,
+        "reference": "serial_control",
+        "trial": "concurrent_a",
+        "exact_json": true,
+        "action_chunks": 60,
+        "rewards": 52,
+        "success": false,
+        "discounted_return": 1.1946321142160998
+      },
+      {
+        "candidate": 0,
+        "reference": "serial_control",
+        "trial": "concurrent_b",
+        "exact_json": true,
+        "action_chunks": 60,
+        "rewards": 52,
+        "success": false,
+        "discounted_return": 1.1946321142160998
+      },
+      {
+        "candidate": 0,
+        "reference": "serial_control",
+        "trial": "different_a",
+        "exact_json": true,
+        "action_chunks": 60,
+        "rewards": 52,
+        "success": false,
+        "discounted_return": 1.1946321142160998
+      },
+      {
+        "candidate": 1,
+        "reference": "solo",
+        "trial": "different_b",
+        "exact_json": true,
+        "action_chunks": 60,
+        "rewards": 52,
+        "success": false,
+        "discounted_return": 1.723031940897025
+      },
+      {
+        "candidate": 0,
+        "reference": "serial_control",
+        "trial": "serial_repeat",
+        "exact_json": true,
+        "action_chunks": 60,
+        "rewards": 52,
+        "success": false,
+        "discounted_return": 1.1946321142160998
+      }
+    ],
+    "cross_server_restart_difference": {
+      "prefix_exact": true,
+      "first_post_candidate_exact": true,
+      "first_divergent_query": 9,
+      "max_abs_action_difference": 0.1030278131365776,
+      "return_difference": -0.26462157157756905
+    },
+    "original_records_archived": 84,
+    "old_records_merged": false
+  },
+  "jg_validation": {
+    "protocol": "same candidate, same continuation seed, frozen checkpoint and code; JG sends observations at query steps",
+    "same_checkpoint_hash_26_of_26": true,
+    "code_checks": [
+      {
+        "local": "outputs/offline_q_oracle_benchmark_20261130/oracle12/control/serve_fixed_noise.py",
+        "remote": "/ssd_data/resample_oracle_server_20261130/control/serve_fixed_noise.py",
+        "match": true,
+        "sha256": "071e0175eba7d6349f6c24e9fa1db361483dd71002660bcbb76958dcd7f5196b"
+      },
+      {
+        "local": "/hdd/robotwin-hil-enhanced-sampling/outputs/robotwin_hil_runtime/RoboTwin/XPolicyLab/policy/Pi_05_RobotTwin/model.py",
+        "remote": "/ssd_data/resample_oracle_server_20261130/XPolicyLab/policy/Pi_05_RobotTwin/model.py",
+        "match": true,
+        "sha256": "1509860963d0b6a41abdfbef4fc2b581cb31b3f671771b100875591955fa7221"
+      },
+      {
+        "local": "/hdd/robotwin-hil/RoboTwin/XPolicyLab/policy/Pi_05_RobotTwin/openpi/src/openpi/models/pi0.py",
+        "remote": "/ssd_data/resample_oracle_server_20261130/openpi_src/openpi/models/pi0.py",
+        "match": true,
+        "sha256": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342"
+      }
+    ],
+    "cases": [
+      {
+        "candidate": 0,
+        "same_prefix_hash": true,
+        "local_restoration": {
+          "object_pose_max_abs_error": 0.0,
+          "object_velocity_max_abs_error": 0.0,
+          "robot_qpos_max_abs_error": 0.0,
+          "robot_qvel_max_abs_error": 0.0
+        },
+        "jg_restoration": {
+          "object_pose_max_abs_error": 0.0,
+          "object_velocity_max_abs_error": 0.0,
+          "robot_qpos_max_abs_error": 0.0,
+          "robot_qvel_max_abs_error": 0.0
+        },
+        "first_post_rgb_equal": true,
+        "first_post_robot_state_max_error": 0.0,
+        "first_post_physics_max_error": 0.0,
+        "fixed_noise_anchor_pool_max_error": 0.0024671554565429688,
+        "first_native_chunk_max_error": 0.008805513381958008,
+        "same_action_shape": true,
+        "all_query_actions_max_error": 0.5509157478809357,
+        "local_success": false,
+        "jg_success": false,
+        "local_final_step": 600,
+        "jg_final_step": 600,
+        "local_return": 1.4592536857936689,
+        "jg_return": 2.0183971352276253,
+        "return_abs_error": 0.5591434494339564,
+        "accepted": false
+      }
+    ],
+    "accepted": false,
+    "tolerance_joint_max_abs": 0.005,
+    "rationale": "Local cross-process same-condition action gap was 0.001761 and return gap 0.710; exact long-horizon replay is not an acceptance condition. Each stream is assigned wholly to one server and both noise halves contain streams from both servers."
+  },
+  "jg_repeat_diagnostic": {
+    "case": {
+      "scene_seed": 430004,
+      "anchor_query": 8,
+      "candidate": 0,
+      "continuation_seed": 701001
+    },
+    "jg_repeat": {
+      "prefix_equal": true,
+      "first_post_rgb_equal": true,
+      "first_native_max_abs": 0.0,
+      "first_native_rms": 0.0,
+      "all_actions_exact": true,
+      "all_rewards_exact": true,
+      "return_abs": 0.0,
+      "success_equal": true,
+      "final_step_equal": true
+    },
+    "ubuntu_vs_jg": {
+      "prefix_equal": true,
+      "first_post_rgb_equal": true,
+      "first_native_max_abs": 0.008805513381958008,
+      "first_native_rms": 0.0018430518984492064,
+      "all_actions_exact": false,
+      "all_rewards_exact": false,
+      "return_abs": 0.5591434494339564,
+      "success_equal": true,
+      "final_step_equal": true
+    },
+    "original_gate": false,
+    "decision": "Keep canonical Oracle on Ubuntu. JG is bit-exact across independent reruns, but cross-GPU first native chunk differs by 0.0088055, above predeclared 0.005 gate; later actions and return diverge. Do not pool JG rollouts into canonical Oracle.",
+    "attribution": "The exact cause of cross-machine numerical difference is unproven; GPU architecture or backend kernel is plausible. Same checkpoint, source hashes, anchor state, RGB, and initial candidate chunk were verified."
+  },
+  "local_dual_memory_probe": {
+    "attempt": "second isolated local policy server on the same RTX 4090",
+    "port": 19334,
+    "xla_preallocate": false,
+    "xla_memory_fraction": 0.3,
+    "observed_gpu_memory_mib_before_failure": {
+      "first_policy": 8674,
+      "oracle_simulator": 5075,
+      "second_policy_partial_load": 7618
+    },
+    "failure": "jaxlib.xla_extension.XlaRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 2415919104 bytes during checkpoint restore",
+    "disposition": "Second service stopped; original Ubuntu serial collector remained active and continues to append canonical records. No branch was collected from the second service."
+  },
+  "tju_same_condition_check": {
+    "local_protocol": "full-step update_obs",
+    "tju_protocol": "query-step update_obs",
+    "same_checkpoint_hash_26_of_26": true,
+    "scene_seed": 430004,
+    "candidate": 0,
+    "continuation_seed": 701001,
+    "same_prefix_hash": true,
+    "anchor_restoration_local": {
+      "object_pose_max_abs_error": 0.0,
+      "object_velocity_max_abs_error": 0.0,
+      "robot_qpos_max_abs_error": 0.0,
+      "robot_qvel_max_abs_error": 0.0
+    },
+    "anchor_restoration_tju": {
+      "object_pose_max_abs_error": 0.0,
+      "object_velocity_max_abs_error": 0.0,
+      "robot_qpos_max_abs_error": 0.0,
+      "robot_qvel_max_abs_error": 0.0
+    },
+    "first_post_candidate_rgb_equal": true,
+    "first_post_candidate_robot_state_max_error": 0.0,
+    "first_post_candidate_physics_max_error": 0.0,
+    "fixed_noise_anchor_pool_max_error": 0.0013061612844467163,
+    "first_native_chunk_max_error": 0.0017610788345336914,
+    "max_abs_action_error": 0.13829004764556885,
+    "same_success": true,
+    "same_final_step": true,
+    "local_return": 1.6803153530408248,
+    "tju_return": 1.4592536857936689,
+    "return_abs_error": 0.22106166724715592,
+    "local_replay_first_native_chunk_max_error": 0.0017611384391784668,
+    "local_replay_return_abs_error": 0.7101688237921304,
+    "strict_trajectory_replay_equivalent": false,
+    "interpretation": "Initial condition and candidate are identical; same-noise cross-process numeric variation is comparable to local cross-process replay. Treat node as a separate continuation stream source, not an exact trajectory replay."
+  },
+  "tju_resource_audit": {
+    "checked_at": "2026-11-29T21:12:39.605834+00:00",
+    "gpu_index": 3,
+    "memory_used_mib": 4530,
+    "utilization_percent": 100,
+    "tju_policy_service_stopped": true,
+    "reason": "GPU 3 acquired other active workloads during validation; no longer idle",
+    "same_condition_record": "outputs/offline_q_oracle_benchmark_20261130/tju_same_condition_check.json"
+  },
+  "jg_simulator_shared_server_pilot": {
+    "status": "failed_gate",
+    "canonical_records_added": 0,
+    "scene_seed": 430004,
+    "query_index": 8,
+    "continuation_seed": 701001,
+    "candidate_index": 0,
+    "policy_server": "same persistent Ubuntu policy server, SSH reverse tunnel",
+    "simulator": "isolated JG RTX5090",
+    "observation_check": {
+      "rgb_max_abs_pixel": 159,
+      "rgb_mean_abs_pixel": 6.71711082175926,
+      "state_max_abs": 0.0,
+      "rgb_equal": false,
+      "state_equal": true
+    },
+    "cause": "JG reproduced robot state but RGB differed at archived anchor; svulkan2 OIDN reported unsupported CUDA device/invalid handle",
+    "disposition": "rejected; no JG simulator record merged into canonical Oracle",
+    "log": "jg_sim_shared_server_pilot.log"
+  },
+  "third_ubuntu_worker_attempt": {
+    "status": "failed_gate",
+    "canonical_records_added": 0,
+    "original_clients_resumed": true,
+    "attempted_scene_seed": 430009,
+    "query_index": 12,
+    "continuation_seed": 701004,
+    "candidate_batch": [
+      31,
+      30,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24
+    ],
+    "isolated_pilot_cases": 3,
+    "isolated_pilot_action_reward_return_exact": true,
+    "failure": "Three concurrent Ubuntu renderers produced OIDN errors and failed exact archived-anchor RGB restoration before candidate execution.",
+    "disposition": "Third worker disabled; canonical collection remains two local Ubuntu simulation clients with the persistent policy server.",
+    "log": "third_worker_reverse.log"
+  },
+  "tju_simulator_pilot": {
+    "time": "2026-11-30T09:46:58.689597+08:00",
+    "purpose": "strict same-condition remote-simulator replay before any TJU Oracle pooling",
+    "status": "failed_gate",
+    "task": "place_dual_shoes",
+    "scene_seed": 430004,
+    "anchor_query": 8,
+    "candidate": 0,
+    "continuation_seed": 701001,
+    "reason": "archived anchor observation mismatch at physical step 80; branch exited before candidate and before any record was written",
+    "canonical_records_added": 0,
+    "remote_pilot_records": 0,
+    "ubuntu_driver": "570.211.01",
+    "tju_driver": "535.183.01",
+    "python_environment_archive_sha256": "05d08155806d4020e1f0e405425b7f12df9baad76db973d786892d775415f0d5",
+    "remote_python_environment_archive_sha256": "05d08155806d4020e1f0e405425b7f12df9baad76db973d786892d775415f0d5",
+    "eval_script_sha256": "e80db4d5b21fd4eae2fc3f436e71182a92bfb86052928c87304352563526944f",
+    "remote_eval_script_sha256": "e80db4d5b21fd4eae2fc3f436e71182a92bfb86052928c87304352563526944f",
+    "local_log": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/tju_sim_pilot/remote_replay.log",
+    "strict_replay_pass": false,
+    "decision": "Exclude all TJU simulator outputs; continue canonical Ubuntu two-client collection"
+  }
+}

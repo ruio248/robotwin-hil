@@ -11,7 +11,7 @@
   "split_intersection_count": 0,
   "d_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
   "sft_checkpoint_directory_sha256": "b8ed39470704710071694ce1ca63c59c031f2ec0f3538ac93e6c70d8766487e9",
-  "full_checkpoint_rehashed": false,
+  "full_checkpoint_rehashed": true,
   "episodes": [
     {
       "scene_seed": 420000,

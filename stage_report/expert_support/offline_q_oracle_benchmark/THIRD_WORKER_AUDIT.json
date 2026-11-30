@@ -1,0 +1,23 @@
+{
+  "status": "failed_gate",
+  "canonical_records_added": 0,
+  "original_clients_resumed": true,
+  "attempted_scene_seed": 430009,
+  "query_index": 12,
+  "continuation_seed": 701004,
+  "candidate_batch": [
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24
+  ],
+  "isolated_pilot_cases": 3,
+  "isolated_pilot_action_reward_return_exact": true,
+  "failure": "Three concurrent Ubuntu renderers produced OIDN errors and failed exact archived-anchor RGB restoration before candidate execution.",
+  "disposition": "Third worker disabled; canonical collection remains two local Ubuntu simulation clients with the persistent policy server.",
+  "log": "third_worker_reverse.log"
+}

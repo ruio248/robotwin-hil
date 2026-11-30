@@ -1,0 +1,50 @@
+{
+  "status": "passed_isolated_pilot",
+  "cases": [
+    {
+      "scene_seed": 430004,
+      "stream": 701001,
+      "candidate": 0,
+      "success": false,
+      "action_arrays_exact": true,
+      "canonical_reward_arrays_exact": true,
+      "canonical_return_exact": true,
+      "canonical_outcome_exact": true,
+      "anchor_prefix_exact": true,
+      "restoration_max": 0.0,
+      "post_candidate_rgb_exact": true
+    },
+    {
+      "scene_seed": 430006,
+      "stream": 701005,
+      "candidate": 16,
+      "success": true,
+      "action_arrays_exact": true,
+      "canonical_reward_arrays_exact": true,
+      "canonical_return_exact": true,
+      "canonical_outcome_exact": true,
+      "anchor_prefix_exact": true,
+      "restoration_max": 0.0,
+      "post_candidate_rgb_exact": null
+    },
+    {
+      "scene_seed": 430005,
+      "stream": 701002,
+      "candidate": 7,
+      "success": false,
+      "action_arrays_exact": true,
+      "canonical_reward_arrays_exact": true,
+      "canonical_return_exact": true,
+      "canonical_outcome_exact": true,
+      "anchor_prefix_exact": true,
+      "restoration_max": 0.0,
+      "post_candidate_rgb_exact": null
+    }
+  ],
+  "canonical_records_added": 0,
+  "execution": "three concurrent Ubuntu simulation clients, one persistent Ubuntu policy server",
+  "change": "close completed simulation environment and clear GPU cache before unchanged full-batch visual reward scoring",
+  "note": "Pilot records isolated; canonical deployment requires disjoint branch assignment and post-run audit.",
+  "deployment_allowed": false,
+  "deployment_disposition": "Rejected: three simultaneous Ubuntu renderers caused archived anchor RGB mismatch before candidate execution."
+}

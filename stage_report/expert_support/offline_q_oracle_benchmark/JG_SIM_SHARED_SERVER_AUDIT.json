@@ -1,0 +1,20 @@
+{
+  "status": "failed_gate",
+  "canonical_records_added": 0,
+  "scene_seed": 430004,
+  "query_index": 8,
+  "continuation_seed": 701001,
+  "candidate_index": 0,
+  "policy_server": "same persistent Ubuntu policy server, SSH reverse tunnel",
+  "simulator": "isolated JG RTX5090",
+  "observation_check": {
+    "rgb_max_abs_pixel": 159,
+    "rgb_mean_abs_pixel": 6.71711082175926,
+    "state_max_abs": 0.0,
+    "rgb_equal": false,
+    "state_equal": true
+  },
+  "cause": "JG reproduced robot state but RGB differed at archived anchor; svulkan2 OIDN reported unsupported CUDA device/invalid handle",
+  "disposition": "rejected; no JG simulator record merged into canonical Oracle",
+  "log": "jg_sim_shared_server_pilot.log"
+}

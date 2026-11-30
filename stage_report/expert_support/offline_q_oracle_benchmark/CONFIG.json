@@ -1,0 +1,190 @@
+{
+  "task": "place_dual_shoes",
+  "horizon": 10,
+  "K": 32,
+  "gamma": 0.9,
+  "reward": "sigmoid(frozen failure D on reached query state)",
+  "seeds": [
+    1042,
+    2042,
+    3042
+  ],
+  "steps": [
+    1000,
+    3000,
+    5000,
+    10000
+  ],
+  "methods": [
+    "sarsa",
+    "mc",
+    "td5",
+    "iql"
+  ],
+  "sft_checkpoint": {
+    "root": "/hdd/robotwin-hil-worktrees/dagger-audit/checkpoints/h10/tju_a800_eval_20261117/checkpoints/place_dual_shoes/full_h10_sft/4999",
+    "sha256": "b8ed39470704710071694ce1ca63c59c031f2ec0f3538ac93e6c70d8766487e9",
+    "files": [
+      {
+        "path": "assets/place_dual_shoes_official50_h10_v30_20261117/norm_stats.json",
+        "sha256": "1c32c130c895115dcd4413a07c0aad4ce8098ae4f7d76ce3031ece9f96095409",
+        "size": 3379
+      },
+      {
+        "path": "params/_METADATA",
+        "sha256": "45c1bdc939ee0476d7756f1fb8ea785678c6901334337c0c633a2b4742c3ecb5",
+        "size": 23512
+      },
+      {
+        "path": "params/_sharding",
+        "sha256": "4349436f3db37d46112a110b7bb05a41187626fe82f98e6b171369b9f1c310a7",
+        "size": 13974
+      },
+      {
+        "path": "params/array_metadatas/process_0",
+        "sha256": "97756b936d81acae1b4b71791e1182f9e3bb5e178e4a8602601f9f00e9641b8f",
+        "size": 9100
+      },
+      {
+        "path": "params/d/85fdf4b31a4d4e606d7fd4d0898f4269",
+        "sha256": "7359c14acaeca58114a8c93a1d5b55856f0c3cba21c57516cdeb6b25c6ec9ac4",
+        "size": 2796
+      },
+      {
+        "path": "params/manifest.ocdbt",
+        "sha256": "39e10cf7f1c5406ea08eaaf7f99d9c3a19d2c394372f26dec3439604ffeedb32",
+        "size": 118
+      },
+      {
+        "path": "params/ocdbt.process_0/d/16e62cabc27ac6c9f6c7b0c7c8003ddc",
+        "sha256": "e446e6e69f753bd073b28de09bfc545d7a2434d6042324e09990db8b0c019b21",
+        "size": 35024703
+      },
+      {
+        "path": "params/ocdbt.process_0/d/184dc9313251de59bf57ac6b3ee02563",
+        "sha256": "2291c82a77115e1b38a94d245570ce162f40c50e1fafa3deaeb6c6f6ae1c499c",
+        "size": 219
+      },
+      {
+        "path": "params/ocdbt.process_0/d/274f6e4c90dc8ef9a8d920704cc9ae7f",
+        "sha256": "78f488f96fb397f33982a78088415057a1edc62f7a0d8428ced16db451a7d6e2",
+        "size": 6552969
+      },
+      {
+        "path": "params/ocdbt.process_0/d/2ab83bd5b2c711a4921ca60f32f51b8b",
+        "sha256": "92f2bba39e10c4b9e35210ca9af6b6d68c23d0d577c0593d9d35a0e39c7bd697",
+        "size": 1122034914
+      },
+      {
+        "path": "params/ocdbt.process_0/d/3a8835f231fd2ffcaf944f055be6174e",
+        "sha256": "57a24b619f855efe14311ddb42133b4e33dd836ff88193d74ef8a33b36041af5",
+        "size": 66474801
+      },
+      {
+        "path": "params/ocdbt.process_0/d/46655f6a69f66d0a89f8af3cd6982f69",
+        "sha256": "7377c726042426186a14f57d0d760d6a6cf7f5b2296e7e687acdda8423f8347d",
+        "size": 9648261
+      },
+      {
+        "path": "params/ocdbt.process_0/d/49623a44b61522970ea0c0a07543d3d3",
+        "sha256": "42257656949c2d100fb78f4fa22e018f3c35de8a710e4cc81935272947cb1b0b",
+        "size": 3620
+      },
+      {
+        "path": "params/ocdbt.process_0/d/4e08506fa02025f3a37b44098fe2b083",
+        "sha256": "32fc6a03b8db0e554722130c1f5fa6c5eeb225024a373eecb6a2a8eba2817cb5",
+        "size": 17474196
+      },
+      {
+        "path": "params/ocdbt.process_0/d/4ef19173e676be0834359182f21a8339",
+        "sha256": "094788951dd9fb91e1fdd2aa002998a6a01a00f0e5518927a5e2bca01d4f0d2a",
+        "size": 1148
+      },
+      {
+        "path": "params/ocdbt.process_0/d/56cb5e185f2ca32c1e4c64a83e5d7b95",
+        "sha256": "e816cca0c223263502d736bc778e81d000a436a87058bfa217fa76985ca78bba",
+        "size": 14263246
+      },
+      {
+        "path": "params/ocdbt.process_0/d/7db117732fcea01d8f85bc4f7e71f654",
+        "sha256": "45f03700b558869156b82540cae3fe536d18e69a75b812038668c05b058d050e",
+        "size": 1833499389
+      },
+      {
+        "path": "params/ocdbt.process_0/d/a8cff68200fd571b9c348a5635d82691",
+        "sha256": "2a26bbe555c34f95da7288d6273f1585cd6d52404e2720abfa60f31387ffd4f3",
+        "size": 2240194282
+      },
+      {
+        "path": "params/ocdbt.process_0/d/bd9fc6faa6be7485e15606d3a4eb43e1",
+        "sha256": "e1be5bca15de9655ad85155362cdd2c52cf9609ca1a122c8b827b94d028fa848",
+        "size": 977405652
+      },
+      {
+        "path": "params/ocdbt.process_0/d/befc954e004d5b6ab2b04d339e8e4b2c",
+        "sha256": "28814d150e3d2539ab1729f441db5532cb4cf15c97dc88e31ee557bc47cbe6ad",
+        "size": 441046281
+      },
+      {
+        "path": "params/ocdbt.process_0/d/c4b8f5539ca05f6cb2af2eb12738604f",
+        "sha256": "ac89f8dbdc8d27fbd04f2e4d7e1f8709c91744e41138b6295732b83939be082f",
+        "size": 199492454
+      },
+      {
+        "path": "params/ocdbt.process_0/d/d3f270f0322c56568e86d593d965738f",
+        "sha256": "f40abd729f870225bcc170a4bb052c2011738dd88e5c5d522ff1c74a8d02283a",
+        "size": 3217937827
+      },
+      {
+        "path": "params/ocdbt.process_0/d/e316c9a47cd9cfe84140ed02adb1478c",
+        "sha256": "462f615f76e3670fec442162aec07ea7da90e9b8d1770e68eae9f43bc2d5933b",
+        "size": 5484
+      },
+      {
+        "path": "params/ocdbt.process_0/d/f6df4d9fa930ac0a748e175175296e2d",
+        "sha256": "bff5c5b56270519718bbf42b6f58d88eb195eadcf4c4ff60b0238c1667511836",
+        "size": 17473991
+      },
+      {
+        "path": "params/ocdbt.process_0/d/f816eb67de3dd6331ae830ac21ab0723",
+        "sha256": "cf7a91d8791c6b033fe1aac1cdeb839a0af211b19a6986b5795dcffae032ebbf",
+        "size": 2240198532
+      },
+      {
+        "path": "params/ocdbt.process_0/manifest.ocdbt",
+        "sha256": "a7578d6b69e92b18d1c5f1aeed7f39c12524b91391951b6cc074bfc6f39834bb",
+        "size": 133
+      }
+    ]
+  },
+  "q_training": {
+    "batch_size": 256,
+    "total_updates": 10000,
+    "checkpoint_steps": [
+      1000,
+      3000,
+      5000,
+      10000
+    ],
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "target_ema": 0.005,
+    "td5_horizon": 5,
+    "iql_expectile": 0.5,
+    "network": "three 256-wide Linear-LayerNorm-SiLU blocks plus scalar head",
+    "action_input": "full H10 x 14 chunk",
+    "normalization": "frozen discriminator checkpoint normalization"
+  },
+  "train_transitions": {
+    "50": 1721,
+    "100": 3861
+  },
+  "mean_reuses_at_10000_updates": {
+    "50": 1487.5072632190586,
+    "100": 663.040663040663
+  },
+  "discriminator_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+}
