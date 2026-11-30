@@ -1,0 +1,185 @@
+{
+  "task": "place_dual_shoes",
+  "training_episodes": 90,
+  "validation_episodes": 10,
+  "candidates_per_anchor": 32,
+  "continuations_per_candidate": 8,
+  "development_anchors": 8,
+  "final_anchors": 4,
+  "rows": [
+    {
+      "label": "Adv MC, same-data V",
+      "variant": "same_data_value",
+      "method": "mc",
+      "development": {
+        "key": "mc/seed3042/step5000",
+        "relative_mse": 0.294817227977346,
+        "action_r2": 0.0002953024825658179,
+        "spearman": 0.1258254982118588,
+        "q_f_spearman": 0.030512063715297216,
+        "q_f_pearson": 0.061795235393627836,
+        "failure_selection_gain": 0.1279296875,
+        "return_selection_gain": 0.2193719563583245,
+        "absolute_mse": 2.284220951492242,
+        "validation_mc_mse": 4.11202335357666,
+        "q_f_valid_anchors": 7
+      },
+      "final": {
+        "key": "mc/seed3042/step5000",
+        "relative_mse": 0.10145716460344156,
+        "action_r2": -0.00025686122882873086,
+        "spearman": -0.06387463343108506,
+        "q_f_spearman": -0.08054752488839802,
+        "q_f_pearson": -0.065074582902972,
+        "failure_selection_gain": -0.080078125,
+        "return_selection_gain": -0.13977797391273572,
+        "absolute_mse": 0.8879995980290052,
+        "validation_mc_mse": 4.11202335357666,
+        "q_f_valid_anchors": 2
+      }
+    },
+    {
+      "label": "Adv TD, same-data V",
+      "variant": "same_data_value",
+      "method": "td",
+      "development": {
+        "key": "td/seed3042/step1000",
+        "relative_mse": 0.2947018113691742,
+        "action_r2": 0.0006866721665985676,
+        "spearman": 0.021442030471597,
+        "q_f_spearman": -0.09616554017279204,
+        "q_f_pearson": -0.04177942216375358,
+        "failure_selection_gain": 0.0185546875,
+        "return_selection_gain": 0.20138554597484357,
+        "absolute_mse": 2.2957892436890095,
+        "validation_mc_mse": 4.1327056884765625,
+        "q_f_valid_anchors": 7
+      },
+      "final": {
+        "key": "td/seed3042/step1000",
+        "relative_mse": 0.101507816515069,
+        "action_r2": -0.0007562337703119759,
+        "spearman": -0.19809736479269252,
+        "q_f_spearman": -0.22074890544231346,
+        "q_f_pearson": -0.24514283681317964,
+        "failure_selection_gain": -0.080078125,
+        "return_selection_gain": -0.21730405016501197,
+        "absolute_mse": 0.9559010631395877,
+        "validation_mc_mse": 4.1327056884765625,
+        "q_f_valid_anchors": 2
+      }
+    },
+    {
+      "label": "Adv MC, OOF V",
+      "variant": "episode_oof_value",
+      "method": "mc",
+      "development": {
+        "key": "mc/seed3042/step1000",
+        "relative_mse": 0.29246134986259964,
+        "action_r2": 0.008283921174385811,
+        "spearman": 0.0691440615835777,
+        "q_f_spearman": -0.040451218364676925,
+        "q_f_pearson": -0.015197678173345294,
+        "failure_selection_gain": 0.0498046875,
+        "return_selection_gain": 0.1308870535799649,
+        "absolute_mse": 10.193170725282744,
+        "validation_mc_mse": 6.783066272735596,
+        "q_f_valid_anchors": 7
+      },
+      "final": {
+        "key": "mc/seed3042/step1000",
+        "relative_mse": 0.10019581357860885,
+        "action_r2": 0.012178682598345647,
+        "spearman": 0.18245967741935482,
+        "q_f_spearman": -0.010162865036974972,
+        "q_f_pearson": 0.05940029355795415,
+        "failure_selection_gain": 0.076171875,
+        "return_selection_gain": 0.10904286531218965,
+        "absolute_mse": 4.1831166275281255,
+        "validation_mc_mse": 6.783066272735596,
+        "q_f_valid_anchors": 2
+      }
+    },
+    {
+      "label": "Adv TD, OOF V",
+      "variant": "episode_oof_value",
+      "method": "td",
+      "development": {
+        "key": "td/seed2042/step1000",
+        "relative_mse": 0.29305915517820436,
+        "action_r2": 0.006256804963060469,
+        "spearman": -0.002245234604105556,
+        "q_f_spearman": -0.032959622532634715,
+        "q_f_pearson": 0.034965256504275656,
+        "failure_selection_gain": 0.0810546875,
+        "return_selection_gain": 0.12256215400931816,
+        "absolute_mse": 1.5706368340893553,
+        "validation_mc_mse": 4.232358455657959,
+        "q_f_valid_anchors": 7
+      },
+      "final": {
+        "key": "td/seed2042/step1000",
+        "relative_mse": 0.10100850180799006,
+        "action_r2": 0.004166464036396089,
+        "spearman": 0.009164222873900292,
+        "q_f_spearman": -0.3208660299871467,
+        "q_f_pearson": -0.3193808504085151,
+        "failure_selection_gain": -0.048828125,
+        "return_selection_gain": -0.003955814963689852,
+        "absolute_mse": 1.5652576675858976,
+        "validation_mc_mse": 4.232358455657959,
+        "q_f_valid_anchors": 2
+      }
+    },
+    {
+      "label": "Original MC Q",
+      "variant": "reference",
+      "method": "q",
+      "key": "mc/D100/seed2042/step5000",
+      "development": {
+        "relative_mse": 0.29418112704490246,
+        "absolute_mse": 2.2472178380527126,
+        "action_r2": 0.00245227646479107,
+        "spearman": 0.0882514662756598,
+        "q_f_spearman": 0.004990654794864332,
+        "q_f_valid_anchors": 7,
+        "failure_selection_gain": 0.0810546875
+      },
+      "final": {
+        "relative_mse": 0.09871957096696092,
+        "absolute_mse": 0.7650603870651552,
+        "action_r2": 0.02673282282994749,
+        "spearman": 0.28372434017595305,
+        "q_f_spearman": 0.05227587094117861,
+        "q_f_valid_anchors": 2,
+        "failure_selection_gain": 0.076171875
+      }
+    },
+    {
+      "label": "Historical SARSA Q",
+      "variant": "reference",
+      "method": "q",
+      "key": "historical_sarsa/step3000",
+      "development": {
+        "relative_mse": 0.29638010748594534,
+        "absolute_mse": 1.9738176882876386,
+        "action_r2": -0.005004313137321192,
+        "spearman": -0.06346224340175953,
+        "q_f_spearman": -0.098435406376887,
+        "q_f_valid_anchors": 7,
+        "failure_selection_gain": 0.0498046875
+      },
+      "final": {
+        "relative_mse": 0.10165613280045957,
+        "absolute_mse": 0.9211005697730295,
+        "action_r2": -0.002218470396712302,
+        "spearman": -0.15643328445747798,
+        "q_f_spearman": -0.15631556467052754,
+        "q_f_valid_anchors": 2,
+        "failure_selection_gain": 0.076171875
+      }
+    }
+  ],
+  "disclosure": "Retrospective final comparison: four final anchor records were inspected for shapes before Advantage model lock; no trained Advantage model was scored on them until after the development lock. Existing benchmark final results were already available.",
+  "caveat": "Two of four final anchors have constant empirical failure probability; their Q-F correlations are undefined."
+}

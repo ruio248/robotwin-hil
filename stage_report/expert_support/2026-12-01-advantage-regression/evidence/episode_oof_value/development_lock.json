@@ -1,0 +1,29 @@
+{
+  "variant": "five_fold_episode_oof_value",
+  "rule": "step by three-seed mean development relative Q-D MSE; seed by lowest development relative Q-D MSE at step; ties choose smaller step/seed",
+  "selected": {
+    "mc": {
+      "method": "mc",
+      "seed": 3042,
+      "step": 1000
+    },
+    "td": {
+      "method": "td",
+      "seed": 2042,
+      "step": 1000
+    }
+  },
+  "development_evaluation_sha256": "77b2d28dc3002b2762376a0a8a2f4683fe8ac87a1ec5bc822ab273c79b7a35c8",
+  "development_source_manifest_sha256": "3599e68a8a6f1a253c43f7c9a75d2b9df5bed556eed67b9da8ae88b7e7467e68",
+  "selected_checkpoint_sha256": {
+    "mc": {
+      "value": "d4e02b9cc846b52529330a8243c2e66676e731f51b2c85cd1de6f3eb1c87dc4d",
+      "advantage": "b591779c4adebec7d01943b98be9a95adc40e753bc217e15eb0c13c6d4b16c11"
+    },
+    "td": {
+      "value": "8d62ad78650a5b92fa95587c73f0ab123126d34dfa6acf35bb17616bf73a7ddf",
+      "advantage": "f422db71731e3c1ac6b93c8c52186c92035848a78912e6081558f31f517cb672"
+    }
+  },
+  "disclosure": "All four final Oracle anchor records were inspected for shapes and zero-score diagnostics before advantage lock; no trained advantage model was scored. Final comparison is retrospective."
+}
