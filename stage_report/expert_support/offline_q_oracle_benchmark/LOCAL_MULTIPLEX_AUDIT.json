@@ -1,0 +1,74 @@
+{
+  "protocol": "one persistent Ubuntu policy server, query-step observations after exact anchor replay, independent per-branch JAX rng stream",
+  "same_server_exact_comparisons": [
+    {
+      "candidate": 0,
+      "reference": "serial_control",
+      "trial": "solo",
+      "exact_json": true,
+      "action_chunks": 60,
+      "rewards": 52,
+      "success": false,
+      "discounted_return": 1.1946321142160998
+    },
+    {
+      "candidate": 0,
+      "reference": "serial_control",
+      "trial": "concurrent_a",
+      "exact_json": true,
+      "action_chunks": 60,
+      "rewards": 52,
+      "success": false,
+      "discounted_return": 1.1946321142160998
+    },
+    {
+      "candidate": 0,
+      "reference": "serial_control",
+      "trial": "concurrent_b",
+      "exact_json": true,
+      "action_chunks": 60,
+      "rewards": 52,
+      "success": false,
+      "discounted_return": 1.1946321142160998
+    },
+    {
+      "candidate": 0,
+      "reference": "serial_control",
+      "trial": "different_a",
+      "exact_json": true,
+      "action_chunks": 60,
+      "rewards": 52,
+      "success": false,
+      "discounted_return": 1.1946321142160998
+    },
+    {
+      "candidate": 1,
+      "reference": "solo",
+      "trial": "different_b",
+      "exact_json": true,
+      "action_chunks": 60,
+      "rewards": 52,
+      "success": false,
+      "discounted_return": 1.723031940897025
+    },
+    {
+      "candidate": 0,
+      "reference": "serial_control",
+      "trial": "serial_repeat",
+      "exact_json": true,
+      "action_chunks": 60,
+      "rewards": 52,
+      "success": false,
+      "discounted_return": 1.1946321142160998
+    }
+  ],
+  "cross_server_restart_difference": {
+    "prefix_exact": true,
+    "first_post_candidate_exact": true,
+    "first_divergent_query": 9,
+    "max_abs_action_difference": 0.1030278131365776,
+    "return_difference": -0.26462157157756905
+  },
+  "original_records_archived": 84,
+  "old_records_merged": false
+}

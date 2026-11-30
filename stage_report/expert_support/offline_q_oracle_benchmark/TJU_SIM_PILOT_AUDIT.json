@@ -1,0 +1,22 @@
+{
+  "time": "2026-11-30T09:46:58.689597+08:00",
+  "purpose": "strict same-condition remote-simulator replay before any TJU Oracle pooling",
+  "status": "failed_gate",
+  "task": "place_dual_shoes",
+  "scene_seed": 430004,
+  "anchor_query": 8,
+  "candidate": 0,
+  "continuation_seed": 701001,
+  "reason": "archived anchor observation mismatch at physical step 80; branch exited before candidate and before any record was written",
+  "canonical_records_added": 0,
+  "remote_pilot_records": 0,
+  "ubuntu_driver": "570.211.01",
+  "tju_driver": "535.183.01",
+  "python_environment_archive_sha256": "05d08155806d4020e1f0e405425b7f12df9baad76db973d786892d775415f0d5",
+  "remote_python_environment_archive_sha256": "05d08155806d4020e1f0e405425b7f12df9baad76db973d786892d775415f0d5",
+  "eval_script_sha256": "e80db4d5b21fd4eae2fc3f436e71182a92bfb86052928c87304352563526944f",
+  "remote_eval_script_sha256": "e80db4d5b21fd4eae2fc3f436e71182a92bfb86052928c87304352563526944f",
+  "local_log": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/tju_sim_pilot/remote_replay.log",
+  "strict_replay_pass": false,
+  "decision": "Exclude all TJU simulator outputs; continue canonical Ubuntu two-client collection"
+}

@@ -1,0 +1,125 @@
+{
+  "task": "place_dual_shoes",
+  "anchor_plan": [
+    {
+      "scene_seed": 430002,
+      "official_episode_index": 0,
+      "query_index": 0,
+      "planned_phase": "initial",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430003,
+      "official_episode_index": 1,
+      "query_index": 4,
+      "planned_phase": "early",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430004,
+      "official_episode_index": 2,
+      "query_index": 8,
+      "planned_phase": "middle",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430005,
+      "official_episode_index": 3,
+      "query_index": 12,
+      "planned_phase": "late",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430006,
+      "official_episode_index": 4,
+      "query_index": 0,
+      "planned_phase": "initial",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430007,
+      "official_episode_index": 5,
+      "query_index": 4,
+      "planned_phase": "early",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430008,
+      "official_episode_index": 6,
+      "query_index": 8,
+      "planned_phase": "middle",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430009,
+      "official_episode_index": 7,
+      "query_index": 12,
+      "planned_phase": "late",
+      "split": "development"
+    },
+    {
+      "scene_seed": 430010,
+      "official_episode_index": 8,
+      "query_index": 0,
+      "planned_phase": "initial",
+      "split": "final"
+    },
+    {
+      "scene_seed": 430012,
+      "official_episode_index": 9,
+      "query_index": 4,
+      "planned_phase": "early",
+      "split": "final"
+    },
+    {
+      "scene_seed": 430013,
+      "official_episode_index": 10,
+      "query_index": 8,
+      "planned_phase": "middle",
+      "split": "final"
+    },
+    {
+      "scene_seed": 430014,
+      "official_episode_index": 11,
+      "query_index": 12,
+      "planned_phase": "late",
+      "split": "final"
+    }
+  ],
+  "streams": [
+    701001,
+    701002,
+    701003,
+    701004,
+    701005,
+    701006,
+    701007,
+    701008
+  ],
+  "candidates": 32,
+  "repeats": 8,
+  "paired_noise_halves": [
+    [
+      701001,
+      701002,
+      701003,
+      701004
+    ],
+    [
+      701005,
+      701006,
+      701007,
+      701008
+    ]
+  ],
+  "candidate_noise_rule": "PCG64([20261127,scene_seed,query_index,candidate_index])",
+  "continuation": "frozen native SFT, same stream seed across candidates",
+  "observation_rule": "observe and update every physics step through anchor; after anchor, only at action-query steps; execute every physics action",
+  "reward": "sigmoid(frozen failure discriminator logit on each reached query state)",
+  "gamma": 0.9,
+  "d_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/checkpoints/h10/tju_a800_eval_20261117/checkpoints/place_dual_shoes/full_h10_sft/4999",
+  "checkpoint_directory_sha256": "b8ed39470704710071694ce1ca63c59c031f2ec0f3538ac93e6c70d8766487e9",
+  "replay_audit": "RGB, robot observation, rolling observation history, full object poses and velocities, robot qpos/qvel, task step/stage/limit"
+}

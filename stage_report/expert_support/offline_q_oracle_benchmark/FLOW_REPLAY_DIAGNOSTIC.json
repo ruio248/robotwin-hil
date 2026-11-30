@@ -1,0 +1,42 @@
+{
+  "protocol": "full physics step update_obs, same seed, same candidate and continuation stream",
+  "replay_pair": {
+    "scene_seed": 430004,
+    "candidate": 0,
+    "stream": 701001,
+    "prefix_hash_equal": true,
+    "anchor_restoration_a": {
+      "object_pose_max_abs_error": 0.0,
+      "object_velocity_max_abs_error": 0.0,
+      "robot_qpos_max_abs_error": 0.0,
+      "robot_qvel_max_abs_error": 0.0
+    },
+    "anchor_restoration_b": {
+      "object_pose_max_abs_error": 0.0,
+      "object_velocity_max_abs_error": 0.0,
+      "robot_qpos_max_abs_error": 0.0,
+      "robot_qvel_max_abs_error": 0.0
+    },
+    "first_post_candidate_rgb_equal": true,
+    "first_post_candidate_robot_state_max_error": 0.0,
+    "first_post_candidate_physics_max_errors": {
+      "object_pose": 0.0,
+      "object_velocity": 0.0,
+      "robot_qpos": 0.0,
+      "robot_qvel": 0.0
+    },
+    "first_native_chunk_max_error": 0.0017611384391784668,
+    "all_query_actions_max_error": 0.9077197909355164,
+    "discounted_return_abs_error": 0.7101688237921304,
+    "success_equal": true,
+    "final_step_equal": true
+  },
+  "within_server_repeat": {
+    "scene_seed": 430003,
+    "candidate": 0,
+    "stream": 701001,
+    "explicit_fixed_noise_action_max_error": 0.0,
+    "explicit_fixed_noise_action_max_error_second_run": 0.0,
+    "reset_native_seed_action_max_error": 0.0
+  }
+}

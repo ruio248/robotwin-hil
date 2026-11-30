@@ -1,0 +1,11 @@
+{
+  "time": "2026-11-30T06:40:27.842512+08:00",
+  "branch_records_present": 73,
+  "final_anchor_records_present": 0,
+  "development_model_scores_available": false,
+  "partial_observations": "Two single-stream K32 return vectors for one development anchor were inspected for collection integrity; no model scores or full eight-stream Oracle statistics were available.",
+  "amendment": "Closed-loop gate evaluates the actual locked seed instead of the three-seed cell mean. Cell means remain the basis for selecting the winning method/data cell.",
+  "previous_gate": "Cell-mean relative MSE and Spearman versus historical SARSA; cell-mean selection gain > 0.",
+  "revised_gate": "Locked-seed relative MSE and Spearman versus historical SARSA; locked-seed selection gain > 0.",
+  "reason": "The closed-loop rollout executes the locked seed, so the gate must assess that model."
+}

@@ -1,0 +1,22 @@
+{
+  "scene_seed": 430004,
+  "anchor_query": 8,
+  "candidate": 0,
+  "continuation_seed": 701001,
+  "protocol": "query-step observation and policy update after anchor; physics still executes every step",
+  "independent_runs": [
+    "Ubuntu local policy server",
+    "TJU remote policy server"
+  ],
+  "same_prefix_hash": true,
+  "anchor_restoration_exact": true,
+  "first_post_candidate_rgb_equal": true,
+  "first_post_candidate_physics_exact": true,
+  "query_action_arrays_exact": true,
+  "query_action_count": 60,
+  "reward_arrays_exact": true,
+  "success_equal": true,
+  "final_step_equal": true,
+  "discounted_return_exact": true,
+  "discounted_return": 1.4592536857936689
+}

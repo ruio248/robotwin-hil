@@ -1,0 +1,13 @@
+{
+  "attempt": "second isolated local policy server on the same RTX 4090",
+  "port": 19334,
+  "xla_preallocate": false,
+  "xla_memory_fraction": 0.3,
+  "observed_gpu_memory_mib_before_failure": {
+    "first_policy": 8674,
+    "oracle_simulator": 5075,
+    "second_policy_partial_load": 7618
+  },
+  "failure": "jaxlib.xla_extension.XlaRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 2415919104 bytes during checkpoint restore",
+  "disposition": "Second service stopped; original Ubuntu serial collector remained active and continues to append canonical records. No branch was collected from the second service."
+}

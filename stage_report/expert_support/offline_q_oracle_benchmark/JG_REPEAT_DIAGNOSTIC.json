@@ -1,0 +1,33 @@
+{
+  "case": {
+    "scene_seed": 430004,
+    "anchor_query": 8,
+    "candidate": 0,
+    "continuation_seed": 701001
+  },
+  "jg_repeat": {
+    "prefix_equal": true,
+    "first_post_rgb_equal": true,
+    "first_native_max_abs": 0.0,
+    "first_native_rms": 0.0,
+    "all_actions_exact": true,
+    "all_rewards_exact": true,
+    "return_abs": 0.0,
+    "success_equal": true,
+    "final_step_equal": true
+  },
+  "ubuntu_vs_jg": {
+    "prefix_equal": true,
+    "first_post_rgb_equal": true,
+    "first_native_max_abs": 0.008805513381958008,
+    "first_native_rms": 0.0018430518984492064,
+    "all_actions_exact": false,
+    "all_rewards_exact": false,
+    "return_abs": 0.5591434494339564,
+    "success_equal": true,
+    "final_step_equal": true
+  },
+  "original_gate": false,
+  "decision": "Keep canonical Oracle on Ubuntu. JG is bit-exact across independent reruns, but cross-GPU first native chunk differs by 0.0088055, above predeclared 0.005 gate; later actions and return diverge. Do not pool JG rollouts into canonical Oracle.",
+  "attribution": "The exact cause of cross-machine numerical difference is unproven; GPU architecture or backend kernel is plausible. Same checkpoint, source hashes, anchor state, RGB, and initial candidate chunk were verified."
+}
