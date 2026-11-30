@@ -1,0 +1,83 @@
+{
+  "stage": "development",
+  "original_evaluation_sha256": "8b190be81d3965ff1b9bdcd4c2ac96dc6e9cff5731113e17a745b4b6976739af",
+  "baseline_snapshot_sha256": "688aa129d583cec9ca91c34d7c2454dc6b91b69d3b09954139a4616a855f58b5",
+  "anchor_count": 8,
+  "checkpoint_count": 12,
+  "recomputed_with_sliding_evaluator": true,
+  "maximum_numeric_error": 0.0,
+  "models": {
+    "stride10/seed1042/step1000": {
+      "source_key": "sarsa/D100/seed1042/step1000",
+      "checkpoint_sha256": "80388f2fb35d885b8a72661701f1f18d9ae1f5ed5d8a6f89f146e6926547fe84",
+      "relative_mse": 0.2939696934525068,
+      "spearman": 0.0592008797653959
+    },
+    "stride10/seed1042/step10000": {
+      "source_key": "sarsa/D100/seed1042/step10000",
+      "checkpoint_sha256": "230a8dd59692d1fcc8ce20fdd1789eaa3f5230a079fd50400731f1e9944137fd",
+      "relative_mse": 0.29519178894914117,
+      "spearman": 0.06355388563049853
+    },
+    "stride10/seed1042/step3000": {
+      "source_key": "sarsa/D100/seed1042/step3000",
+      "checkpoint_sha256": "cc9cc7aa775ef861ea8a99f54d4aac72af3cc47a01907816febbc0ef982c1598",
+      "relative_mse": 0.29442978430913447,
+      "spearman": 0.0811033724340176
+    },
+    "stride10/seed1042/step5000": {
+      "source_key": "sarsa/D100/seed1042/step5000",
+      "checkpoint_sha256": "df81d5aca510f1544de32092343edcbaf493576fd2ebf2c91a14b0c5d1004b05",
+      "relative_mse": 0.2955178730121175,
+      "spearman": 0.026163856304985328
+    },
+    "stride10/seed2042/step1000": {
+      "source_key": "sarsa/D100/seed2042/step1000",
+      "checkpoint_sha256": "90f010d8477e4e29d03cedb9e0ebd74aab69ac2b5d32e9bf740119a6bc319fe8",
+      "relative_mse": 0.2944853853046724,
+      "spearman": 0.05613086510263928
+    },
+    "stride10/seed2042/step10000": {
+      "source_key": "sarsa/D100/seed2042/step10000",
+      "checkpoint_sha256": "b7f14b8a6656207bab4e4947840a3fc1b5795b9c08b224ce7e862d934fe27bc9",
+      "relative_mse": 0.295009219361527,
+      "spearman": 0.09234306809217502
+    },
+    "stride10/seed2042/step3000": {
+      "source_key": "sarsa/D100/seed2042/step3000",
+      "checkpoint_sha256": "a29857debc17e4a3f04ff9008444bfdcbf4d0becd4ef54ced6f9903868c86763",
+      "relative_mse": 0.2942725512210428,
+      "spearman": 0.03688599706744866
+    },
+    "stride10/seed2042/step5000": {
+      "source_key": "sarsa/D100/seed2042/step5000",
+      "checkpoint_sha256": "871aaedeae2243d3e53c8dbfcd5f17457eefcb915116fd990c21f1f30fb34d46",
+      "relative_mse": 0.2943000137071324,
+      "spearman": 0.055031158357771254
+    },
+    "stride10/seed3042/step1000": {
+      "source_key": "sarsa/D100/seed3042/step1000",
+      "checkpoint_sha256": "7ba617c4cf4dd7099741c69083a7acacf5aa4f8e2f5fe5204b6ed710808ed4e3",
+      "relative_mse": 0.293945984897835,
+      "spearman": 0.0706530211621793
+    },
+    "stride10/seed3042/step10000": {
+      "source_key": "sarsa/D100/seed3042/step10000",
+      "checkpoint_sha256": "78a40f5d7ea892225dc231ef7940406db64718993afc79d0a9026d52039b0003",
+      "relative_mse": 0.29542520148380735,
+      "spearman": -0.020873531364098204
+    },
+    "stride10/seed3042/step3000": {
+      "source_key": "sarsa/D100/seed3042/step3000",
+      "checkpoint_sha256": "a230fac46a069fdcc2dabf20c90693da7ee044f67a124ca4649dc59cafc6f789",
+      "relative_mse": 0.29567504422671415,
+      "spearman": -0.0786290322580645
+    },
+    "stride10/seed3042/step5000": {
+      "source_key": "sarsa/D100/seed3042/step5000",
+      "checkpoint_sha256": "005da0366b7a76dc658345e99340fa4d1d75dbf510fc822658c164ae2cd82eaa",
+      "relative_mse": 0.29584993190821335,
+      "spearman": -0.050128299120234594
+    }
+  }
+}

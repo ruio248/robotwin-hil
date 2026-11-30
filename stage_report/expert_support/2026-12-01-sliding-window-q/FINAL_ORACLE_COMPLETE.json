@@ -1,0 +1,29 @@
+{
+  "stage": "final",
+  "anchor_count": 4,
+  "selected_models": {
+    "stride10": "stride10/seed2042/step10000",
+    "stride2": "stride2/seed2042/step10000"
+  },
+  "final_results_sha256": "d6e57d547ef6887a84497d4d2c0e48ae78bd909a2cd60dc71f3c10da0eba3369",
+  "final_report_sha256": "ff89cab018941099cdad45eb09e2c713cd010f870a9619c1e08e193f62039445",
+  "figures": {
+    "relative_mse.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/relative_mse.png",
+      "sha256": "20edaadeed584bb63596f1f0c8634d12d3d31b058dcde94042000e462ef0d30d"
+    },
+    "spearman.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/spearman.png",
+      "sha256": "9db2ea9b735d2b6936c06befcfb3298a0e59a7fd9a822055d8b01c5a2f53b4bb"
+    },
+    "candidate_scatter.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/candidate_scatter.png",
+      "sha256": "c33322050cbc05673a88959a2ce594198dbbe954e5bc75a02790c0566928c13d"
+    },
+    "candidate_ranking.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/candidate_ranking.png",
+      "sha256": "b537cce511f409903fee727ca131b8f8e422c97f9c9f2224eb21c1a72d55fb3a"
+    }
+  },
+  "selection_basis": "development_only"
+}

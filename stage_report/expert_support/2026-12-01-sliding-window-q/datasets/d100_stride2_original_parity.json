@@ -1,0 +1,1642 @@
+{
+  "dataset_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "episodes": 90,
+  "original_rows": 3861,
+  "maximum": {
+    "feature": 0.0,
+    "state": 0.0,
+    "action": 0.0,
+    "time": 0.0,
+    "reward": 4.172325134277344e-07,
+    "mc_return": 4.76837158203125e-06,
+    "terminal": 0.0,
+    "next_feature": 0.0,
+    "next_state": 0.0,
+    "next_action": 0.0,
+    "next_action_valid": 0.0,
+    "next_time": 0.0
+  },
+  "rows": [
+    {
+      "scene_seed": 410002,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.587935447692871e-09,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410018,
+      "transitions": 25,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 9.313225746154785e-09,
+        "mc_return": 2.9802322387695312e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410007,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410029,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410040,
+      "transitions": 25,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 7.82310962677002e-08,
+        "mc_return": 1.043081283569336e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410032,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410004,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 4.6566128730773926e-09,
+        "mc_return": 4.470348358154297e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410061,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.4901161193847656e-07,
+        "mc_return": 1.4901161193847656e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410025,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 4.470348358154297e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410016,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410053,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 7.450580596923828e-09,
+        "mc_return": 8.940696716308594e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410026,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410058,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410031,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410055,
+      "transitions": 28,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410006,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1175870895385742e-08,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410054,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.384185791015625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410060,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410015,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410047,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410027,
+      "transitions": 25,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 2.2351741790771484e-08,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410022,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410042,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410009,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410013,
+      "transitions": 21,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 1.4901161193847656e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410020,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410021,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.2351741790771484e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410034,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410048,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410010,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410051,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.9802322387695312e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410045,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 7.450580596923828e-09,
+        "mc_return": 4.470348358154297e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410044,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410005,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.9802322387695312e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410012,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410003,
+      "transitions": 42,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 2.384185791015625e-07,
+        "mc_return": 2.384185791015625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410030,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 2.9802322387695312e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410011,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410046,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 410041,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 7.450580596923828e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420000,
+      "transitions": 21,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.587935447692871e-09,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420002,
+      "transitions": 21,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.587935447692871e-09,
+        "mc_return": 1.4901161193847656e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420003,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 2.2351741790771484e-08,
+        "mc_return": 1.7881393432617188e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420005,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 4.470348358154297e-08,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420006,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1175870895385742e-08,
+        "mc_return": 2.384185791015625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420007,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 2.9802322387695312e-08,
+        "mc_return": 9.5367431640625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420008,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 1.430511474609375e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420009,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420011,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.7881393432617188e-07,
+        "mc_return": 1.430511474609375e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420012,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420013,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420014,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 4.76837158203125e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420015,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420016,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 7.450580596923828e-08,
+        "mc_return": 3.5762786865234375e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420017,
+      "transitions": 33,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 4.172325134277344e-07,
+        "mc_return": 9.5367431640625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420019,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 2.384185791015625e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420020,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420021,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 3.814697265625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420025,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420026,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 3.725290298461914e-08,
+        "mc_return": 1.430511474609375e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420027,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.384185791015625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420028,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.4901161193847656e-07,
+        "mc_return": 7.152557373046875e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420029,
+      "transitions": 39,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420030,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 3.3527612686157227e-08,
+        "mc_return": 2.384185791015625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420031,
+      "transitions": 25,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.587935447692871e-09,
+        "mc_return": 5.960464477539063e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420032,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 1.9073486328125e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420033,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 7.152557373046875e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420035,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 9.5367431640625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420036,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 1.9073486328125e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420038,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420041,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420042,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 1.9073486328125e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420043,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.384185791015625e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420044,
+      "transitions": 24,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 4.76837158203125e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420045,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.384185791015625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420046,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420047,
+      "transitions": 33,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.587935447692871e-09,
+        "mc_return": 1.1920928955078125e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420048,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 2.384185791015625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420051,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 1.1920928955078125e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420053,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 5.960464477539063e-08,
+        "mc_return": 4.76837158203125e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420054,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.341104507446289e-07,
+        "mc_return": 1.430511474609375e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420056,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 3.725290298461914e-08,
+        "mc_return": 4.76837158203125e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420057,
+      "transitions": 21,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.7881393432617188e-07,
+        "mc_return": 4.76837158203125e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420059,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420060,
+      "transitions": 22,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 0.0,
+        "mc_return": 1.9073486328125e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420061,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.4901161193847656e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420063,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.4901161193847656e-08,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420065,
+      "transitions": 60,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 1.1920928955078125e-07,
+        "mc_return": 2.86102294921875e-06,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420066,
+      "transitions": 23,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 2.0489096641540527e-08,
+        "mc_return": 8.940696716308594e-08,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    },
+    {
+      "scene_seed": 420067,
+      "transitions": 20,
+      "max_abs_error": {
+        "feature": 0.0,
+        "state": 0.0,
+        "action": 0.0,
+        "time": 0.0,
+        "reward": 3.3527612686157227e-08,
+        "mc_return": 2.384185791015625e-07,
+        "terminal": 0.0,
+        "next_feature": 0.0,
+        "next_state": 0.0,
+        "next_action": 0.0,
+        "next_action_valid": 0.0,
+        "next_time": 0.0
+      }
+    }
+  ],
+  "parity_passed": true
+}

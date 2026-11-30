@@ -1,0 +1,7 @@
+{
+  "replay_manifest_sha256": "9e1219c117bc2e28204608dd7f93f43a7d5e6e22d753d90fe0247c89ec040514",
+  "gate_sha256": "341953a53779d93faffc4aecfe34759d15c52853f0944746a8e707e33505afa2",
+  "verified_episodes": 90,
+  "source_audit_sha256": "5c12cb92bc595d4f7b625eed959e647b91e1e341eab49beeab954b5492a096ff",
+  "original_full_pose_velocity_directly_verified": false
+}

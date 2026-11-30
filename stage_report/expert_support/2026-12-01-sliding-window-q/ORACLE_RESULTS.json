@@ -1,0 +1,68 @@
+{
+  "stage": "development",
+  "anchor_count": 8,
+  "oracle_evaluation_sha256": "da849d2461378ebd46e93204f133d3246559641b416b750578fc9a24602000bc",
+  "baseline_verification_sha256": "9d952f537f3a2cba1fb16f5ec37f1936552c69e0193b2ccac31fcc71d9de9e7e",
+  "comparisons": [
+    {
+      "seed": 1042,
+      "stride10": {
+        "oracle_mse": 1.713619516522666,
+        "relative_mse": 0.29519178894914117,
+        "spearman": 0.06355388563049853,
+        "selection_gain": -0.026366512147138588,
+        "selection_regret": 0.9022643309013992,
+        "reliable_pair_accuracy": 0.5463105282383509
+      },
+      "stride2": {
+        "oracle_mse": 1.9478583651989654,
+        "relative_mse": 0.29577261515642594,
+        "spearman": -0.08692265395894427,
+        "selection_gain": -0.2687861146753952,
+        "selection_regret": 1.144683933429656,
+        "reliable_pair_accuracy": 0.43983868345582944
+      },
+      "relative_mse_change": 0.0005808262072847792
+    },
+    {
+      "seed": 2042,
+      "stride10": {
+        "oracle_mse": 2.1011555840668263,
+        "relative_mse": 0.295009219361527,
+        "spearman": 0.09234306809217502,
+        "selection_gain": 0.27793756954841764,
+        "selection_regret": 0.597960249205843,
+        "reliable_pair_accuracy": 0.615026786385485
+      },
+      "stride2": {
+        "oracle_mse": 4.104444326692497,
+        "relative_mse": 0.2951366444731891,
+        "spearman": -0.02107771260997066,
+        "selection_gain": 0.08523311805112363,
+        "selection_regret": 0.790664700703137,
+        "reliable_pair_accuracy": 0.5469747263976213
+      },
+      "relative_mse_change": 0.0001274251116620828
+    },
+    {
+      "seed": 3042,
+      "stride10": {
+        "oracle_mse": 1.054496617258908,
+        "relative_mse": 0.29542520148380735,
+        "spearman": -0.020873531364098204,
+        "selection_gain": -0.14262093324645708,
+        "selection_regret": 1.0185187520007177,
+        "reliable_pair_accuracy": 0.5487319231101396
+      },
+      "stride2": {
+        "oracle_mse": 2.2278995570749105,
+        "relative_mse": 0.29557869929278696,
+        "spearman": 0.016515872202187157,
+        "selection_gain": 0.0511730806056197,
+        "selection_regret": 0.824724738148641,
+        "reliable_pair_accuracy": 0.5416397502277728
+      },
+      "relative_mse_change": 0.00015349780897960796
+    }
+  ]
+}

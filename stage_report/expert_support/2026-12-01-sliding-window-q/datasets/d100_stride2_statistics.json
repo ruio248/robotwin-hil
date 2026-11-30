@@ -1,0 +1,751 @@
+{
+  "stride": 2,
+  "horizon": 10,
+  "episodes": 90,
+  "training_transitions": 18536,
+  "original_query_transitions": 3861,
+  "new_sliding_transitions": 14675,
+  "successes": 43,
+  "failures": 47,
+  "partial_original_rows": 36,
+  "phase_counts": {
+    "0": 3861,
+    "1": 0,
+    "2": 3676,
+    "3": 0,
+    "4": 3672,
+    "5": 0,
+    "6": 3665,
+    "7": 0,
+    "8": 3662,
+    "9": 0
+  },
+  "success_transitions": 4812,
+  "failure_transitions": 13724,
+  "average_sample_reuse_at_10k_updates": 138.10962451445835,
+  "processing_seconds": 17.340262055047788,
+  "dataset_path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/datasets/d100_stride2.npz",
+  "dataset_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "episode_stats": [
+    {
+      "scene_seed": 410002,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 80,
+      "partial_original_rows": 1,
+      "reward_mean": 0.04998644068837166
+    },
+    {
+      "scene_seed": 410018,
+      "success": true,
+      "original_rows": 25,
+      "extra_rows": 91,
+      "partial_original_rows": 1,
+      "reward_mean": 0.03199561685323715
+    },
+    {
+      "scene_seed": 410007,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.93975430727005
+    },
+    {
+      "scene_seed": 410029,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9629330635070801
+    },
+    {
+      "scene_seed": 410040,
+      "success": true,
+      "original_rows": 25,
+      "extra_rows": 88,
+      "partial_original_rows": 1,
+      "reward_mean": 0.04185992106795311
+    },
+    {
+      "scene_seed": 410032,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8785963654518127
+    },
+    {
+      "scene_seed": 410004,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 76,
+      "partial_original_rows": 1,
+      "reward_mean": 0.027777396142482758
+    },
+    {
+      "scene_seed": 410061,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 84,
+      "partial_original_rows": 1,
+      "reward_mean": 0.05736161023378372
+    },
+    {
+      "scene_seed": 410025,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 88,
+      "partial_original_rows": 1,
+      "reward_mean": 0.019038278609514236
+    },
+    {
+      "scene_seed": 410016,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8425821661949158
+    },
+    {
+      "scene_seed": 410053,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 81,
+      "partial_original_rows": 1,
+      "reward_mean": 0.06607412546873093
+    },
+    {
+      "scene_seed": 410026,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8221886157989502
+    },
+    {
+      "scene_seed": 410058,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9074044227600098
+    },
+    {
+      "scene_seed": 410031,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.928219199180603
+    },
+    {
+      "scene_seed": 410055,
+      "success": true,
+      "original_rows": 28,
+      "extra_rows": 104,
+      "partial_original_rows": 0,
+      "reward_mean": 0.0508635975420475
+    },
+    {
+      "scene_seed": 410006,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 87,
+      "partial_original_rows": 1,
+      "reward_mean": 0.025958554819226265
+    },
+    {
+      "scene_seed": 410054,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8784974217414856
+    },
+    {
+      "scene_seed": 410060,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.854316771030426
+    },
+    {
+      "scene_seed": 410015,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9141753911972046
+    },
+    {
+      "scene_seed": 410047,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8675920367240906
+    },
+    {
+      "scene_seed": 410027,
+      "success": true,
+      "original_rows": 25,
+      "extra_rows": 90,
+      "partial_original_rows": 1,
+      "reward_mean": 0.049240291118621826
+    },
+    {
+      "scene_seed": 410022,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8720123171806335
+    },
+    {
+      "scene_seed": 410042,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9720223546028137
+    },
+    {
+      "scene_seed": 410009,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9175097346305847
+    },
+    {
+      "scene_seed": 410013,
+      "success": true,
+      "original_rows": 21,
+      "extra_rows": 76,
+      "partial_original_rows": 1,
+      "reward_mean": 0.01563325896859169
+    },
+    {
+      "scene_seed": 410020,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8539729714393616
+    },
+    {
+      "scene_seed": 410021,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 80,
+      "partial_original_rows": 0,
+      "reward_mean": 0.021959248930215836
+    },
+    {
+      "scene_seed": 410034,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8651047348976135
+    },
+    {
+      "scene_seed": 410048,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.947162389755249
+    },
+    {
+      "scene_seed": 410010,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9644052386283875
+    },
+    {
+      "scene_seed": 410051,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 80,
+      "partial_original_rows": 0,
+      "reward_mean": 0.03110704943537712
+    },
+    {
+      "scene_seed": 410045,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 79,
+      "partial_original_rows": 1,
+      "reward_mean": 0.04414255917072296
+    },
+    {
+      "scene_seed": 410044,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 78,
+      "partial_original_rows": 1,
+      "reward_mean": 0.05294947326183319
+    },
+    {
+      "scene_seed": 410005,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 85,
+      "partial_original_rows": 1,
+      "reward_mean": 0.027066197246313095
+    },
+    {
+      "scene_seed": 410012,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9820835590362549
+    },
+    {
+      "scene_seed": 410003,
+      "success": true,
+      "original_rows": 42,
+      "extra_rows": 160,
+      "partial_original_rows": 0,
+      "reward_mean": 0.04829752445220947
+    },
+    {
+      "scene_seed": 410030,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 84,
+      "partial_original_rows": 1,
+      "reward_mean": 0.016046231612563133
+    },
+    {
+      "scene_seed": 410011,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.884406328201294
+    },
+    {
+      "scene_seed": 410046,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9078287482261658
+    },
+    {
+      "scene_seed": 410041,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 80,
+      "partial_original_rows": 0,
+      "reward_mean": 0.03739401325583458
+    },
+    {
+      "scene_seed": 420000,
+      "success": true,
+      "original_rows": 21,
+      "extra_rows": 73,
+      "partial_original_rows": 1,
+      "reward_mean": 0.04282810166478157
+    },
+    {
+      "scene_seed": 420002,
+      "success": true,
+      "original_rows": 21,
+      "extra_rows": 75,
+      "partial_original_rows": 1,
+      "reward_mean": 0.024458805099129677
+    },
+    {
+      "scene_seed": 420003,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 79,
+      "partial_original_rows": 1,
+      "reward_mean": 0.08172217756509781
+    },
+    {
+      "scene_seed": 420005,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.6143022775650024
+    },
+    {
+      "scene_seed": 420006,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 84,
+      "partial_original_rows": 1,
+      "reward_mean": 0.09463287889957428
+    },
+    {
+      "scene_seed": 420007,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 85,
+      "partial_original_rows": 1,
+      "reward_mean": 0.5022318363189697
+    },
+    {
+      "scene_seed": 420008,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.4185062646865845
+    },
+    {
+      "scene_seed": 420009,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9757734537124634
+    },
+    {
+      "scene_seed": 420011,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.41099825501441956
+    },
+    {
+      "scene_seed": 420012,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9036492109298706
+    },
+    {
+      "scene_seed": 420013,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8216366767883301
+    },
+    {
+      "scene_seed": 420014,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 84,
+      "partial_original_rows": 1,
+      "reward_mean": 0.23642152547836304
+    },
+    {
+      "scene_seed": 420015,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9168565273284912
+    },
+    {
+      "scene_seed": 420016,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 87,
+      "partial_original_rows": 1,
+      "reward_mean": 0.14492519199848175
+    },
+    {
+      "scene_seed": 420017,
+      "success": true,
+      "original_rows": 33,
+      "extra_rows": 124,
+      "partial_original_rows": 1,
+      "reward_mean": 0.5213755369186401
+    },
+    {
+      "scene_seed": 420019,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.825259268283844
+    },
+    {
+      "scene_seed": 420020,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9171504974365234
+    },
+    {
+      "scene_seed": 420021,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.7324244379997253
+    },
+    {
+      "scene_seed": 420025,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.725340723991394
+    },
+    {
+      "scene_seed": 420026,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 80,
+      "partial_original_rows": 1,
+      "reward_mean": 0.38236135244369507
+    },
+    {
+      "scene_seed": 420027,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.7096845507621765
+    },
+    {
+      "scene_seed": 420028,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.47408655285835266
+    },
+    {
+      "scene_seed": 420029,
+      "success": true,
+      "original_rows": 39,
+      "extra_rows": 148,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9555210471153259
+    },
+    {
+      "scene_seed": 420030,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 78,
+      "partial_original_rows": 1,
+      "reward_mean": 0.10843738913536072
+    },
+    {
+      "scene_seed": 420031,
+      "success": true,
+      "original_rows": 25,
+      "extra_rows": 93,
+      "partial_original_rows": 1,
+      "reward_mean": 0.04883381351828575
+    },
+    {
+      "scene_seed": 420032,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.35750165581703186
+    },
+    {
+      "scene_seed": 420033,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 80,
+      "partial_original_rows": 1,
+      "reward_mean": 0.46345704793930054
+    },
+    {
+      "scene_seed": 420035,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 87,
+      "partial_original_rows": 1,
+      "reward_mean": 0.5182609558105469
+    },
+    {
+      "scene_seed": 420036,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.39299389719963074
+    },
+    {
+      "scene_seed": 420038,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.7255895137786865
+    },
+    {
+      "scene_seed": 420041,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8539402484893799
+    },
+    {
+      "scene_seed": 420042,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8097326755523682
+    },
+    {
+      "scene_seed": 420043,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.44102686643600464
+    },
+    {
+      "scene_seed": 420044,
+      "success": true,
+      "original_rows": 24,
+      "extra_rows": 84,
+      "partial_original_rows": 1,
+      "reward_mean": 0.2525023818016052
+    },
+    {
+      "scene_seed": 420045,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 84,
+      "partial_original_rows": 1,
+      "reward_mean": 0.1992296576499939
+    },
+    {
+      "scene_seed": 420046,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8015432357788086
+    },
+    {
+      "scene_seed": 420047,
+      "success": true,
+      "original_rows": 33,
+      "extra_rows": 120,
+      "partial_original_rows": 1,
+      "reward_mean": 0.07731850445270538
+    },
+    {
+      "scene_seed": 420048,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 80,
+      "partial_original_rows": 1,
+      "reward_mean": 0.15456299483776093
+    },
+    {
+      "scene_seed": 420051,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 78,
+      "partial_original_rows": 1,
+      "reward_mean": 0.11641552299261093
+    },
+    {
+      "scene_seed": 420053,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9633944034576416
+    },
+    {
+      "scene_seed": 420054,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.3246619999408722
+    },
+    {
+      "scene_seed": 420056,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 85,
+      "partial_original_rows": 1,
+      "reward_mean": 0.2193441092967987
+    },
+    {
+      "scene_seed": 420057,
+      "success": true,
+      "original_rows": 21,
+      "extra_rows": 76,
+      "partial_original_rows": 1,
+      "reward_mean": 0.291711688041687
+    },
+    {
+      "scene_seed": 420059,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.8291382193565369
+    },
+    {
+      "scene_seed": 420060,
+      "success": true,
+      "original_rows": 22,
+      "extra_rows": 79,
+      "partial_original_rows": 1,
+      "reward_mean": 0.5622463226318359
+    },
+    {
+      "scene_seed": 420061,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.6549946069717407
+    },
+    {
+      "scene_seed": 420063,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.48793697357177734
+    },
+    {
+      "scene_seed": 420065,
+      "success": false,
+      "original_rows": 60,
+      "extra_rows": 232,
+      "partial_original_rows": 0,
+      "reward_mean": 0.9424952864646912
+    },
+    {
+      "scene_seed": 420066,
+      "success": true,
+      "original_rows": 23,
+      "extra_rows": 85,
+      "partial_original_rows": 1,
+      "reward_mean": 0.05872468277812004
+    },
+    {
+      "scene_seed": 420067,
+      "success": true,
+      "original_rows": 20,
+      "extra_rows": 72,
+      "partial_original_rows": 0,
+      "reward_mean": 0.16068243980407715
+    }
+  ]
+}

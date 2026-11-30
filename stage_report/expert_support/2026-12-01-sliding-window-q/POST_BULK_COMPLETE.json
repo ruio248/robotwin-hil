@@ -1,0 +1,10 @@
+{
+  "stage": "development_only",
+  "replayed_episodes": 90,
+  "dataset_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "training_complete_sha256": "7ad3a87f3dab6555243a46f183c80705e748230daee6a031b1965ca3c751813e",
+  "training_results_sha256": "8b4d7993ae164236bc1021344a637734a87e35ab4fd854d716d928ebe4ee797b",
+  "oracle_results_sha256": "791e2c84ef5e6e39a14bdb23e5ffba296c344c77596a4a32dc306f6875a7cfa7",
+  "phase_diagnostics_sha256": "781a8a0cc89a09ac9a97fa91a5ab5e5edbedd434452179517581d301476ebe74",
+  "final_anchors_accessed": false
+}

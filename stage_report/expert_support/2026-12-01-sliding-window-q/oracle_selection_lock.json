@@ -1,0 +1,8 @@
+{
+  "selection_basis": "development_only",
+  "objective": "minimum development relative Oracle Q MSE among 10k checkpoints; tie-break Spearman",
+  "baseline_model_key": "stride10/seed2042/step10000",
+  "sliding_model_key": "stride2/seed2042/step10000",
+  "development_evaluation": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/oracle_development_evaluation.json",
+  "development_evaluation_sha256": "da849d2461378ebd46e93204f133d3246559641b416b750578fc9a24602000bc"
+}

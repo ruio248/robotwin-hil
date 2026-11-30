@@ -1,0 +1,270 @@
+{
+  "stage": "final",
+  "selection_basis": "development_only",
+  "selected_models": {
+    "stride10": "stride10/seed2042/step10000",
+    "stride2": "stride2/seed2042/step10000"
+  },
+  "anchor_count": 4,
+  "continuations_per_candidate": 8,
+  "candidates_per_anchor": 32,
+  "summary": {
+    "oracle_mse": {
+      "stride10": 1.7266028687135169,
+      "stride2": 1.497165557984712,
+      "change": -0.2294373107288048
+    },
+    "relative_mse": {
+      "stride10": 0.09927392370657698,
+      "stride2": 0.09898075523401999,
+      "change": -0.00029316847255698997
+    },
+    "state_mean_mse": {
+      "stride10": 1.6273289450069397,
+      "stride2": 1.3981848027506922,
+      "change": -0.22914414225624746
+    },
+    "spearman": {
+      "stride10": 0.2350623167155425,
+      "stride2": 0.0844024926686217,
+      "change": -0.1506598240469208
+    },
+    "selection_gain": {
+      "stride10": 0.1639200094562988,
+      "stride2": 0.07562322809500066,
+      "change": -0.08829678136129815
+    },
+    "selection_regret": {
+      "stride10": 0.2511574236567471,
+      "stride2": 0.33945420501804524,
+      "change": 0.08829678136129815
+    },
+    "reliable_pair_accuracy": {
+      "stride10": 0.6992265373830653,
+      "stride2": 0.5094735303217417,
+      "change": -0.1897530070613236
+    },
+    "selected_failure_rate": {
+      "stride10": 0.84375,
+      "stride2": 0.84375,
+      "change": 0.0
+    }
+  },
+  "per_anchor": [
+    {
+      "scene_seed": 430010,
+      "query_index": 0,
+      "metrics": {
+        "mse": {
+          "stride10": 0.838738641217869,
+          "stride2": 0.6151629069947679,
+          "change": -0.22357573422310106
+        },
+        "relative_mse": {
+          "stride10": 0.015361278888544789,
+          "stride2": 0.015430022565893278,
+          "change": 6.874367734848938e-05
+        },
+        "spearman": {
+          "stride10": -0.18621700879765396,
+          "stride2": -0.020161290322580645,
+          "change": 0.1660557184750733
+        },
+        "selection_gain": {
+          "stride10": 0.03548053600890677,
+          "stride2": 0.1706233794045633,
+          "change": 0.13514284339565652
+        },
+        "selection_regret": {
+          "stride10": 0.13514284339565652,
+          "stride2": 0.0,
+          "change": -0.13514284339565652
+        },
+        "learned_q_range": {
+          "stride10": 0.020927906036376953,
+          "stride2": 0.07313990592956543,
+          "change": 0.05221199989318848
+        },
+        "oracle_q_range": {
+          "stride10": 0.4486231505231064,
+          "stride2": 0.4486231505231064,
+          "change": 0.0
+        }
+      },
+      "pairwise_accuracy": {
+        "stride10": 0.4375,
+        "stride2": 0.4879032258064516,
+        "change": 0.050403225806451624
+      }
+    },
+    {
+      "scene_seed": 430012,
+      "query_index": 4,
+      "metrics": {
+        "mse": {
+          "stride10": 4.393042656294284,
+          "stride2": 3.0535087404382266,
+          "change": -1.3395339158560575
+        },
+        "relative_mse": {
+          "stride10": 0.2808886129553309,
+          "stride2": 0.2773760491532613,
+          "change": -0.0035125638020696015
+        },
+        "spearman": {
+          "stride10": 0.5733137829912023,
+          "stride2": 0.5568181818181818,
+          "change": -0.016495601173020513
+        },
+        "selection_gain": {
+          "stride10": 0.4036170321351955,
+          "stride2": 0.4036170321351955,
+          "change": 0.0
+        },
+        "selection_regret": {
+          "stride10": 0.18842284437305956,
+          "stride2": 0.18842284437305956,
+          "change": 0.0
+        },
+        "learned_q_range": {
+          "stride10": 0.042537689208984375,
+          "stride2": 0.06649470329284668,
+          "change": 0.023957014083862305
+        },
+        "oracle_q_range": {
+          "stride10": 2.1606045613191163,
+          "stride2": 2.1606045613191163,
+          "change": 0.0
+        }
+      },
+      "pairwise_accuracy": {
+        "stride10": 0.6854838709677419,
+        "stride2": 0.6673387096774194,
+        "change": -0.01814516129032251
+      }
+    },
+    {
+      "scene_seed": 430013,
+      "query_index": 8,
+      "metrics": {
+        "mse": {
+          "stride10": 0.11163599732852686,
+          "stride2": 0.23379441061385142,
+          "change": 0.12215841328532456
+        },
+        "relative_mse": {
+          "stride10": 0.061971467939297434,
+          "stride2": 0.064559278250898,
+          "change": 0.0025878103116005607
+        },
+        "spearman": {
+          "stride10": 0.4450146627565982,
+          "stride2": -0.4270527859237536,
+          "change": -0.8720674486803518
+        },
+        "selection_gain": {
+          "stride10": 0.26618703353037354,
+          "stride2": -0.3412046108793909,
+          "change": -0.6073916444097645
+        },
+        "selection_regret": {
+          "stride10": 0.22486573456855652,
+          "stride2": 0.832257378978321,
+          "change": 0.6073916444097645
+        },
+        "learned_q_range": {
+          "stride10": 0.009774208068847656,
+          "stride2": 0.030060768127441406,
+          "change": 0.02028656005859375
+        },
+        "oracle_q_range": {
+          "stride10": 0.9838652953534401,
+          "stride2": 0.9838652953534401,
+          "change": 0.0
+        }
+      },
+      "pairwise_accuracy": {
+        "stride10": 0.6451612903225806,
+        "stride2": 0.3629032258064516,
+        "change": -0.282258064516129
+      }
+    },
+    {
+      "scene_seed": 430014,
+      "query_index": 12,
+      "metrics": {
+        "mse": {
+          "stride10": 1.562994180013387,
+          "stride2": 2.0861961738920023,
+          "change": 0.5232019938786152
+        },
+        "relative_mse": {
+          "stride10": 0.03887433504313482,
+          "stride2": 0.03855767096602741,
+          "change": -0.000316664077107405
+        },
+        "spearman": {
+          "stride10": 0.10813782991202345,
+          "stride2": 0.22800586510263926,
+          "change": 0.11986803519061581
+        },
+        "selection_gain": {
+          "stride10": -0.04960456384928058,
+          "stride2": 0.06945711171963476,
+          "change": 0.11906167556891534
+        },
+        "selection_regret": {
+          "stride10": 0.45619827228971577,
+          "stride2": 0.33713659672080043,
+          "change": -0.11906167556891534
+        },
+        "learned_q_range": {
+          "stride10": 0.056563377380371094,
+          "stride2": 0.030253887176513672,
+          "change": -0.026309490203857422
+        },
+        "oracle_q_range": {
+          "stride10": 0.7571235140678159,
+          "stride2": 0.7571235140678159,
+          "change": 0.0
+        }
+      },
+      "pairwise_accuracy": {
+        "stride10": 0.5282258064516129,
+        "stride2": 0.5685483870967742,
+        "change": 0.040322580645161366
+      }
+    }
+  ],
+  "provenance": {
+    "post_bulk_sha256": "9b00f8dd2236ea27ed389fb536a5f960cb94c1707080ad7306794b94b75611de",
+    "development_evaluation_sha256": "da849d2461378ebd46e93204f133d3246559641b416b750578fc9a24602000bc",
+    "selection_lock_sha256": "fc2f0218290bd56e5f28643f0b7854eb7393d58a88cc774e9daa635e1b6e057d",
+    "final_evaluation_sha256": "48bf5912fa5b157713381ce65ff23f529a2e8381cfcd507d349f06e1b32ea690",
+    "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+    "final_pool_sha256": {
+      "430010": "126354d8c26dc78df31916901ea9222e56a1e8461b6fa6da961653dc68b71720",
+      "430012": "0fab00aa41e9722231ca70d02674be5ab708f03b29c70301ae344633e7c8f82a",
+      "430013": "2210ee684a36800baa230425a3feb317b1c2e2d72d3de6ac415c385dc0cab992",
+      "430014": "57847cf8761839b787c0409c171973daeeebc30ab693dc486300e1cf2714d356"
+    }
+  },
+  "figures": {
+    "relative_mse.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/relative_mse.png",
+      "sha256": "20edaadeed584bb63596f1f0c8634d12d3d31b058dcde94042000e462ef0d30d"
+    },
+    "spearman.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/spearman.png",
+      "sha256": "9db2ea9b735d2b6936c06befcfb3298a0e59a7fd9a822055d8b01c5a2f53b4bb"
+    },
+    "candidate_scatter.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/candidate_scatter.png",
+      "sha256": "c33322050cbc05673a88959a2ce594198dbbe954e5bc75a02790c0566928c13d"
+    },
+    "candidate_ranking.png": {
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/final_figures/candidate_ranking.png",
+      "sha256": "b537cce511f409903fee727ca131b8f8e422c97f9c9f2224eb21c1a72d55fb3a"
+    }
+  }
+}

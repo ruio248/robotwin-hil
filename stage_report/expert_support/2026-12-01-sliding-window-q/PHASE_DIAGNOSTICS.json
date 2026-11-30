@@ -1,0 +1,68 @@
+{
+  "stage": "development_locked",
+  "model_key": "stride2/seed2042/step10000",
+  "selection_lock_sha256": "fc2f0218290bd56e5f28643f0b7854eb7393d58a88cc774e9daa635e1b6e057d",
+  "development_evaluation_sha256": "da849d2461378ebd46e93204f133d3246559641b416b750578fc9a24602000bc",
+  "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/2042/q_10000.pt",
+  "checkpoint_sha256": "a7f24acdf5561a732d973798a2719f7c8f2092425a4e5997d47c283642c398c0",
+  "dataset": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/datasets/d100_stride2.npz",
+  "dataset_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "dataset_statistics_sha256": "ce52ed6c65139bec3ab16da361358e71d954c1222042d37a28a2dfc41b26956c",
+  "training_complete_sha256": "7ad3a87f3dab6555243a46f183c80705e748230daee6a031b1965ca3c751813e",
+  "count": 18536,
+  "original_query_count": 3861,
+  "phase": {
+    "0": {
+      "count": 3861,
+      "mc_mse": 0.2665188815104892,
+      "mc_rmse": 0.5162546673014097,
+      "mc_return_mean": 5.438880443572998,
+      "reward_mean": 0.6214491724967957,
+      "reward_std": 0.4217698574066162,
+      "q_mean": 5.748684883117676,
+      "q_std": 3.8293492794036865
+    },
+    "2": {
+      "count": 3676,
+      "mc_mse": 0.2552762956843809,
+      "mc_rmse": 0.5052487463461744,
+      "mc_return_mean": 5.706021785736084,
+      "reward_mean": 0.6270508766174316,
+      "reward_std": 0.4178558886051178,
+      "q_mean": 5.9563117027282715,
+      "q_std": 3.757049322128296
+    },
+    "4": {
+      "count": 3672,
+      "mc_mse": 0.26045286782972954,
+      "mc_rmse": 0.5103458315982697,
+      "mc_return_mean": 5.731063365936279,
+      "reward_mean": 0.6304932832717896,
+      "reward_std": 0.4175598919391632,
+      "q_mean": 5.959316253662109,
+      "q_std": 3.748176097869873
+    },
+    "6": {
+      "count": 3665,
+      "mc_mse": 0.23928982665041068,
+      "mc_rmse": 0.4891725939281663,
+      "mc_return_mean": 5.737207889556885,
+      "reward_mean": 0.6309288740158081,
+      "reward_std": 0.4175861179828644,
+      "q_mean": 5.958885669708252,
+      "q_std": 3.749171257019043
+    },
+    "8": {
+      "count": 3662,
+      "mc_mse": 0.24667830183426584,
+      "mc_rmse": 0.49666719424003214,
+      "mc_return_mean": 5.743675708770752,
+      "reward_mean": 0.6312916278839111,
+      "reward_std": 0.417524516582489,
+      "q_mean": 5.958474159240723,
+      "q_std": 3.7579843997955322
+    }
+  },
+  "original_query_mc_mse": 0.2665188815104892,
+  "extra_window_mc_mse": 0.25043350934224107
+}
