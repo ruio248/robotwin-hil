@@ -26,6 +26,10 @@ The small relative-MSE improvement did **not** improve candidate ranking or fail
 
 The selected failure rate is the empirical outcome of selecting one candidate per final anchor using the reused Oracle branches; it is **not** a new closed-loop rollout success rate. The earlier 50-scene closed-loop results belong to the [offline Q and Oracle benchmark](../offline_q_oracle_benchmark/README.md).
 
+## Post-hoc failure-tail diagnostic
+
+A [read-only analysis of the 90 verified physical traces](stagnation_diagnostic/README.md) found that 5,656 failure windows beginning after step 200 were both low-motion and high-D (`D≥0.95`), or 30.5% of all Stride2 windows. The early 200-step low-motion rate was 7.4% in both success and failure episodes; it rose to 73.4% and 79.9% in the two later failure bins. This supports a substantial failed-episode stagnation imbalance, but does not establish that it caused the Oracle ranking decrease. The [per-window metrics](stagnation_diagnostic/window_metrics.npz), [hashed-source summary](stagnation_diagnostic/summary.json), and [diagnostic script](stagnation_diagnostic.py) are archived with the report.
+
 ## Figures and reproducibility
 
 ![Training and validation MC error](figures/train_validation_mc_mse.png)
