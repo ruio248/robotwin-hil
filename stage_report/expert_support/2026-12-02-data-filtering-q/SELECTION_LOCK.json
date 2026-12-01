@@ -1,0 +1,223 @@
+{
+  "selection_stage": "development_only",
+  "selection_pool": "3 seeds x 4 fixed checkpoints per method/stride/variant",
+  "development_results_sha256": "8494a13e876f58968b8c1fbd8f4c28e28953e7e0e49766f00fc804a2f4628ad3",
+  "selected": [
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "variant": "baseline",
+      "criterion": "relative_mse",
+      "model_key": "sarsa/s10/baseline/3042/1000",
+      "development_metric": 0.293945984897835
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "variant": "baseline",
+      "criterion": "failure_selection_gain",
+      "model_key": "sarsa/s10/baseline/3042/1000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "variant": "soft",
+      "criterion": "relative_mse",
+      "model_key": "sarsa/s10/soft/3042/1000",
+      "development_metric": 0.2934232185131575
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "variant": "soft",
+      "criterion": "failure_selection_gain",
+      "model_key": "sarsa/s10/soft/2042/3000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "variant": "hard",
+      "criterion": "relative_mse",
+      "model_key": "sarsa/s10/hard/3042/1000",
+      "development_metric": 0.29365178763611566
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "variant": "hard",
+      "criterion": "failure_selection_gain",
+      "model_key": "sarsa/s10/hard/2042/5000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "variant": "baseline",
+      "criterion": "relative_mse",
+      "model_key": "sarsa/s2/baseline/3042/3000",
+      "development_metric": 0.29178550805335196
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "variant": "baseline",
+      "criterion": "failure_selection_gain",
+      "model_key": "sarsa/s2/baseline/3042/3000",
+      "development_metric": 0.0654296875
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "variant": "soft",
+      "criterion": "relative_mse",
+      "model_key": "sarsa/s2/soft/1042/1000",
+      "development_metric": 0.29268977978493593
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "variant": "soft",
+      "criterion": "failure_selection_gain",
+      "model_key": "sarsa/s2/soft/1042/1000",
+      "development_metric": 0.0654296875
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "variant": "hard",
+      "criterion": "relative_mse",
+      "model_key": "sarsa/s2/hard/3042/1000",
+      "development_metric": 0.2927992135103074
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "variant": "hard",
+      "criterion": "failure_selection_gain",
+      "model_key": "sarsa/s2/hard/1042/1000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "variant": "baseline",
+      "criterion": "relative_mse",
+      "model_key": "mc/s10/baseline/3042/1000",
+      "development_metric": 0.29212592479970306
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "variant": "baseline",
+      "criterion": "failure_selection_gain",
+      "model_key": "mc/s10/baseline/1042/1000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "variant": "soft",
+      "criterion": "relative_mse",
+      "model_key": "mc/s10/soft/2042/3000",
+      "development_metric": 0.29302771584023946
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "variant": "soft",
+      "criterion": "failure_selection_gain",
+      "model_key": "mc/s10/soft/3042/3000",
+      "development_metric": 0.0810546875
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "variant": "hard",
+      "criterion": "relative_mse",
+      "model_key": "mc/s10/hard/1042/1000",
+      "development_metric": 0.29270434076340995
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "variant": "hard",
+      "criterion": "failure_selection_gain",
+      "model_key": "mc/s10/hard/3042/1000",
+      "development_metric": 0.0654296875
+    },
+    {
+      "method": "mc",
+      "stride": 2,
+      "variant": "baseline",
+      "criterion": "relative_mse",
+      "model_key": "mc/s2/baseline/2042/10000",
+      "development_metric": 0.29166791071073556
+    },
+    {
+      "method": "mc",
+      "stride": 2,
+      "variant": "baseline",
+      "criterion": "failure_selection_gain",
+      "model_key": "mc/s2/baseline/1042/1000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "mc",
+      "stride": 2,
+      "variant": "soft",
+      "criterion": "relative_mse",
+      "model_key": "mc/s2/soft/2042/1000",
+      "development_metric": 0.2921601707796739
+    },
+    {
+      "method": "mc",
+      "stride": 2,
+      "variant": "soft",
+      "criterion": "failure_selection_gain",
+      "model_key": "mc/s2/soft/1042/1000",
+      "development_metric": 0.0966796875
+    },
+    {
+      "method": "mc",
+      "stride": 2,
+      "variant": "hard",
+      "criterion": "relative_mse",
+      "model_key": "mc/s2/hard/2042/1000",
+      "development_metric": 0.29179180999984455
+    },
+    {
+      "method": "mc",
+      "stride": 2,
+      "variant": "hard",
+      "criterion": "failure_selection_gain",
+      "model_key": "mc/s2/hard/1042/1000",
+      "development_metric": 0.0966796875
+    }
+  ],
+  "selected_model_keys": [
+    "mc/s10/baseline/1042/1000",
+    "mc/s10/baseline/3042/1000",
+    "mc/s10/hard/1042/1000",
+    "mc/s10/hard/3042/1000",
+    "mc/s10/soft/2042/3000",
+    "mc/s10/soft/3042/3000",
+    "mc/s2/baseline/1042/1000",
+    "mc/s2/baseline/2042/10000",
+    "mc/s2/hard/1042/1000",
+    "mc/s2/hard/2042/1000",
+    "mc/s2/soft/1042/1000",
+    "mc/s2/soft/2042/1000",
+    "sarsa/s10/baseline/3042/1000",
+    "sarsa/s10/hard/2042/5000",
+    "sarsa/s10/hard/3042/1000",
+    "sarsa/s10/soft/2042/3000",
+    "sarsa/s10/soft/3042/1000",
+    "sarsa/s2/baseline/3042/3000",
+    "sarsa/s2/hard/1042/1000",
+    "sarsa/s2/hard/3042/1000",
+    "sarsa/s2/soft/1042/1000"
+  ],
+  "final_anchors_used": false
+}

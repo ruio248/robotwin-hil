@@ -1,0 +1,294 @@
+{
+  "checkpoints": 36,
+  "records": [
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 1042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/1042/q_1000.pt",
+      "sha256": "80388f2fb35d885b8a72661701f1f18d9ae1f5ed5d8a6f89f146e6926547fe84"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 1042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/1042/q_3000.pt",
+      "sha256": "cc9cc7aa775ef861ea8a99f54d4aac72af3cc47a01907816febbc0ef982c1598"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 1042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/1042/q_5000.pt",
+      "sha256": "df81d5aca510f1544de32092343edcbaf493576fd2ebf2c91a14b0c5d1004b05"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 1042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/1042/q_10000.pt",
+      "sha256": "230a8dd59692d1fcc8ce20fdd1789eaa3f5230a079fd50400731f1e9944137fd"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 2042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/2042/q_1000.pt",
+      "sha256": "90f010d8477e4e29d03cedb9e0ebd74aab69ac2b5d32e9bf740119a6bc319fe8"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 2042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/2042/q_3000.pt",
+      "sha256": "a29857debc17e4a3f04ff9008444bfdcbf4d0becd4ef54ced6f9903868c86763"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 2042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/2042/q_5000.pt",
+      "sha256": "871aaedeae2243d3e53c8dbfcd5f17457eefcb915116fd990c21f1f30fb34d46"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 2042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/2042/q_10000.pt",
+      "sha256": "b7f14b8a6656207bab4e4947840a3fc1b5795b9c08b224ce7e862d934fe27bc9"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 3042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/3042/q_1000.pt",
+      "sha256": "7ba617c4cf4dd7099741c69083a7acacf5aa4f8e2f5fe5204b6ed710808ed4e3"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 3042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/3042/q_3000.pt",
+      "sha256": "a230fac46a069fdcc2dabf20c90693da7ee044f67a124ca4649dc59cafc6f789"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 3042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/3042/q_5000.pt",
+      "sha256": "005da0366b7a76dc658345e99340fa4d1d75dbf510fc822658c164ae2cd82eaa"
+    },
+    {
+      "method": "sarsa",
+      "stride": 10,
+      "seed": 3042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/sarsa/100/3042/q_10000.pt",
+      "sha256": "78a40f5d7ea892225dc231ef7940406db64718993afc79d0a9026d52039b0003"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 1042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/1042/q_1000.pt",
+      "sha256": "b7cfe0273fa03fc5a01c968e9e5518abb76d2c74152f1a7154b09ca53fe81f0f"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 1042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/1042/q_3000.pt",
+      "sha256": "a0bd25905e8bbbad0cd1250975a9370ac4b660053de38c43b08cd61c9d5b7b7e"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 1042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/1042/q_5000.pt",
+      "sha256": "9b7b268e1c24a2d7b11c1a37a88a1bbfd3ae464fe80523645f49fec1b553d1fe"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 1042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/1042/q_10000.pt",
+      "sha256": "2c1b8374f3265ebf2a32f4a6810af85154b7ce0ab315c928f18f14dfd815d0c4"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 2042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_1000.pt",
+      "sha256": "c6ee96870362a5f3b3e43c68f10234308b804dafa80dba4ecad95cfe867952d1"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 2042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_3000.pt",
+      "sha256": "41b1e1480a030f701648306d5fd230f81961f2fc8f8ed4fd9c22f116bb407681"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 2042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_5000.pt",
+      "sha256": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 2042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_10000.pt",
+      "sha256": "cc11e07cd40dc29ca4542f323754d301c71e13cf4c97edfe676b2c1758b5f407"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 3042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/3042/q_1000.pt",
+      "sha256": "96abac1183635432adf3ad2088a4f19b38cfbda465ae946aee4f3cbd2df0d351"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 3042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/3042/q_3000.pt",
+      "sha256": "30d23f6c867b01533fcb021b8a7c84c14d017ee19019d2d2ddfb8e2e1ba1da55"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 3042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/3042/q_5000.pt",
+      "sha256": "4e0ebcc6bc256f68000a7dbad89e73e3d83a93d29cffa4a56c2e3a0bff837300"
+    },
+    {
+      "method": "mc",
+      "stride": 10,
+      "seed": 3042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/3042/q_10000.pt",
+      "sha256": "94fb8727e04ed43597b23e726534c5355171e76980cc690ebe34fe0286d0919f"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 1042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/1042/q_1000.pt",
+      "sha256": "0953a07cc157162b2b29b31a286fcd9a94558cb9d1e1cb64760786d48e5de4cb"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 1042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/1042/q_3000.pt",
+      "sha256": "49488e563776fe850288db1ed0e162549d12bb23a64ed2c55bfb67f325ddc7a0"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 1042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/1042/q_5000.pt",
+      "sha256": "ea17adcfd75fb071bcc393ec1b8dd9d90213dd16eca7c191e09e95e5239a0693"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 1042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/1042/q_10000.pt",
+      "sha256": "26f944c5dee200eeccfb675a351dd337b77813916ca92dbea21280e26db29a13"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 2042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/2042/q_1000.pt",
+      "sha256": "a0758380b2be4d56ff308c67335353ea6f882f28e51e892246584675eca3ec66"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 2042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/2042/q_3000.pt",
+      "sha256": "5fdbdce1478360ed74735792d3e64ef8c8c570e2b8c5f12b56d7a323a6258689"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 2042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/2042/q_5000.pt",
+      "sha256": "4bf298211c57a4f0d60aa8bf2f87b70b496466151561b260d51d6ec62922b149"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 2042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/2042/q_10000.pt",
+      "sha256": "a7f24acdf5561a732d973798a2719f7c8f2092425a4e5997d47c283642c398c0"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 3042,
+      "step": 1000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/3042/q_1000.pt",
+      "sha256": "adf2e77586fe619ffbd41dd24a069e08407c9149e41680c62553d2f287a51564"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 3042,
+      "step": 3000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/3042/q_3000.pt",
+      "sha256": "425df6fd088798fda2af633728fa84b2c09be0fbf0d6def2d33d871260b04be3"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 3042,
+      "step": 5000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/3042/q_5000.pt",
+      "sha256": "8598a8dd54612b677ecb4b0d0b1e7cafc61fe8ebc48eacdef90e2e24b04c5a17"
+    },
+    {
+      "method": "sarsa",
+      "stride": 2,
+      "seed": 3042,
+      "step": 10000,
+      "path": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/training/stride2/3042/q_10000.pt",
+      "sha256": "1d7533fc94ae7b9795b678e3c82d61a54a044eec791558c0bdcbf6d3c5b337b3"
+    }
+  ],
+  "source_stride10_parity": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/sliding_window_q_learning_20261130/datasets/d100_stride2_original_parity.json"
+}

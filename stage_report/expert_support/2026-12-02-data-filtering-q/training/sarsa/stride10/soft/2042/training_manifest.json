@@ -1,0 +1,39 @@
+{
+  "method": "sarsa",
+  "stride": 10,
+  "variant": "soft",
+  "seed": 2042,
+  "updates": 10000,
+  "batch_size": 256,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "target_ema": 0.005,
+  "gamma": 0.9,
+  "gradient_clip": 1.0,
+  "dataset_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "metrics_sha256": "f57399f3b7328f7f8a04f1598c4ee3951cae6467f2b26c260ecad06c47d92d64",
+  "mask_sha256": "f7ecfe6e0a398fa1d65881393fbe0137240004ec82698a1256eb6c15dc91428a",
+  "validation_ids": [
+    410024,
+    410014,
+    410039,
+    410050,
+    410023,
+    410064,
+    410036,
+    410028,
+    410017,
+    410049
+  ],
+  "discriminator_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "sampled_rows": 3861,
+  "masked_rows": 1174,
+  "sampling_ess": 2914.196758487294,
+  "masked_draws": 106820,
+  "checkpoint_sha256": {
+    "1000": "800fb144e0ef69a267167f3914008c7355b9cda2cfbb903f7cc3918a2c9a89a4",
+    "3000": "c54ecb01bbed669a0aefaf1899af01571a14312701f38fc5e4c0172a9248058a",
+    "5000": "76cf564235b73667571eb521e0dc9a8150dd592efc1c7ca2dfcbef1aaa4215be",
+    "10000": "ab21a8412486460e5237675a4de1fb8123f69bbc711b58616c342e23d4871c15"
+  }
+}

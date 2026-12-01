@@ -1,0 +1,27 @@
+{
+  "stage": "data_filtering_q",
+  "files": {
+    "DATA_AUDIT.json": "d78789625290bba4145bddb0018a6b3f0b758d4d0df3d2efaf995300d07604e4",
+    "BASELINE_AUDIT.json": "e4aaacd263d755abcb8aea9aebf943af291b6aaac38b4d45cd04efd9c41f8e2d",
+    "ORACLE_ASSET_AUDIT.json": "6dd95fe7e6b361c984703eedc3c440734c017e644143e0861da3cdf0ebd80a23",
+    "TRAINING_COMPLETE.json": "eead06572f5c3cc8a10e25a4113ab0609ae4d37d3105ca5a4a8b65fd3e487c41",
+    "DEVELOPMENT_RESULTS.json.gz": "1659d3fe75832d0877d64303a25a120eeb72e477389bf17bafa73843360a9abe",
+    "SELECTION_LOCK.json": "17895869956fc0de62310fdc8c49c522924b73d706743fb80fd55d2060cbcca3",
+    "FINAL_RESULTS.json.gz": "4f78f9054441accc3ecd64d5e7000e0513022d66090c293d4b24e457bc8bb216",
+    "GROUP_SUMMARY.json": "d9914c0a8bf73acd346c2b93fbd4ce5dcdee369cf32ece69b1ec672bad1d78c7",
+    "REPORT.md": "23b1951155e157b6c2cef86602671bfb782a55ec0572f2d488a066a11df47b86",
+    "README.md": "23b1951155e157b6c2cef86602671bfb782a55ec0572f2d488a066a11df47b86",
+    "figures/01_filtering_distribution.png": "17e0bcc16350a4d30e5c2d9e8c055e9d33f7a46fb8b65a59307053f479148345",
+    "figures/02_train_validation_mc_mse.png": "108a43a84548bc489ab3d1990cd23655d0efe32202529fdd16f88bc838cac2be",
+    "figures/03_relative_mse_action_r2.png": "355458f6e1da4aaf4024b14b083899be31e1d1a1d7887efe327e2e3276441c4d",
+    "figures/04_qd_qf_spearman.png": "9591b4fa1d54c29b25c74c277df263ccfb9bff82762fa1a771c85f3ffa9f895c",
+    "figures/05_failure_rates.png": "819b3b3d18265fe8b8b9cbdc4dc60d63f2334e4b1f59b16c492bff3e2eba5cb5",
+    "figures/06_failure_selection_gain.png": "bccef8fac7e9356af6a9b25b8f0a2a4b729246cb8b8639941f419fd1baedbebf",
+    "figures/07_anchor_scatter_ranking.png": "83466d12bddf01133373120dbf3983793b05adb06ba89e7131c9b037ec5f3532",
+    "figures/08_anchor_seed_stability.png": "7f4447ee8c3e1de7815694d95ffaa7022da51bf7d9440cdb2a52bb0efb77b357"
+  },
+  "uncompressed_results_sha256": {
+    "DEVELOPMENT_RESULTS.json": "8494a13e876f58968b8c1fbd8f4c28e28953e7e0e49766f00fc804a2f4628ad3",
+    "FINAL_RESULTS.json": "bba6ed86d6b8eed837a0e76349ca6f1df320ac6afd627b8ddec62de69dec8736"
+  }
+}

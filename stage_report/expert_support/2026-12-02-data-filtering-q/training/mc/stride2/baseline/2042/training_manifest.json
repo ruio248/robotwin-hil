@@ -1,0 +1,39 @@
+{
+  "method": "mc",
+  "stride": 2,
+  "variant": "baseline",
+  "seed": 2042,
+  "updates": 10000,
+  "batch_size": 256,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "target_ema": null,
+  "gamma": 0.9,
+  "gradient_clip": 1.0,
+  "dataset_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "metrics_sha256": "f57399f3b7328f7f8a04f1598c4ee3951cae6467f2b26c260ecad06c47d92d64",
+  "mask_sha256": "f7ecfe6e0a398fa1d65881393fbe0137240004ec82698a1256eb6c15dc91428a",
+  "validation_ids": [
+    410024,
+    410014,
+    410039,
+    410050,
+    410023,
+    410064,
+    410036,
+    410028,
+    410017,
+    410049
+  ],
+  "discriminator_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "sampled_rows": 18536,
+  "masked_rows": 5656,
+  "sampling_ess": 18536.0,
+  "masked_draws": 780451,
+  "checkpoint_sha256": {
+    "1000": "7c06d8abba76a0e0968177e6973e3769fa6cc7fc6fa268ee1d37b0ed9edcd16b",
+    "3000": "5aab3cb487a72cc5dbef606faa1fc687a885b08d70eb0fca1c653372a2bf2066",
+    "5000": "8e294ce39a8e241b199bb6ef80ae1e85e005f78aac2fefa49dbbe42e8e0c262a",
+    "10000": "f21d843d47d1baebc0fb085846f624228161317f8b64fec6434d9c635e8fd445"
+  }
+}
