@@ -100,6 +100,22 @@ def attach_physics(rows, replay_root):
     return output
 
 
+def max_replay_query_error(rows, replay_root):
+    """Read only the expected scene audits; ignore non-episode JSON files."""
+    if not rows:
+        raise ValueError('No cup episodes to audit')
+    replay_root = Path(replay_root)
+    errors = []
+    for row in rows:
+        seed = int(row['scene_seed'])
+        audit = json.loads((replay_root / f'{seed}.json').read_text())
+        error = float(audit['max_query_joint_error'])
+        if int(audit['scene_seed']) != seed or not audit['validated'] or not np.isfinite(error):
+            raise ValueError(f'Invalid cup replay query audit: {seed}')
+        errors.append(error)
+    return max(errors)
+
+
 def validate_random_pool(batch_root, episode):
     batch_root = Path(batch_root)
     seed = int(episode['scene_seed'])

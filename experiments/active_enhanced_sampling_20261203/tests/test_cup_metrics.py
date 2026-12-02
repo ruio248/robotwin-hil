@@ -6,11 +6,19 @@ from pathlib import Path
 import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.cup_metrics import (
-    attach_physics, load_mode, paired_bootstrap_difference, summarize_success,
+    attach_physics, load_mode, max_replay_query_error, paired_bootstrap_difference, summarize_success,
     validate_random_pool)
 
 
 class CupMetricsTest(unittest.TestCase):
+    def test_replay_error_reads_only_expected_scene_audits(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / '5.json').write_text(json.dumps({'scene_seed': 5, 'validated': True,
+                                                     'max_query_joint_error': 0.0}))
+            (root / 'watch_progress.json').write_text(json.dumps({'batches': 1}))
+            self.assertEqual(max_replay_query_error([{'scene_seed': 5}], root), 0.0)
+
     def test_random_pool_selected_action_matches_executed_trace(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
