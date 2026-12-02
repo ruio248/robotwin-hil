@@ -5,10 +5,30 @@ import torch
 
 from experiments.active_enhanced_sampling_20261203.failure_models import FailureQ
 from experiments.active_enhanced_sampling_20261203.geometry_training import (
-    score_candidate_sets, train_geometry_step)
+    geometry_diagnostics, score_candidate_sets, train_geometry_step)
 
 
 class GeometryTrainingTest(unittest.TestCase):
+    def test_heldout_geometry_diagnostics_reward_correct_direction(self):
+        class ScalarRisk(torch.nn.Module):
+            def __init__(self, sign):
+                super().__init__()
+                self.sign = torch.nn.Parameter(torch.tensor(float(sign)))
+
+            def forward(self, features, state, action, remaining_time):
+                return self.sign * action.mean(dim=(1, 2))
+
+        batch = dict(features=torch.zeros(2, 1536), state=torch.zeros(2, 14),
+                     actions=torch.stack((torch.zeros(10, 14), torch.ones(10, 14)))[None].expand(2, -1, -1, -1),
+                     remaining_time=torch.ones(2), distances=torch.tensor([[0., 1.], [0., 1.]]))
+        good = geometry_diagnostics(ScalarRisk(1), batch, delta=0.25, batch_size=1)
+        bad = geometry_diagnostics(ScalarRisk(-1), batch, delta=0.25, batch_size=1)
+        self.assertEqual(good['valid_pairs'], 2)
+        self.assertEqual(good['observations'], 2)
+        self.assertEqual(good['pairwise_accuracy'], 1.0)
+        self.assertEqual(bad['pairwise_accuracy'], 0.0)
+        self.assertLess(good['loss'], bad['loss'])
+
     def test_geometry_update_moves_farther_action_toward_higher_risk(self):
         class ScalarRisk(torch.nn.Module):
             def __init__(self):
