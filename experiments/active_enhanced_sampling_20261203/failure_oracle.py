@@ -1,0 +1,111 @@
+"""Score frozen shoes Failure Q/V checkpoints on the original Oracle pools."""
+
+import argparse
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+import torch
+
+from .failure_models import FailureQ, FailureV
+
+
+AUDIT = Path('/hdd/robotwin-hil-worktrees/dagger-audit')
+BASE = AUDIT / 'outputs/offline_q_oracle_benchmark_20261130'
+METRICS = Path(__file__).resolve().parents[2] / 'stage_report/expert_support/2026-12-02-data-filtering-q/code'
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for block in iter(lambda: stream.read(8 * 1024 * 1024), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+@torch.inference_mode()
+def score_items(model, items, kind):
+    if kind not in ('q', 'v'):
+        raise ValueError(f'Unknown failure model kind: {kind}')
+    device = next(model.parameters()).device
+    output = []
+    for item in items:
+        actions = np.asarray(item['chunks'], dtype=np.float32)
+        if actions.ndim != 3 or actions.shape[1:] != (10, 14):
+            raise ValueError('Oracle actions must be H10 14D chunks')
+        count = len(actions)
+        features = torch.as_tensor(item['features'], device=device, dtype=torch.float32).reshape(1, -1).expand(count, -1)
+        state = torch.as_tensor(item['state'], device=device, dtype=torch.float32).reshape(1, -1).expand(count, -1)
+        time = torch.full((count, 1), float(item['time']), device=device)
+        if kind == 'q':
+            result = model(features, state, torch.as_tensor(actions, device=device), time)
+        else:
+            result = model(features, state, time)
+        scores = result.detach().cpu().numpy().astype(float)
+        if scores.shape != (count,) or not np.isfinite(scores).all():
+            raise ValueError('Failure model produced invalid Oracle scores')
+        output.append(scores)
+    return output
+
+
+def evaluate(args):
+    manifest = json.loads(args.manifest.read_text())
+    oracle = manifest['oracle']
+    plan_path = Path(oracle['anchor_plan'])
+    if sha256(plan_path) != oracle['anchor_plan_sha256']:
+        raise ValueError('Oracle anchor plan changed')
+    if args.stage == 'final' and not args.development_lock.is_file():
+        raise ValueError('Historical Final requires a prior Development selection lock')
+    sys.path.insert(0, str(BASE))
+    sys.path.insert(0, str(METRICS))
+    from evaluate_oracle import load_anchor
+    from oracle_metrics import macro, score_anchor
+
+    plan = json.loads(plan_path.read_text())
+    anchors = [row for row in plan['anchors'] if row['split'] == args.stage]
+    if len(anchors) != (8 if args.stage == 'development' else 4):
+        raise ValueError('Oracle split no longer has the frozen anchor count')
+    items = [load_anchor(row) for row in anchors]
+    saved = torch.load(args.checkpoint, map_location='cpu', weights_only=False)
+    if saved['kind'] != args.kind or saved['source_hash'] != sha256(args.manifest):
+        raise ValueError('Failure checkpoint source or kind changed')
+    model = FailureQ(saved['normalization']) if args.kind == 'q' else FailureV(saved['normalization'])
+    model.load_state_dict(saved['model'])
+    model.eval()
+    scores = score_items(model, items, args.kind)
+    rows = []
+    for item, q in zip(items, scores):
+        metrics = score_anchor(q, item['returns'], item['failures'])
+        rows.append(dict(scene_seed=item['anchor']['scene_seed'],
+                         query_index=item['anchor']['query_index'],
+                         split=args.stage, metrics=metrics,
+                         score_logits=q.tolist(),
+                         oracle_qd=item['returns'].mean(1).tolist(),
+                         oracle_qf=item['failures'].mean(1).tolist()))
+    result = dict(stage=args.stage, kind=args.kind, seed=saved['seed'], step=saved['step'],
+                  checkpoint=str(args.checkpoint), checkpoint_sha256=sha256(args.checkpoint),
+                  anchor_plan_sha256=oracle['anchor_plan_sha256'],
+                  anchor_count=len(rows), candidate_count=32, continuation_count=8,
+                  summary=macro([row['metrics'] for row in rows]), anchors=rows)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    temporary = args.output.with_suffix(args.output.suffix + '.tmp')
+    temporary.write_text(json.dumps(result, indent=2) + '\n')
+    temporary.replace(args.output)
+    print(json.dumps(dict(stage=args.stage, kind=args.kind, seed=saved['seed'],
+                          anchors=len(rows), output=str(args.output))))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--manifest', type=Path, required=True)
+    parser.add_argument('--checkpoint', type=Path, required=True)
+    parser.add_argument('--stage', choices=('development', 'final'), required=True)
+    parser.add_argument('--kind', choices=('q', 'v'), required=True)
+    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--development-lock', type=Path)
+    parsed = parser.parse_args()
+    if parsed.stage == 'final' and parsed.development_lock is None:
+        parser.error('--development-lock is required for final')
+    evaluate(parsed)
