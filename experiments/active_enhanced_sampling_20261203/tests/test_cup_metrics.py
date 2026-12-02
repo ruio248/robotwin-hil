@@ -6,10 +6,26 @@ from pathlib import Path
 import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.cup_metrics import (
-    load_mode, paired_bootstrap_difference)
+    load_mode, paired_bootstrap_difference, summarize_success)
 
 
 class CupMetricsTest(unittest.TestCase):
+    def test_four_arm_summary_uses_paired_scene_success(self):
+        def rows(successes):
+            return [dict(scene_seed=i, success=bool(value), rollout_steps=100,
+                         queries=10) for i, value in enumerate(successes)]
+        cohorts = {'native': rows([1, 1, 0, 0]),
+                   'random': rows([1, 0, 0, 0]),
+                   'max': rows([0, 0, 0, 0]),
+                   'min': rows([1, 1, 1, 0])}
+        result = summarize_success(cohorts, seed=42, replicates=200)
+        self.assertEqual(result['success']['min']['count'], 3)
+        self.assertAlmostEqual(result['failure_selection_gain_max_vs_random']['estimate'], .25)
+        self.assertAlmostEqual(result['min_minus_max_success_gap']['estimate'], .75)
+        cohorts['min'][0]['scene_seed'] = 9
+        with self.assertRaises(ValueError):
+            summarize_success(cohorts)
+
     def test_loader_rejects_missing_or_wrong_paired_scene(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
