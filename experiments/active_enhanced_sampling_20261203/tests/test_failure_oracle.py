@@ -7,10 +7,28 @@ import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.failure_models import FailureQ, FailureV
 from experiments.active_enhanced_sampling_20261203.failure_oracle import (
-    score_items, sha256, validate_development_lock)
+    score_items, sha256, validate_development_lock, validate_egr_checkpoint)
 
 
 class FailureOracleTest(unittest.TestCase):
+    def test_egr_checkpoint_must_match_cache_and_normalization_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            q = root / 'q.pt'
+            q.write_bytes(b'normalization source')
+            assets = root / 'assets.json'
+            assets.write_text(json.dumps({'shoes': {'selected_mc_q': str(q),
+                                                     'selected_mc_q_sha256': sha256(q)}}))
+            cache = root / 'cache.json'
+            cache.write_text(json.dumps({'source_asset_manifest_sha256': sha256(assets)}))
+            saved = {'kind': 'egr_only', 'source_hashes': dict(
+                asset_manifest=sha256(assets), cache_manifest=sha256(cache),
+                normalization_checkpoint=sha256(q))}
+            validate_egr_checkpoint(saved, assets, cache)
+            cache.write_text(json.dumps({'source_asset_manifest_sha256': 'wrong'}))
+            with self.assertRaisesRegex(ValueError, 'cache'):
+                validate_egr_checkpoint(saved, assets, cache)
+
     def test_final_lock_binds_development_result_and_checkpoint(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

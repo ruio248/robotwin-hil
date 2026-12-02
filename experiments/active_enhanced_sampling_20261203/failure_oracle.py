@@ -1,4 +1,4 @@
-"""Score frozen shoes Failure Q/V checkpoints on the original Oracle pools."""
+"""Score frozen shoes Failure Q/V or EGR-only checkpoints on original Oracle pools."""
 
 import argparse
 import hashlib
@@ -44,6 +44,23 @@ def validate_development_lock(path, checkpoint, saved, anchor_plan_sha256):
     return lock
 
 
+def validate_egr_checkpoint(saved, manifest_path, cache_manifest_path):
+    if saved.get('kind') != 'egr_only':
+        raise ValueError('Expected an EGR-only checkpoint')
+    manifest_path = Path(manifest_path)
+    cache_manifest_path = Path(cache_manifest_path)
+    assets = json.loads(manifest_path.read_text())
+    cache = json.loads(cache_manifest_path.read_text())
+    q_path = Path(assets['shoes']['selected_mc_q'])
+    expected = dict(asset_manifest=sha256(manifest_path),
+                    cache_manifest=sha256(cache_manifest_path),
+                    normalization_checkpoint=sha256(q_path))
+    if (cache['source_asset_manifest_sha256'] != expected['asset_manifest']
+            or assets['shoes']['selected_mc_q_sha256'] != expected['normalization_checkpoint']
+            or saved.get('source_hashes') != expected):
+        raise ValueError('EGR checkpoint, expert cache, or normalization source changed')
+
+
 @torch.inference_mode()
 def score_items(model, items, kind):
     if kind not in ('q', 'v'):
@@ -85,16 +102,20 @@ def evaluate(args):
     if len(anchors) != (8 if args.stage == 'development' else 4):
         raise ValueError('Oracle split no longer has the frozen anchor count')
     saved = torch.load(args.checkpoint, map_location='cpu', weights_only=False)
-    if saved['kind'] != args.kind or saved['source_hash'] != sha256(args.manifest):
+    if args.kind == 'egr':
+        if args.cache_manifest is None:
+            raise ValueError('EGR Oracle scoring requires --cache-manifest')
+        validate_egr_checkpoint(saved, args.manifest, args.cache_manifest)
+    elif saved['kind'] != args.kind or saved['source_hash'] != sha256(args.manifest):
         raise ValueError('Failure checkpoint source or kind changed')
     if args.stage == 'final':
         validate_development_lock(args.development_lock, args.checkpoint, saved,
                                   oracle['anchor_plan_sha256'])
     items = [load_anchor(row) for row in anchors]
-    model = FailureQ(saved['normalization']) if args.kind == 'q' else FailureV(saved['normalization'])
+    model = FailureV(saved['normalization']) if args.kind == 'v' else FailureQ(saved['normalization'])
     model.load_state_dict(saved['model'])
     model.eval()
-    scores = score_items(model, items, args.kind)
+    scores = score_items(model, items, 'v' if args.kind == 'v' else 'q')
     rows = []
     for item, q in zip(items, scores):
         metrics = score_anchor(q, item['returns'], item['failures'])
@@ -104,7 +125,7 @@ def evaluate(args):
                          score_logits=q.tolist(),
                          oracle_qd=item['returns'].mean(1).tolist(),
                          oracle_qf=item['failures'].mean(1).tolist()))
-    result = dict(stage=args.stage, kind=args.kind, seed=saved['seed'], step=saved['step'],
+    result = dict(stage=args.stage, kind=saved['kind'], seed=saved['seed'], step=saved['step'],
                   checkpoint=str(args.checkpoint), checkpoint_sha256=sha256(args.checkpoint),
                   anchor_plan_sha256=oracle['anchor_plan_sha256'],
                   anchor_count=len(rows), candidate_count=32, continuation_count=8,
@@ -122,7 +143,8 @@ if __name__ == '__main__':
     parser.add_argument('--manifest', type=Path, required=True)
     parser.add_argument('--checkpoint', type=Path, required=True)
     parser.add_argument('--stage', choices=('development', 'final'), required=True)
-    parser.add_argument('--kind', choices=('q', 'v'), required=True)
+    parser.add_argument('--kind', choices=('q', 'v', 'egr'), required=True)
+    parser.add_argument('--cache-manifest', type=Path)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--development-lock', type=Path)
     parsed = parser.parse_args()
