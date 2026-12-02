@@ -1,0 +1,35 @@
+{
+  "status": "partial_phase1_two_of_four_arms",
+  "task": "place_empty_cup",
+  "scene_manifest_sha256": "cf22378ba8cc3c51155161f1d7a630317ccc5d3adef7c42da72c61d8ba1d11d1",
+  "native_summary_sha256": "65228085f167c8b8669abfa0b7679f1e89129706cbafd653518cf5bc07f950b0",
+  "random_summary_sha256": "48f92b01561602d1d5c149bb18d65bb8424cedf417803e0539c124c22ce22024",
+  "episodes_per_arm": 100,
+  "successes": {
+    "native": 72,
+    "random_32": 72
+  },
+  "paired_success_counts": {
+    "both_success": 67,
+    "native_only": 5,
+    "random_only": 5,
+    "both_failure": 23
+  },
+  "random_minus_native_success_rate": {
+    "estimate": 0.0,
+    "paired_bootstrap_ci95": [
+      -0.06,
+      0.06
+    ],
+    "bootstrap_seed": 42,
+    "bootstrap_replicates": 10000
+  },
+  "candidate_pools": 2549,
+  "candidate_actions": 81568,
+  "max_replay_query_joint_error": 0.0,
+  "missing_arms": [
+    "MC Q S10 Max",
+    "MC Q S10 Min"
+  ],
+  "interpretation": "Native and Random-32 have equal observed success counts on these paired scenes; this is not a completed Phase 1 result."
+}
