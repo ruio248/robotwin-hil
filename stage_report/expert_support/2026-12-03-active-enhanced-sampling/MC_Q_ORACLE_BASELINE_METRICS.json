@@ -377,7 +377,17 @@
           "second_half_failure_gain": 0.0078125
         }
       }
-    ]
+    ],
+    "within_anchor_failure_quartiles": {
+      "anchor_count": 8,
+      "defined_anchors": 8,
+      "failure_rate_by_score_quartile_low_to_high": [
+        0.748046875,
+        0.740234375,
+        0.73828125,
+        0.76171875
+      ]
+    }
   },
   "final": {
     "anchor_count": 4,
@@ -585,7 +595,17 @@
           "second_half_failure_gain": 0.0
         }
       }
-    ]
+    ],
+    "within_anchor_failure_quartiles": {
+      "anchor_count": 4,
+      "defined_anchors": 4,
+      "failure_rate_by_score_quartile_low_to_high": [
+        0.74609375,
+        0.7578125,
+        0.78125,
+        0.78515625
+      ]
+    }
   },
   "undefined_correlation_representation": "null in JSON, NaN in report tables"
 }
