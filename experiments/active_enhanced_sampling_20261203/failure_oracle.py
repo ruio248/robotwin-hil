@@ -84,13 +84,13 @@ def evaluate(args):
     anchors = [row for row in plan['anchors'] if row['split'] == args.stage]
     if len(anchors) != (8 if args.stage == 'development' else 4):
         raise ValueError('Oracle split no longer has the frozen anchor count')
-    items = [load_anchor(row) for row in anchors]
     saved = torch.load(args.checkpoint, map_location='cpu', weights_only=False)
     if saved['kind'] != args.kind or saved['source_hash'] != sha256(args.manifest):
         raise ValueError('Failure checkpoint source or kind changed')
     if args.stage == 'final':
         validate_development_lock(args.development_lock, args.checkpoint, saved,
                                   oracle['anchor_plan_sha256'])
+    items = [load_anchor(row) for row in anchors]
     model = FailureQ(saved['normalization']) if args.kind == 'q' else FailureV(saved['normalization'])
     model.load_state_dict(saved['model'])
     model.eval()
