@@ -6,10 +6,30 @@ from pathlib import Path
 import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.cup_metrics import (
-    attach_physics, load_mode, paired_bootstrap_difference, summarize_success)
+    attach_physics, load_mode, paired_bootstrap_difference, summarize_success,
+    validate_random_pool)
 
 
 class CupMetricsTest(unittest.TestCase):
+    def test_random_pool_selected_action_matches_executed_trace(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'pools').mkdir()
+            (root / 'trace/episodes/e0').mkdir(parents=True)
+            actions = np.zeros((32, 10, 14), dtype=np.float32)
+            actions[7] = 1
+            np.savez(root / 'pools/scene_5_query_000.npz', actions=actions, selected=7,
+                     candidate_sha256=__import__('hashlib').sha256(actions.tobytes()).hexdigest(),
+                     scene_seed=5, query_index=0)
+            np.savez(root / 'trace/episodes/e0/query_0000.npz', absolute_joint_chunk=actions[7])
+            episode = dict(scene_seed=5, directory='episodes/e0',
+                           queries=[dict(query_index=0, file='query_0000.npz')])
+            self.assertEqual(validate_random_pool(root, episode), 1)
+            actions[7] = 2
+            np.savez(root / 'trace/episodes/e0/query_0000.npz', absolute_joint_chunk=actions[7])
+            with self.assertRaises(ValueError):
+                validate_random_pool(root, episode)
+
     def test_physics_is_used_only_after_replay_validation(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

@@ -1,6 +1,7 @@
 """Paired closed-loop cup summaries from complete official episode traces."""
 
 import json
+import hashlib
 from pathlib import Path
 
 import numpy as np
@@ -97,3 +98,29 @@ def attach_physics(rows, replay_root):
         output.append(dict(row, low_motion_fraction=low_motion_fraction(joint),
                            failure=failure_category(cup, coaster, bool(row['success']))))
     return output
+
+
+def validate_random_pool(batch_root, episode):
+    batch_root = Path(batch_root)
+    seed = int(episode['scene_seed'])
+    for query in episode['queries']:
+        index = int(query['query_index'])
+        pool_path = batch_root / 'pools' / f'scene_{seed}_query_{index:03d}.npz'
+        action_path = batch_root / 'trace' / episode['directory'] / query['file']
+        if not pool_path.is_file() or not action_path.is_file():
+            raise ValueError(f'Missing random K32 pool or executed chunk: {seed}/{index}')
+        with np.load(pool_path) as pool:
+            actions = np.asarray(pool['actions'])
+            selected = int(pool['selected'])
+            recorded_hash = str(pool['candidate_sha256'])
+            if int(pool['scene_seed']) != seed or int(pool['query_index']) != index:
+                raise ValueError('Random pool identity mismatch')
+        with np.load(action_path) as trace:
+            executed = np.asarray(trace['absolute_joint_chunk'])
+        if (actions.shape != (32, 10, 14) or not np.isfinite(actions).all()
+                or not 0 <= selected < 32
+                or hashlib.sha256(actions.tobytes()).hexdigest() != recorded_hash
+                or executed.shape != (10, 14)
+                or not np.allclose(actions[selected], executed, atol=1e-6, rtol=0)):
+            raise ValueError(f'Random selected action does not match K32 pool: {seed}/{index}')
+    return len(episode['queries'])
