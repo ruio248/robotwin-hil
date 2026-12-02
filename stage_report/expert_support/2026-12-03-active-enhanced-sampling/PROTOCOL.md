@@ -30,4 +30,6 @@ For Failure Q/V, the Historical Final evaluator requires a JSON selection lock w
 
 The prepared EGR-only trainer samples 32 expert observations per update, scoring the expert reference plus all 32 frozen SFT candidates for each observation. It saves 1k/3k/5k/10k checkpoints and a held-out expert-geometry preselection. This preselection is separate from the required Development Oracle comparison and Historical Final lock; no EGR-only training has started yet.
 
+`MC_MATCHED_CONTROL_AUDIT.json` verifies that existing shoes MC-D checkpoints at 10k steps exist for all three protocol seeds, use the exact 90/10 D100 split, and share the frozen discriminator normalization. Their source trainer uses AdamW, batch size 256, learning rate `1e-4`, weight decay `1e-4`, and gradient clipping at 1. They are eligible as the matched MC-only control only if the final MC+EGR trainer preserves those supervised settings; this equivalence must be checked before the Phase 5 comparison.
+
 Historical Final was viewed by previous studies; it is a retrospective held-out split rather than a fresh blind test. New models receive offline Oracle evaluation only. The new training environment-interaction count is zero. All phases preserve raw negative results and keep checkpoint and source hashes for reconstruction.
