@@ -28,4 +28,6 @@ All new shoes models use three fixed seeds (1042, 2042, 3042), 10,000 updates, a
 
 For Failure Q/V, the Historical Final evaluator requires a JSON selection lock with `kind`, `seed`, `step`, `checkpoint_sha256`, `anchor_plan_sha256`, `development_result`, `development_result_sha256`, and a nonempty `selection_rule`. It verifies that the referenced Development result covers eight anchors and was produced by that exact checkpoint. The lock must be written after checkpoint selection and before any Historical Final evaluation.
 
+The prepared EGR-only trainer samples 32 expert observations per update, scoring the expert reference plus all 32 frozen SFT candidates for each observation. It saves 1k/3k/5k/10k checkpoints and a held-out expert-geometry preselection. This preselection is separate from the required Development Oracle comparison and Historical Final lock; no EGR-only training has started yet.
+
 Historical Final was viewed by previous studies; it is a retrospective held-out split rather than a fresh blind test. New models receive offline Oracle evaluation only. The new training environment-interaction count is zero. All phases preserve raw negative results and keep checkpoint and source hashes for reconstruction.
