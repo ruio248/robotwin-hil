@@ -1,0 +1,380 @@
+{
+  "old": {
+    "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/failure_shoes_20261129/place_dual_shoes/models/d.pt",
+    "train": {
+      "query": {
+        "state_auc": 0.9990359122680165,
+        "state_bce": 0.11591888404027213,
+        "episode_balanced_bce": 0.09060312708466811,
+        "mean_score_success": 0.026522367829032677,
+        "mean_score_failure": 0.9035276940816807,
+        "score_quantiles": [
+          0.008735493756830692,
+          0.00997559931129217,
+          0.012644888833165169,
+          0.05444319173693657,
+          0.9636947512626648,
+          0.9887018203735352,
+          0.9915086030960083,
+          0.9920685410499572,
+          0.9928998947143555
+        ],
+        "saturation_fraction": 0.18535735037768739,
+        "states": 1721,
+        "episodes": 40,
+        "prefix_1_episode_auc": 0.9598997493734336,
+        "prefix_1_episodes": 40,
+        "prefix_50_episode_auc": 1.0,
+        "prefix_50_episodes": 40,
+        "prefix_100_episode_auc": 1.0,
+        "prefix_100_episodes": 40,
+        "prefix_200_episode_auc": 1.0,
+        "prefix_200_episodes": 40
+      }
+    },
+    "validation": {
+      "query": {
+        "state_auc": 0.841743119266055,
+        "state_bce": 0.8179081557964625,
+        "episode_balanced_bce": 0.6357314353806907,
+        "mean_score_success": 0.15224127704704846,
+        "mean_score_failure": 0.5951538743482282,
+        "score_quantiles": [
+          0.009354701265692711,
+          0.009981230981647968,
+          0.013855060562491417,
+          0.05106154456734657,
+          0.37656304240226746,
+          0.9694939255714417,
+          0.9904815912246704,
+          0.9917000460624695,
+          0.9918593764305115
+        ],
+        "saturation_fraction": 0.08068459657701711,
+        "states": 409,
+        "episodes": 10,
+        "prefix_1_episode_auc": 0.4,
+        "prefix_1_episodes": 10,
+        "prefix_50_episode_auc": 0.56,
+        "prefix_50_episodes": 10,
+        "prefix_100_episode_auc": 0.72,
+        "prefix_100_episodes": 10,
+        "prefix_200_episode_auc": 0.72,
+        "prefix_200_episodes": 10
+      }
+    },
+    "heldout": {
+      "intermediate": {
+        "state_auc": 0.7858841047083786,
+        "state_bce": 0.7905698773746004,
+        "episode_balanced_bce": 0.7013641528910248,
+        "mean_score_success": 0.28931177712970374,
+        "mean_score_failure": 0.6927553982317197,
+        "score_quantiles": [
+          0.008510365150868893,
+          0.010810059523209929,
+          0.016808424424380065,
+          0.08877567946910858,
+          0.8064256012439728,
+          0.9852722436189651,
+          0.9911311894655228,
+          0.9918310290575028,
+          0.9925594329833984
+        ],
+        "saturation_fraction": 0.11830357142857142,
+        "states": 8512,
+        "episodes": 50,
+        "prefix_1_episode_auc": null,
+        "prefix_1_episodes": 0,
+        "prefix_50_episode_auc": 0.6233974358974359,
+        "prefix_50_episodes": 50,
+        "prefix_100_episode_auc": 0.6073717948717949,
+        "prefix_100_episodes": 50,
+        "prefix_200_episode_auc": 0.6698717948717948,
+        "prefix_200_episodes": 50
+      },
+      "query": {
+        "state_auc": 0.7817793987621574,
+        "state_bce": 0.8047126428802982,
+        "episode_balanced_bce": 0.7063592899752673,
+        "mean_score_success": 0.2774690719433771,
+        "mean_score_failure": 0.6822825001869112,
+        "score_quantiles": [
+          0.008296532556414604,
+          0.011099058585241437,
+          0.01606078175827861,
+          0.08325440995395184,
+          0.7631065845489502,
+          0.9845778942108154,
+          0.9911003440618515,
+          0.9917746669054032,
+          0.9923003911972046
+        ],
+        "saturation_fraction": 0.11728971962616823,
+        "states": 2140,
+        "episodes": 50,
+        "prefix_1_episode_auc": 0.5320512820512822,
+        "prefix_1_episodes": 50,
+        "prefix_50_episode_auc": 0.6009615384615384,
+        "prefix_50_episodes": 50,
+        "prefix_100_episode_auc": 0.5993589743589743,
+        "prefix_100_episodes": 50,
+        "prefix_200_episode_auc": 0.6618589743589743,
+        "prefix_200_episodes": 50
+      }
+    },
+    "train_validation_bce_gap": 0.7019892717561903
+  },
+  "str10": {
+    "checkpoint": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10.pt",
+    "train": {
+      "query": {
+        "state_auc": 0.981329408118996,
+        "state_bce": 0.20337003734527695,
+        "episode_balanced_bce": 0.18647926579487145,
+        "mean_score_success": 0.1305724731010108,
+        "mean_score_failure": 0.859826189196772,
+        "score_quantiles": [
+          0.026214929297566414,
+          0.031268616765737535,
+          0.044790592044591904,
+          0.21635636687278748,
+          0.932356059551239,
+          0.9791814088821411,
+          0.9846646189689636,
+          0.9860613703727722,
+          0.9869917631149292
+        ],
+        "saturation_fraction": 0.0,
+        "states": 1721,
+        "episodes": 40,
+        "prefix_1_episode_auc": 0.8521303258145364,
+        "prefix_1_episodes": 40,
+        "prefix_50_episode_auc": 0.9223057644110276,
+        "prefix_50_episodes": 40,
+        "prefix_100_episode_auc": 1.0,
+        "prefix_100_episodes": 40,
+        "prefix_200_episode_auc": 1.0,
+        "prefix_200_episodes": 40
+      }
+    },
+    "validation": {
+      "query": {
+        "state_auc": 0.8425382262996941,
+        "state_bce": 0.5637949962867091,
+        "episode_balanced_bce": 0.4994440150361797,
+        "mean_score_success": 0.24085564667000137,
+        "mean_score_failure": 0.6791158741588393,
+        "score_quantiles": [
+          0.028770845383405685,
+          0.03463951975107193,
+          0.05160047486424446,
+          0.17352285981178284,
+          0.5901104807853699,
+          0.9645318984985352,
+          0.9821630954742432,
+          0.9838334107398987,
+          0.9848058819770813
+        ],
+        "saturation_fraction": 0.0,
+        "states": 409,
+        "episodes": 10,
+        "prefix_1_episode_auc": 0.64,
+        "prefix_1_episodes": 10,
+        "prefix_50_episode_auc": 0.68,
+        "prefix_50_episodes": 10,
+        "prefix_100_episode_auc": 0.76,
+        "prefix_100_episodes": 10,
+        "prefix_200_episode_auc": 0.72,
+        "prefix_200_episodes": 10
+      }
+    },
+    "heldout": {
+      "intermediate": {
+        "state_auc": 0.797515002877844,
+        "state_bce": 0.5808541435023226,
+        "episode_balanced_bce": 0.580609161500554,
+        "mean_score_success": 0.3627415680683966,
+        "mean_score_failure": 0.7311914874676567,
+        "score_quantiles": [
+          0.027566658332943916,
+          0.03897309508174658,
+          0.05978651568293571,
+          0.2454138956964016,
+          0.8082677125930786,
+          0.9730611145496368,
+          0.9833987146615982,
+          0.9850326663255692,
+          0.9869608879089355
+        ],
+        "saturation_fraction": 0.0,
+        "states": 8512,
+        "episodes": 50,
+        "prefix_1_episode_auc": null,
+        "prefix_1_episodes": 0,
+        "prefix_50_episode_auc": 0.5913461538461539,
+        "prefix_50_episodes": 50,
+        "prefix_100_episode_auc": 0.625,
+        "prefix_100_episodes": 50,
+        "prefix_200_episode_auc": 0.7003205128205128,
+        "prefix_200_episodes": 50
+      },
+      "query": {
+        "state_auc": 0.7927232537577364,
+        "state_bce": 0.5905739557650669,
+        "episode_balanced_bce": 0.5819914221855769,
+        "mean_score_success": 0.3561513854736655,
+        "mean_score_failure": 0.7218965933383562,
+        "score_quantiles": [
+          0.027761077508330345,
+          0.03969412174075842,
+          0.06201194003224373,
+          0.24353597685694695,
+          0.7853201031684875,
+          0.9717261344194412,
+          0.9833615899085999,
+          0.9850683909654617,
+          0.986806333065033
+        ],
+        "saturation_fraction": 0.0,
+        "states": 2140,
+        "episodes": 50,
+        "prefix_1_episode_auc": 0.5096153846153846,
+        "prefix_1_episodes": 50,
+        "prefix_50_episode_auc": 0.6458333333333333,
+        "prefix_50_episodes": 50,
+        "prefix_100_episode_auc": 0.6410256410256411,
+        "prefix_100_episodes": 50,
+        "prefix_200_episode_auc": 0.6955128205128206,
+        "prefix_200_episodes": 50
+      }
+    },
+    "train_validation_bce_gap": 0.3604249589414322
+  },
+  "str2": {
+    "checkpoint": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2.pt",
+    "train": {
+      "query": {
+        "state_auc": 0.9813569534827669,
+        "state_bce": 0.2089177852783052,
+        "episode_balanced_bce": 0.18636422937849767,
+        "mean_score_success": 0.11932820910002043,
+        "mean_score_failure": 0.8552551262110235,
+        "score_quantiles": [
+          0.02196139097213745,
+          0.027130044624209405,
+          0.037031300365924835,
+          0.20497837662696838,
+          0.9364929795265198,
+          0.9794475436210632,
+          0.9847580194473267,
+          0.9862752318382263,
+          0.9872293472290039
+        ],
+        "saturation_fraction": 0.0,
+        "states": 1721,
+        "episodes": 40,
+        "prefix_1_episode_auc": 0.862155388471178,
+        "prefix_1_episodes": 40,
+        "prefix_50_episode_auc": 0.93734335839599,
+        "prefix_50_episodes": 40,
+        "prefix_100_episode_auc": 1.0,
+        "prefix_100_episodes": 40,
+        "prefix_200_episode_auc": 1.0,
+        "prefix_200_episodes": 40
+      }
+    },
+    "validation": {
+      "query": {
+        "state_auc": 0.8502140672782875,
+        "state_bce": 0.5959422399417731,
+        "episode_balanced_bce": 0.5047551150290721,
+        "mean_score_success": 0.20862802075341755,
+        "mean_score_failure": 0.6555347028126319,
+        "score_quantiles": [
+          0.024744706228375435,
+          0.029267137721180916,
+          0.0395622618496418,
+          0.1610424965620041,
+          0.5357925295829773,
+          0.9579035043716431,
+          0.9816978693008422,
+          0.9846281147003174,
+          0.9852960705757141
+        ],
+        "saturation_fraction": 0.0,
+        "states": 409,
+        "episodes": 10,
+        "prefix_1_episode_auc": 0.68,
+        "prefix_1_episodes": 10,
+        "prefix_50_episode_auc": 0.68,
+        "prefix_50_episodes": 10,
+        "prefix_100_episode_auc": 0.76,
+        "prefix_100_episodes": 10,
+        "prefix_200_episode_auc": 0.72,
+        "prefix_200_episodes": 10
+      }
+    },
+    "heldout": {
+      "intermediate": {
+        "state_auc": 0.8017352411746117,
+        "state_bce": 0.5957944864226692,
+        "episode_balanced_bce": 0.5684856198350168,
+        "mean_score_success": 0.33054336647562105,
+        "mean_score_failure": 0.7187727901153267,
+        "score_quantiles": [
+          0.023154711350798607,
+          0.032860856093466284,
+          0.05040238741785288,
+          0.21036625653505325,
+          0.7780008316040039,
+          0.9722830355167389,
+          0.9837842643260956,
+          0.9854836297035218,
+          0.9868850708007812
+        ],
+        "saturation_fraction": 0.0,
+        "states": 8512,
+        "episodes": 50,
+        "prefix_1_episode_auc": null,
+        "prefix_1_episodes": 0,
+        "prefix_50_episode_auc": 0.6185897435897436,
+        "prefix_50_episodes": 50,
+        "prefix_100_episode_auc": 0.6490384615384616,
+        "prefix_100_episodes": 50,
+        "prefix_200_episode_auc": 0.7131410256410257,
+        "prefix_200_episodes": 50
+      },
+      "query": {
+        "state_auc": 0.7975154730327144,
+        "state_bce": 0.6050680947539866,
+        "episode_balanced_bce": 0.5719848467899369,
+        "mean_score_success": 0.324052260835366,
+        "mean_score_failure": 0.7114651158655014,
+        "score_quantiles": [
+          0.024375498294830322,
+          0.03228867691010237,
+          0.051435704715549944,
+          0.2044784612953663,
+          0.7487423419952393,
+          0.971031978726387,
+          0.9835962533950806,
+          0.9852861988544465,
+          0.986868679523468
+        ],
+        "saturation_fraction": 0.0,
+        "states": 2140,
+        "episodes": 50,
+        "prefix_1_episode_auc": 0.4487179487179487,
+        "prefix_1_episodes": 50,
+        "prefix_50_episode_auc": 0.6378205128205128,
+        "prefix_50_episodes": 50,
+        "prefix_100_episode_auc": 0.6666666666666667,
+        "prefix_100_episodes": 50,
+        "prefix_200_episode_auc": 0.7099358974358975,
+        "prefix_200_episodes": 50
+      }
+    },
+    "train_validation_bce_gap": 0.3870244546634679
+  }
+}

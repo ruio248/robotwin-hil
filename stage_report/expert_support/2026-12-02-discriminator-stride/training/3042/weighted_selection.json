@@ -1,0 +1,136 @@
+{
+  "historical_checkpoint_step": 100,
+  "historical_validation_metrics": {
+    "auc": 0.8416240667545022,
+    "bce": 0.6357314070040828,
+    "success_mean": 0.15303278104867526,
+    "failure_mean": 0.5951538855054725,
+    "saturation": 0.07004329004329005,
+    "initial_auc": 0.4,
+    "first5_auc": 0.5504
+  },
+  "groups": {
+    "stride10": {
+      "selected": 50,
+      "checkpoints": [
+        {
+          "step": 50,
+          "validation_balanced_bce": 0.4994440134206724,
+          "validation_balanced_auc": 0.8424625760712723,
+          "validation_state_bce": 0.5637949705123901,
+          "validation_state_auc": 0.8425382262996941
+        },
+        {
+          "step": 100,
+          "validation_balanced_bce": 0.5793706443294389,
+          "validation_balanced_auc": 0.8364330259112874,
+          "validation_state_bce": 0.6066238284111023,
+          "validation_state_auc": 0.836269113149847
+        },
+        {
+          "step": 200,
+          "validation_balanced_bce": 0.7491453365337937,
+          "validation_balanced_auc": 0.8373645774515346,
+          "validation_state_bce": 0.7043442130088806,
+          "validation_state_auc": 0.8370642201834863
+        },
+        {
+          "step": 500,
+          "validation_balanced_bce": 1.0163703274354077,
+          "validation_balanced_auc": 0.828186900056466,
+          "validation_state_bce": 1.081015706062317,
+          "validation_state_auc": 0.8279510703363914
+        },
+        {
+          "step": 1000,
+          "validation_balanced_bce": 1.2467062133871014,
+          "validation_balanced_auc": 0.8246645335340995,
+          "validation_state_bce": 1.3050472736358643,
+          "validation_state_auc": 0.824525993883792
+        },
+        {
+          "step": 3000,
+          "validation_balanced_bce": 1.687513119130963,
+          "validation_balanced_auc": 0.8204371666980369,
+          "validation_state_bce": 1.7753069400787354,
+          "validation_state_auc": 0.8203363914373089
+        },
+        {
+          "step": 5000,
+          "validation_balanced_bce": 1.9765067259856255,
+          "validation_balanced_auc": 0.8173130685739389,
+          "validation_state_bce": 2.0603437423706055,
+          "validation_state_auc": 0.8172782874617737
+        },
+        {
+          "step": 10000,
+          "validation_balanced_bce": 2.5492210061979996,
+          "validation_balanced_auc": 0.8140425999121659,
+          "validation_state_bce": 2.64365553855896,
+          "validation_state_auc": 0.8140672782874617
+        }
+      ]
+    },
+    "stride2": {
+      "selected": 50,
+      "checkpoints": [
+        {
+          "step": 50,
+          "validation_balanced_bce": 0.5047551136308204,
+          "validation_balanced_auc": 0.8501037078863172,
+          "validation_state_bce": 0.5959422588348389,
+          "validation_state_auc": 0.8502140672782875
+        },
+        {
+          "step": 100,
+          "validation_balanced_bce": 0.5859510157909757,
+          "validation_balanced_auc": 0.8331312503921207,
+          "validation_state_bce": 0.6517149806022644,
+          "validation_state_auc": 0.8332721712538226
+        },
+        {
+          "step": 200,
+          "validation_balanced_bce": 0.81375793973076,
+          "validation_balanced_auc": 0.819384904950123,
+          "validation_state_bce": 0.9867057800292969,
+          "validation_state_auc": 0.8193883792048929
+        },
+        {
+          "step": 500,
+          "validation_balanced_bce": 0.9700150298831451,
+          "validation_balanced_auc": 0.8414881736620872,
+          "validation_state_bce": 1.0096014738082886,
+          "validation_state_auc": 0.8415596330275228
+        },
+        {
+          "step": 1000,
+          "validation_balanced_bce": 1.0994253881288594,
+          "validation_balanced_auc": 0.8503928728276561,
+          "validation_state_bce": 1.1407102346420288,
+          "validation_state_auc": 0.8503058103975535
+        },
+        {
+          "step": 3000,
+          "validation_balanced_bce": 1.4238917979685402,
+          "validation_balanced_auc": 0.8476465901248517,
+          "validation_state_bce": 1.4728530645370483,
+          "validation_state_auc": 0.8476452599388379
+        },
+        {
+          "step": 5000,
+          "validation_balanced_bce": 1.6538152336938932,
+          "validation_balanced_auc": 0.8467798481711531,
+          "validation_state_bce": 1.717323899269104,
+          "validation_state_auc": 0.8467889908256883
+        },
+        {
+          "step": 10000,
+          "validation_balanced_bce": 2.207301930797761,
+          "validation_balanced_auc": 0.8427064433151396,
+          "validation_state_bce": 2.279524564743042,
+          "validation_state_auc": 0.8427217125382265
+        }
+      ]
+    }
+  }
+}

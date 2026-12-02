@@ -1,0 +1,275 @@
+{
+  "experiment": "B",
+  "checkpoints": [
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10.pt",
+      "sha256": "d62d16b2f8db6500cf521c411121c7a56a03199548e24493dbe66f95d196978c",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_100.pt",
+      "sha256": "db765a224920ed00222e447c1714712553104e62c99b1c8e55cfb9b003da2bb8",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_1000.pt",
+      "sha256": "66361994f78b90362706d0474209ce4cac31f3cf6bd3c79da245ff85067c0156",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_10000.pt",
+      "sha256": "32e3bb48a9b40ff33cbe59b9b4234dc899aa54c0bbbbebe6795bb7a7e5887b96",
+      "bytes": 2128294
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_200.pt",
+      "sha256": "c5a4475bd8fad1c0138f78047f271337f142f349eeffc379ed1c0ab5c011149e",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_3000.pt",
+      "sha256": "1cfddb3219d47c0c23aab3ffeb94330e46cd9f2caee66a99dbc8a5f125cdf55f",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_50.pt",
+      "sha256": "d62d16b2f8db6500cf521c411121c7a56a03199548e24493dbe66f95d196978c",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_500.pt",
+      "sha256": "28904dca9736d6e38d27823e27b495f255021d1fd49ce88bb4c388ef91d58125",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride10_5000.pt",
+      "sha256": "af63cff673f6171a6b5d1efe0f7ae9f63b7e1e8607bb6e26e79b95df1cf2be97",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2.pt",
+      "sha256": "cb6b55243e5bb0c4807b4ea997a7b7cae0bebd5009554728170ca1188970b219",
+      "bytes": 2127950
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_100.pt",
+      "sha256": "4d0e580bc61aca92ccbceec51f30621cbf7f1cd69b12d28100535b236d5dc160",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_1000.pt",
+      "sha256": "e50c428f6c3557c9b9651e89b049f8f551f337a715c73fcb1c85dff360c3fbf6",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_10000.pt",
+      "sha256": "d5c219f476b49873ead944823d8c2b4ba5aa0f38f27af424a1139c7454a0a960",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_200.pt",
+      "sha256": "ce65b9b04b75e684e4709b3acdee1cd327e7733ef05292f6e6b6d1ccd13fee73",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_3000.pt",
+      "sha256": "583163e00256de5648d8378cb136445a492c340edf7357a89e8d8c7ec3fd422d",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_50.pt",
+      "sha256": "cb6b55243e5bb0c4807b4ea997a7b7cae0bebd5009554728170ca1188970b219",
+      "bytes": 2127950
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_500.pt",
+      "sha256": "f8e4441efef04f10d58177a75ca4cc86b367814ef48ebd4fd47456f8daf5db93",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed1042/d_stride2_5000.pt",
+      "sha256": "704a9371402cbead006c9c51073c2e9d148eb512af8aeb00510283e21343404e",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10.pt",
+      "sha256": "b617e804fd9c730b33c8383b853f7c81ca12c8281fa9105a3a102344bde2fdb0",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_100.pt",
+      "sha256": "6ee362b8c2e255375e131be05db0dbb1871938eea45b808a90c7d2969b6ac73d",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_1000.pt",
+      "sha256": "b37584e4ade130ebe1d0108f893362a6effa3b38d736da7420115b017e479b26",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_10000.pt",
+      "sha256": "ee2d06a56157e3f4d4e16ed657291282df88ed6b417509e8f1cf64a975a551db",
+      "bytes": 2128294
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_200.pt",
+      "sha256": "1b5e30faeffc3ff40e5736ae268951f80872f39f8554118467227a5ec11c4b77",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_3000.pt",
+      "sha256": "c01c9d488ae322b3d82edf41a7d544c0336e82427391372f9845f78c189bbfa6",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_50.pt",
+      "sha256": "b617e804fd9c730b33c8383b853f7c81ca12c8281fa9105a3a102344bde2fdb0",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_500.pt",
+      "sha256": "133ee0373ebbdb1c85b0e867ce04a3fb05a15f50ae87d31bba4c3e9778c5581b",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride10_5000.pt",
+      "sha256": "546aa857944b6bb20c9d7ef0b192a99083998f420b47eb3cd48d38a428f87670",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2.pt",
+      "sha256": "1f6b517484701ffe0097da42382d5ce67e85713e15ea860ab13861f487b0a8c8",
+      "bytes": 2127950
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_100.pt",
+      "sha256": "4177e3a2d66fcd74baa638b8983e4e2087d4493758cba0d6876716ef9dc8afc8",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_1000.pt",
+      "sha256": "2647752092cfa3d6efd669ccf35b18c59132f9e5670958b3251aaf9ffd576ca4",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_10000.pt",
+      "sha256": "ee62e2ec27ae9ced9e7999b3b3b57c8b69951c9902c5fa66e7360e84e2d15489",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_200.pt",
+      "sha256": "14e0217ed22e2a3d89f51e7e3372f78a968e35618886a4337619f3350bcea454",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_3000.pt",
+      "sha256": "2edd9348457c211db0a0cc635f86a6e35ffac6d7b5c9fbe602320a12247deb20",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_50.pt",
+      "sha256": "1f6b517484701ffe0097da42382d5ce67e85713e15ea860ab13861f487b0a8c8",
+      "bytes": 2127950
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_500.pt",
+      "sha256": "e50243dc723b037c70cfe663013d41f0fa15e2853e31b9d0cd4c5436418ec210",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed2042/d_stride2_5000.pt",
+      "sha256": "849b64c8fe6f446cd4745faeb50539ae310c826c48e16ffc7161b48d160b1085",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10.pt",
+      "sha256": "390a24ade9cdb2028177dbe7b45af62fda75508903c15bfbb0cb73fc1a39776f",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_100.pt",
+      "sha256": "163bf69ec3e139345d099f59cbc45c120a39b37b24cb65cd71a7ec870d85ae1f",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_1000.pt",
+      "sha256": "f4e7ef1471b695efbdd03d159db92b96287f063d04a425e19be439302479521e",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_10000.pt",
+      "sha256": "331e9ff45be238830f2bb9fc6ddd076c64cefc68208acf84f553931aed1dfa7d",
+      "bytes": 2128294
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_200.pt",
+      "sha256": "d77b421d6c80a64ac658c672f1e9cd86582f6fcc5d0868e1abc95a454acdafdf",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_3000.pt",
+      "sha256": "1c2ed4d7d575b40f9718b75cda1a46b0058645b02e591d5a1f66b5b2d4826da7",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_50.pt",
+      "sha256": "390a24ade9cdb2028177dbe7b45af62fda75508903c15bfbb0cb73fc1a39776f",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_500.pt",
+      "sha256": "b1137f648aabd603f67497c2358fa1c8964818e0ef67e493d6ec0d6da49da915",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride10_5000.pt",
+      "sha256": "24fdee7d7e7aaae51127d836711399cf908d378178cdfcaa210745fe55bf1c58",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2.pt",
+      "sha256": "1ee3d9a97554f211d764e399e9d9e3ee400e4d499c51ea6fa385df50b02bb32e",
+      "bytes": 2127950
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_100.pt",
+      "sha256": "749d4ae0bc487ab95b21bfd799d901c824cbbd124d75452608867c144d8cbb2d",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_1000.pt",
+      "sha256": "5b3eefd34b8d0d2c0f89f91dca4365f7eb4387b53104a2910248e265c5567dce",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_10000.pt",
+      "sha256": "215a5463c8df0f23406b7ba94b11bb96dc09e34cb0d9f0c48037d43bff653cd1",
+      "bytes": 2128208
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_200.pt",
+      "sha256": "f4a35182771165316318375122dd476bcc605bb90aa7601b02b36ce231f75e75",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_3000.pt",
+      "sha256": "1a4da8c66771ded5e227eb1f2161fa19ec09a0d53e47b9c4759d60c060b9a91f",
+      "bytes": 2127994
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_50.pt",
+      "sha256": "1ee3d9a97554f211d764e399e9d9e3ee400e4d499c51ea6fa385df50b02bb32e",
+      "bytes": 2127950
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_500.pt",
+      "sha256": "aa01d28166b8dd2a63bc67b6c7e6a8a6d5f3eb7f522273592416eaa243f947db",
+      "bytes": 2127972
+    },
+    {
+      "path": "/hdd/robotwin-hil-worktrees/advantage-dstride-20261202/results/d_stride_seed3042/d_stride2_5000.pt",
+      "sha256": "51fb4af760b90d623a0fd85c33dd9ca6f5001c2d8a538a7bc5a588b8ec5bfe56",
+      "bytes": 2127994
+    }
+  ]
+}

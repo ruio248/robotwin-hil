@@ -1,0 +1,31 @@
+{
+  "value_folds": 5,
+  "episodes_per_fold": 18,
+  "value_updates": 5000,
+  "advantage_updates": 10000,
+  "seeds": [
+    1042,
+    2042,
+    3042
+  ],
+  "methods": [
+    "mc",
+    "td"
+  ],
+  "strides": [
+    10,
+    2
+  ],
+  "checkpoints": [
+    1000,
+    3000,
+    5000,
+    10000
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 256,
+  "gradient_clip": 1,
+  "gamma": 0.9
+}

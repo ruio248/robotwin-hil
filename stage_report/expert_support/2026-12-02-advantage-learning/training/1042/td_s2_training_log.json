@@ -1,0 +1,22 @@
+{
+  "source": "checkpoint curve written during training",
+  "seed": 1042,
+  "records": [
+    {
+      "step": 1000,
+      "loss": 0.9645477533340454
+    },
+    {
+      "step": 3000,
+      "loss": 0.304909348487854
+    },
+    {
+      "step": 5000,
+      "loss": 0.1836237609386444
+    },
+    {
+      "step": 10000,
+      "loss": 0.0979432463645935
+    }
+  ]
+}

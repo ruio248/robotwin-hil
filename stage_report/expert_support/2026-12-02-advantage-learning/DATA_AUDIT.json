@@ -1,0 +1,14 @@
+{
+  "d_train_episodes": 40,
+  "d_validation_episodes": 10,
+  "q_train_episodes": 90,
+  "q_validation_episodes": 10,
+  "old_d_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "split_sha256": "dd12651bf1b46061a490dd9a44bd51a92ddc563fe39d7c2309ca5c049f5614a4",
+  "stride2_transition_sha256": "cfe3bee775abeb7bc7fb003e5ef0ae918a47ab723000b2f7ef04057140eb20e2",
+  "oracle_anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "stride10_rows": 3861,
+  "stride2_rows": 18536,
+  "folds_sha256": "4163d75c32d5a19898a4a2d7438a135d2d90d74ac7bb49e50a05a223a91edfc1",
+  "source_manifest_sha256": "97a9c4ccdc9e8e9112f56c698fa0acea5623f433b43baec1ea645fa08cb83f16"
+}

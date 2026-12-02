@@ -1,0 +1,266 @@
+{
+  "rule": "Per method and stride, choose checkpoint step by the mean Development failure selection gain over three seeds; mean Max-minus-Min failure-rate difference breaks ties. Retain all three seeds.",
+  "development_sha256": "5f97ea1a749eb89354d7d17e28ee0050c523b821e619bbce6b8ddbb4e698d922",
+  "groups": {
+    "mc_s10": {
+      "selected_step": 5000,
+      "choices": [
+        {
+          "step": 1000,
+          "mean_gain": 0.028971354166666668,
+          "mean_direction": -0.015625,
+          "per_seed_gain": [
+            0.0185546875,
+            -0.0126953125,
+            0.0810546875
+          ],
+          "per_seed_direction": [
+            -0.015625,
+            -0.046875,
+            0.015625
+          ]
+        },
+        {
+          "step": 3000,
+          "mean_gain": 0.0185546875,
+          "mean_direction": -0.052083333333333336,
+          "per_seed_gain": [
+            0.0341796875,
+            0.0029296875,
+            0.0185546875
+          ],
+          "per_seed_direction": [
+            -0.046875,
+            -0.046875,
+            -0.0625
+          ]
+        },
+        {
+          "step": 5000,
+          "mean_gain": 0.0654296875,
+          "mean_direction": 0.0,
+          "per_seed_gain": [
+            0.0654296875,
+            0.0498046875,
+            0.0810546875
+          ],
+          "per_seed_direction": [
+            -0.015625,
+            0.015625,
+            0.0
+          ]
+        },
+        {
+          "step": 10000,
+          "mean_gain": 0.055013020833333336,
+          "mean_direction": 0.005208333333333333,
+          "per_seed_gain": [
+            0.0654296875,
+            0.0498046875,
+            0.0498046875
+          ],
+          "per_seed_direction": [
+            -0.015625,
+            -0.015625,
+            0.046875
+          ]
+        }
+      ]
+    },
+    "mc_s2": {
+      "selected_step": 3000,
+      "choices": [
+        {
+          "step": 1000,
+          "mean_gain": 0.055013020833333336,
+          "mean_direction": 0.005208333333333333,
+          "per_seed_gain": [
+            0.0654296875,
+            0.0654296875,
+            0.0341796875
+          ],
+          "per_seed_direction": [
+            0.015625,
+            -0.015625,
+            0.015625
+          ]
+        },
+        {
+          "step": 3000,
+          "mean_gain": 0.07584635416666667,
+          "mean_direction": 0.020833333333333332,
+          "per_seed_gain": [
+            0.0966796875,
+            0.0810546875,
+            0.0498046875
+          ],
+          "per_seed_direction": [
+            0.03125,
+            0.03125,
+            0.0
+          ]
+        },
+        {
+          "step": 5000,
+          "mean_gain": 0.07063802083333333,
+          "mean_direction": 0.015625,
+          "per_seed_gain": [
+            0.0810546875,
+            0.0966796875,
+            0.0341796875
+          ],
+          "per_seed_direction": [
+            0.03125,
+            0.0625,
+            -0.046875
+          ]
+        },
+        {
+          "step": 10000,
+          "mean_gain": 0.028971354166666668,
+          "mean_direction": -0.046875,
+          "per_seed_gain": [
+            0.0029296875,
+            0.0498046875,
+            0.0341796875
+          ],
+          "per_seed_direction": [
+            0.0,
+            -0.015625,
+            -0.125
+          ]
+        }
+      ]
+    },
+    "td_s10": {
+      "selected_step": 1000,
+      "choices": [
+        {
+          "step": 1000,
+          "mean_gain": 0.0654296875,
+          "mean_direction": 0.036458333333333336,
+          "per_seed_gain": [
+            0.0810546875,
+            0.0810546875,
+            0.0341796875
+          ],
+          "per_seed_direction": [
+            0.0625,
+            0.078125,
+            -0.03125
+          ]
+        },
+        {
+          "step": 3000,
+          "mean_gain": 0.028971354166666668,
+          "mean_direction": -0.005208333333333333,
+          "per_seed_gain": [
+            0.0341796875,
+            0.0654296875,
+            -0.0126953125
+          ],
+          "per_seed_direction": [
+            -0.015625,
+            0.125,
+            -0.125
+          ]
+        },
+        {
+          "step": 5000,
+          "mean_gain": 0.013346354166666666,
+          "mean_direction": -0.020833333333333332,
+          "per_seed_gain": [
+            0.0029296875,
+            0.0654296875,
+            -0.0283203125
+          ],
+          "per_seed_direction": [
+            -0.046875,
+            0.125,
+            -0.140625
+          ]
+        },
+        {
+          "step": 10000,
+          "mean_gain": 0.023763020833333332,
+          "mean_direction": 0.0,
+          "per_seed_gain": [
+            -0.0283203125,
+            0.0654296875,
+            0.0341796875
+          ],
+          "per_seed_direction": [
+            -0.015625,
+            0.0625,
+            -0.046875
+          ]
+        }
+      ]
+    },
+    "td_s2": {
+      "selected_step": 5000,
+      "choices": [
+        {
+          "step": 1000,
+          "mean_gain": 0.07063802083333333,
+          "mean_direction": 0.041666666666666664,
+          "per_seed_gain": [
+            0.1123046875,
+            0.0029296875,
+            0.0966796875
+          ],
+          "per_seed_direction": [
+            0.046875,
+            0.03125,
+            0.046875
+          ]
+        },
+        {
+          "step": 3000,
+          "mean_gain": 0.0341796875,
+          "mean_direction": 0.010416666666666666,
+          "per_seed_gain": [
+            0.0810546875,
+            0.0654296875,
+            -0.0439453125
+          ],
+          "per_seed_direction": [
+            0.0625,
+            0.078125,
+            -0.109375
+          ]
+        },
+        {
+          "step": 5000,
+          "mean_gain": 0.0810546875,
+          "mean_direction": 0.0625,
+          "per_seed_gain": [
+            0.1123046875,
+            0.1123046875,
+            0.0185546875
+          ],
+          "per_seed_direction": [
+            0.140625,
+            0.09375,
+            -0.046875
+          ]
+        },
+        {
+          "step": 10000,
+          "mean_gain": 0.0654296875,
+          "mean_direction": 0.046875,
+          "per_seed_gain": [
+            0.0654296875,
+            0.1435546875,
+            -0.0126953125
+          ],
+          "per_seed_direction": [
+            0.09375,
+            0.171875,
+            -0.125
+          ]
+        }
+      ]
+    }
+  }
+}

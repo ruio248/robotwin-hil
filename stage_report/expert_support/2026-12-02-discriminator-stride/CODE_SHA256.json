@@ -1,0 +1,8 @@
+{
+  "d_stride_ablation.py": "018fe8b3d9b38804b159a3f7132803f983def6c63d61e2e989dfb0593aa2323b",
+  "evaluate_d_stride.py": "ed8b82ba5f166f9efe2fbb162d64f87afefb0d3c98237e88442889e419ba15a4",
+  "historical_fit.py": "e01d7d13be5af50277bf68b6755040d06b4340e21475b6fd948342b687d80fb0",
+  "plot_results.py": "15dd0c00c7eda79388dc1ed3a69427976400118aed5767e100089e622b3e84df",
+  "select_d_weighted.py": "189a393adae1fd7494d8e103316e7a77ec12f92b32e7e40da7d6c867b1dc1d05",
+  "stagnation_d_stride.py": "66c5d819ddc31c80bdb11d9d77d297d2181a886238e427fed4661996de23eeb9"
+}
