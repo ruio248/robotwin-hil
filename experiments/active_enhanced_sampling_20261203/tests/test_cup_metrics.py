@@ -1,0 +1,49 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import numpy as np
+
+from experiments.active_enhanced_sampling_20261203.cup_metrics import (
+    load_mode, paired_bootstrap_difference)
+
+
+class CupMetricsTest(unittest.TestCase):
+    def test_loader_rejects_missing_or_wrong_paired_scene(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            scenes = [{'scene_seed': i, 'instruction': 'cup'} for i in range(2)]
+            batch = root / 'batch_00' / 'trace'
+            batch.mkdir(parents=True)
+            payload = dict(status='complete', infra_error_episodes=0, d_analysis_ready=True,
+                           episodes=[dict(scene_seed=0, instruction='cup', directory='episodes/e0', success=True,
+                                          rollout_failed=False, rollout_steps=100,
+                                          queries=[{'query_index': 0}])])
+            (batch / 'manifest.json').write_text(json.dumps(payload))
+            with self.assertRaises(ValueError):
+                load_mode(root, scenes, batch_size=2)
+            payload['episodes'].append(dict(scene_seed=3, instruction='cup', directory='episodes/e1', success=False,
+                                            rollout_failed=False, rollout_steps=500,
+                                            queries=[{'query_index': 0}]))
+            (batch / 'manifest.json').write_text(json.dumps(payload))
+            with self.assertRaises(ValueError):
+                load_mode(root, scenes, batch_size=2)
+            payload['episodes'][1]['scene_seed'] = 1
+            (batch / 'manifest.json').write_text(json.dumps(payload))
+            result = load_mode(root, scenes, batch_size=2)
+            self.assertEqual([row['success'] for row in result], [True, False])
+
+    def test_paired_bootstrap_preserves_scene_pairing(self):
+        a = np.array([1, 1, 0, 0], dtype=float)
+        b = np.array([0, 1, 0, 0], dtype=float)
+        estimate, low, high = paired_bootstrap_difference(a, b, seed=42, replicates=2000)
+        self.assertAlmostEqual(estimate, 0.25)
+        self.assertGreaterEqual(low, 0)
+        self.assertLessEqual(high, 1)
+        zero = paired_bootstrap_difference(a, a, seed=42, replicates=200)
+        self.assertEqual(zero, (0.0, 0.0, 0.0))
+
+
+if __name__ == '__main__':
+    unittest.main()
