@@ -1,12 +1,40 @@
 import unittest
+import json
+import tempfile
+from pathlib import Path
 
 import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.failure_models import FailureQ, FailureV
-from experiments.active_enhanced_sampling_20261203.failure_oracle import score_items
+from experiments.active_enhanced_sampling_20261203.failure_oracle import (
+    score_items, sha256, validate_development_lock)
 
 
 class FailureOracleTest(unittest.TestCase):
+    def test_final_lock_binds_development_result_and_checkpoint(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            checkpoint = root / 'q.pt'
+            checkpoint.write_bytes(b'frozen checkpoint')
+            saved = dict(kind='q', seed=2042, step=5000)
+            expected = dict(kind='q', seed=2042, step=5000,
+                            checkpoint_sha256=sha256(checkpoint),
+                            anchor_plan_sha256='frozen plan')
+            dev = root / 'development.json'
+            dev.write_text(json.dumps(dict(expected, stage='development', anchor_count=8)))
+            lock = root / 'lock.json'
+            lock.write_text(json.dumps(dict(expected, development_result=str(dev),
+                                            development_result_sha256=sha256(dev),
+                                            selection_rule='minimum validation BCE')))
+            validate_development_lock(lock, checkpoint, saved, 'frozen plan')
+            checkpoint.write_bytes(b'different checkpoint')
+            with self.assertRaisesRegex(ValueError, 'does not match'):
+                validate_development_lock(lock, checkpoint, saved, 'frozen plan')
+            checkpoint.write_bytes(b'frozen checkpoint')
+            dev.write_text(json.dumps(dict(expected, stage='final', anchor_count=4)))
+            with self.assertRaisesRegex(ValueError, 'result changed'):
+                validate_development_lock(lock, checkpoint, saved, 'frozen plan')
+
     def test_q_scores_each_candidate_and_v_is_state_only(self):
         norm = {key: np.zeros(14, dtype=np.float32) for key in ('state_mean', 'action_mean')}
         norm.update({key: np.ones(14, dtype=np.float32) for key in ('state_scale', 'action_scale')})

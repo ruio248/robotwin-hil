@@ -25,6 +25,25 @@ def sha256(path):
     return h.hexdigest()
 
 
+def validate_development_lock(path, checkpoint, saved, anchor_plan_sha256):
+    """Require a frozen Development result for the exact Final checkpoint."""
+    lock = json.loads(Path(path).read_text())
+    dev_path = Path(lock['development_result'])
+    if sha256(dev_path) != lock['development_result_sha256']:
+        raise ValueError('Development result changed after selection lock')
+    development = json.loads(dev_path.read_text())
+    expected = dict(kind=saved['kind'], seed=saved['seed'], step=saved['step'],
+                    checkpoint_sha256=sha256(checkpoint),
+                    anchor_plan_sha256=anchor_plan_sha256)
+    if (development.get('stage') != 'development'
+            or development.get('anchor_count') != 8
+            or any(development.get(key) != value for key, value in expected.items())
+            or any(lock.get(key) != value for key, value in expected.items())
+            or not lock.get('selection_rule')):
+        raise ValueError('Development lock does not match this Final checkpoint')
+    return lock
+
+
 @torch.inference_mode()
 def score_items(model, items, kind):
     if kind not in ('q', 'v'):
@@ -56,8 +75,6 @@ def evaluate(args):
     plan_path = Path(oracle['anchor_plan'])
     if sha256(plan_path) != oracle['anchor_plan_sha256']:
         raise ValueError('Oracle anchor plan changed')
-    if args.stage == 'final' and not args.development_lock.is_file():
-        raise ValueError('Historical Final requires a prior Development selection lock')
     sys.path.insert(0, str(BASE))
     sys.path.insert(0, str(METRICS))
     from evaluate_oracle import load_anchor
@@ -71,6 +88,9 @@ def evaluate(args):
     saved = torch.load(args.checkpoint, map_location='cpu', weights_only=False)
     if saved['kind'] != args.kind or saved['source_hash'] != sha256(args.manifest):
         raise ValueError('Failure checkpoint source or kind changed')
+    if args.stage == 'final':
+        validate_development_lock(args.development_lock, args.checkpoint, saved,
+                                  oracle['anchor_plan_sha256'])
     model = FailureQ(saved['normalization']) if args.kind == 'q' else FailureV(saved['normalization'])
     model.load_state_dict(saved['model'])
     model.eval()
