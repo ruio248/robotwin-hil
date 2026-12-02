@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
+from .cup_batches import random_selection_index
 from .cup_metrics import (attach_physics, load_mode, max_replay_query_error,
                           validate_random_pool)
 
@@ -60,7 +61,8 @@ def summarize(scenes_path, formal_root, replay_root, mode):
                         candidate_hash = str(pool['candidate_sha256'])
                         microbatch_hashes = [str(value) for value in pool['noise_sha256']]
                         chosen = int(pool['selected'])
-                    if (len(microbatch_hashes) != 8
+                    if (chosen != random_selection_index(seed, index)
+                            or len(microbatch_hashes) != 8
                             or len(set(microbatch_hashes)) != 8
                             or len(np.unique(actions.reshape(32, -1), axis=0)) != 32):
                         raise ValueError(f'Random candidate diversity failed: {seed}/{index}')
