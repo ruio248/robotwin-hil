@@ -6,10 +6,29 @@ from pathlib import Path
 import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.cup_metrics import (
-    load_mode, paired_bootstrap_difference, summarize_success)
+    attach_physics, load_mode, paired_bootstrap_difference, summarize_success)
 
 
 class CupMetricsTest(unittest.TestCase):
+    def test_physics_is_used_only_after_replay_validation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            joint = np.zeros((3, 14), dtype=float)
+            cup = np.array([[.2, 0, .1], [.2, 0, .1], [.2, 0, .1]])
+            coaster = np.zeros((3, 3))
+            np.savez(root / '5.npz', joint=joint, cup=cup, coaster=coaster)
+            audit = dict(scene_seed=5, validated=True, original_steps=2,
+                         original_success=False)
+            (root / '5.json').write_text(json.dumps(audit))
+            rows = [dict(scene_seed=5, success=False, rollout_steps=2, queries=1)]
+            result = attach_physics(rows, root)
+            self.assertEqual(result[0]['failure']['type'], 'no_lift')
+            self.assertEqual(result[0]['low_motion_fraction'], 1.0)
+            audit['validated'] = False
+            (root / '5.json').write_text(json.dumps(audit))
+            with self.assertRaises(ValueError):
+                attach_physics(rows, root)
+
     def test_four_arm_summary_uses_paired_scene_success(self):
         def rows(successes):
             return [dict(scene_seed=i, success=bool(value), rollout_steps=100,

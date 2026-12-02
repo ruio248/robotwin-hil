@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from .cup_batches import complete_batch
+from .cup_physics_metrics import failure_category, low_motion_fraction
 
 
 def load_mode(root, scenes, batch_size=10):
@@ -73,3 +74,26 @@ def summarize_success(cohorts, seed=42, replicates=10000):
                 random_minus_native=comparison('random', 'native'),
                 min_minus_native=comparison('min', 'native'),
                 max_minus_native=comparison('max', 'native'))
+
+
+def attach_physics(rows, replay_root):
+    replay_root = Path(replay_root)
+    output = []
+    for row in rows:
+        seed = int(row['scene_seed'])
+        audit_path = replay_root / f'{seed}.json'
+        archive_path = replay_root / f'{seed}.npz'
+        if not audit_path.is_file() or not archive_path.is_file():
+            raise ValueError(f'Missing validated cup replay for scene {seed}')
+        audit = json.loads(audit_path.read_text())
+        if (not audit['validated'] or int(audit['scene_seed']) != seed
+                or int(audit['original_steps']) != int(row['rollout_steps'])
+                or bool(audit['original_success']) != bool(row['success'])):
+            raise ValueError(f'Cup replay audit does not match official trace: {seed}')
+        with np.load(archive_path) as data:
+            joint, cup, coaster = (data[key] for key in ('joint', 'cup', 'coaster'))
+        if len(joint) != int(row['rollout_steps']) + 1 or cup.shape != coaster.shape or len(cup) != len(joint):
+            raise ValueError(f'Cup replay frame count mismatch: {seed}')
+        output.append(dict(row, low_motion_fraction=low_motion_fraction(joint),
+                           failure=failure_category(cup, coaster, bool(row['success']))))
+    return output
