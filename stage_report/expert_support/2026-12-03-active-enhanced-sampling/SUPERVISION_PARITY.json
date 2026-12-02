@@ -1,0 +1,13 @@
+{
+  "source_asset_manifest_sha256": "6470580454c3badb304e1b58a2a88454df18dcfa231c21a4ffeb0cc8c04ff76f",
+  "split": "validation",
+  "episode_count": 10,
+  "chunk_count": 409,
+  "original_mc_reward_definition": "sigmoid(D(reached query state))",
+  "gamma": 0.9,
+  "actions_identical": true,
+  "failure_labels_identical": true,
+  "episode_ids_identical": true,
+  "reward_max_abs_error": 0.0,
+  "return_max_abs_error": 4.76837158203125e-06
+}
