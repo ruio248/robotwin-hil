@@ -4,10 +4,30 @@ import numpy as np
 import torch
 
 from experiments.active_enhanced_sampling_20261203.failure_models import FailureQ
-from experiments.active_enhanced_sampling_20261203.geometry_training import score_candidate_sets
+from experiments.active_enhanced_sampling_20261203.geometry_training import (
+    score_candidate_sets, train_geometry_step)
 
 
 class GeometryTrainingTest(unittest.TestCase):
+    def test_geometry_update_moves_farther_action_toward_higher_risk(self):
+        class ScalarRisk(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.scale = torch.nn.Parameter(torch.tensor(-1.0))
+
+            def forward(self, features, state, action, remaining_time):
+                return self.scale * action.mean(dim=(1, 2))
+
+        model = ScalarRisk()
+        optimizer = torch.optim.SGD(model.parameters(), lr=0.5)
+        batch = dict(features=torch.zeros(1, 1536), state=torch.zeros(1, 14),
+                     actions=torch.stack((torch.zeros(10, 14), torch.ones(10, 14)))[None],
+                     remaining_time=torch.ones(1), distances=torch.tensor([[0.0, 1.0]]))
+        initial = float(model.scale.detach())
+        loss = train_geometry_step(model, optimizer, batch, delta=0.25)
+        self.assertGreater(loss, 0)
+        self.assertGreater(float(model.scale.detach()), initial)
+
     def test_scores_repeated_state_with_distinct_actions_and_keeps_gradient(self):
         torch.manual_seed(7)
         norm = {key: np.zeros(14, dtype=np.float32) for key in ('state_mean', 'action_mean')}
