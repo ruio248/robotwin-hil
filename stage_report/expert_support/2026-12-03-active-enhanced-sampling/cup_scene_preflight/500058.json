@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500058,
+  "instruction": "Stick the rounded base blue cup onto the round coaster carefully.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.39
+}

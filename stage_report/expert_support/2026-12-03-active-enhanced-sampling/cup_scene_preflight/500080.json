@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500080,
+  "instruction": "Align the plastic cup for drinks and set it down on the small coaster with grain texture",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 3.38
+}

@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500096,
+  "instruction": "Position the medium-sized plastic blue cup squarely on top of the grainy texture coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.392
+}

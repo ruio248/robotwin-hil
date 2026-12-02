@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500050,
+  "instruction": "Relocate the rounded base blue cup precisely onto the coaster made of smooth wood with arm",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 3.385
+}

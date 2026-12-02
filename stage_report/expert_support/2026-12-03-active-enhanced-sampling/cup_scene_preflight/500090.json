@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500090,
+  "instruction": "Align the medium blue cylindrical cup and set it down on the grainy texture coaster",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 3.331
+}

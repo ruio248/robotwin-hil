@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500047,
+  "instruction": "Pick the medium blue cylindrical cup up and drop it on the flat surface gray wooden coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

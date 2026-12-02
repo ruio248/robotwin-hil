@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500087,
+  "instruction": "Drop the rounded base blue cup firmly on the round coaster using arm",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500078,
+  "instruction": "Direct the cup with light blue color to the light gray streaked wooden coaster and let it rest.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.389
+}

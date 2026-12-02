@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500074,
+  "instruction": "Use the arm to put the medium blue cylindrical cup onto the coaster made of smooth wood.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.396
+}

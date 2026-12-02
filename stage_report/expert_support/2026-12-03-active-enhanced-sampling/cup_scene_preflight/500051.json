@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500051,
+  "instruction": "Slide the cup with smooth plastic surface onto the small coaster with grain texture with the arm.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.391
+}

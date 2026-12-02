@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500054,
+  "instruction": "Align the cup with light blue color and set it down on the round coaster with light streaks",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.392
+}

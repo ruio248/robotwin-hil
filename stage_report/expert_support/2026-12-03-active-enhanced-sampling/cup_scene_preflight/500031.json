@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500031,
+  "instruction": "Drop the smooth blue cup for liquids on top of the small coaster with grain texture.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.394
+}

@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500053,
+  "instruction": "Move the cup with light blue color onto the grainy texture coaster with the arm",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

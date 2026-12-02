@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500067,
+  "instruction": "Use an arm to drop the medium-sized plastic blue cup on the coaster with circular shape.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.391
+}

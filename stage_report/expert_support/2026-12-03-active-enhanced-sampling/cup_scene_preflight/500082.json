@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500082,
+  "instruction": "Grab the smooth blue drinking cup, then place it onto the flat surface gray wooden coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.39
+}

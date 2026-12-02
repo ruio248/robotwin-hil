@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500025,
+  "instruction": "Stick the cup for holding liquids onto the grainy texture coaster carefully.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

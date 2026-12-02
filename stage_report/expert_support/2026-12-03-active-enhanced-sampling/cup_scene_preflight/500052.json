@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500052,
+  "instruction": "Set the blue rounded-bottom cup carefully onto the smooth round palm-sized coaster",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.389
+}
