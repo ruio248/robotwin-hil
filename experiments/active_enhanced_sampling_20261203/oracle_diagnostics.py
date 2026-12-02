@@ -52,3 +52,22 @@ def paired_anchor_metric_difference(first_rows, second_rows, metric):
                 mean_difference=float(differences.mean()) if len(pairs) else None,
                 std_difference=float(differences.std(ddof=1)) if len(pairs) > 1 else None,
                 anchors=pairs)
+
+
+def three_seed_metric_summary(values_by_seed):
+    """Report mean and sample SD across the fixed three protocol seeds."""
+    values = {int(seed): value for seed, value in values_by_seed.items()}
+    if set(values) != {1042, 2042, 3042}:
+        raise ValueError('Expected the three protocol seeds')
+    defined = []
+    for seed in sorted(values):
+        value = values[seed]
+        if value is None or np.isnan(value):
+            continue
+        if not np.isfinite(value):
+            raise ValueError(f'Infinite model metric for seed {seed}')
+        defined.append(float(value))
+    return dict(seeds=[1042, 2042, 3042], defined_seeds=len(defined),
+                mean=float(np.mean(defined)) if defined else None,
+                std=float(np.std(defined, ddof=1)) if len(defined) > 1 else None,
+                by_seed={str(seed): values[seed] for seed in sorted(values)})

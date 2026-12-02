@@ -3,10 +3,21 @@ import unittest
 import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.oracle_diagnostics import (
-    paired_anchor_metric_difference, within_anchor_failure_quartiles)
+    paired_anchor_metric_difference, three_seed_metric_summary,
+    within_anchor_failure_quartiles)
 
 
 class OracleDiagnosticsTest(unittest.TestCase):
+    def test_three_seed_summary_preserves_undefined_seed_count(self):
+        result = three_seed_metric_summary({1042: 0.1, 2042: 0.2, 3042: 0.3})
+        self.assertEqual(result['defined_seeds'], 3)
+        self.assertAlmostEqual(result['mean'], 0.2)
+        self.assertAlmostEqual(result['std'], 0.1)
+        partial = three_seed_metric_summary({1042: 0.1, 2042: None, 3042: 0.3})
+        self.assertEqual(partial['defined_seeds'], 2)
+        with self.assertRaisesRegex(ValueError, 'three protocol seeds'):
+            three_seed_metric_summary({1042: 0.1, 2042: 0.2})
+
     def test_paired_difference_uses_only_common_defined_anchors(self):
         first = [dict(scene_seed=1, query_index=0, metrics={'qd_spearman': 0.8}),
                  dict(scene_seed=2, query_index=1, metrics={'qd_spearman': None}),
