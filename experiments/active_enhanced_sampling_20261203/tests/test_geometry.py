@@ -6,7 +6,7 @@ import numpy as np
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from geometry import normalized_chunk_distance, reverse_geometry_loss
+from geometry import normalized_chunk_distance, reverse_geometry_loss, training_distance_margin
 
 
 class GeometryTest(unittest.TestCase):
@@ -26,6 +26,15 @@ class GeometryTest(unittest.TestCase):
         reversed_scores = torch.tensor([[2., 1., 0.]])
         self.assertLess(reverse_geometry_loss(correct, distances, .25).item(),
                         reverse_geometry_loss(reversed_scores, distances, .25).item())
+
+    def test_margin_uses_only_supplied_training_distances(self):
+        train = [np.array([[0., 1., 3.]], dtype=np.float32)]
+        heldout = np.array([[0., 1000., 3000.]], dtype=np.float32)
+        margin = training_distance_margin(train)
+        self.assertGreater(margin, 0.)
+        self.assertLess(margin, 3.)
+        self.assertEqual(margin, training_distance_margin(train))
+        self.assertNotEqual(margin, training_distance_margin([heldout]))
 
 
 if __name__ == '__main__':

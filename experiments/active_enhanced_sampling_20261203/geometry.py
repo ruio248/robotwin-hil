@@ -34,3 +34,17 @@ def reverse_geometry_loss(scores, distances, delta):
         return scores.sum() * 0
     reversed_score_gap = scores[:, None, :] - scores[:, :, None]
     return F.softplus(reversed_score_gap[valid]).mean()
+
+
+def training_distance_margin(training_distances):
+    """25th percentile of positive within-observation distance differences."""
+    positive = []
+    for distance in training_distances:
+        distance = np.asarray(distance, dtype=np.float32)
+        if distance.ndim != 2 or not np.isfinite(distance).all():
+            raise ValueError('Expected finite [observations, candidates] distances')
+        gaps = distance[:, :, None] - distance[:, None, :]
+        positive.append(gaps[gaps > 0])
+    if not positive or not any(len(gaps) for gaps in positive):
+        raise ValueError('Training cache has no positive distance differences')
+    return float(np.quantile(np.concatenate(positive), .25))
