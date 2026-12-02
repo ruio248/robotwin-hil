@@ -2,10 +2,25 @@ import unittest
 
 import numpy as np
 
-from experiments.active_enhanced_sampling_20261203.oracle_diagnostics import within_anchor_failure_quartiles
+from experiments.active_enhanced_sampling_20261203.oracle_diagnostics import (
+    paired_anchor_metric_difference, within_anchor_failure_quartiles)
 
 
 class OracleDiagnosticsTest(unittest.TestCase):
+    def test_paired_difference_uses_only_common_defined_anchors(self):
+        first = [dict(scene_seed=1, query_index=0, metrics={'qd_spearman': 0.8}),
+                 dict(scene_seed=2, query_index=1, metrics={'qd_spearman': None}),
+                 dict(scene_seed=3, query_index=0, metrics={'qd_spearman': 0.5})]
+        second = [dict(scene_seed=3, query_index=0, metrics={'qd_spearman': 0.3}),
+                  dict(scene_seed=1, query_index=0, metrics={'qd_spearman': 0.4}),
+                  dict(scene_seed=2, query_index=1, metrics={'qd_spearman': 0.2})]
+        result = paired_anchor_metric_difference(first, second, 'qd_spearman')
+        self.assertEqual(result['common_defined_anchors'], 2)
+        self.assertAlmostEqual(result['mean_difference'], 0.3)
+        self.assertEqual([row['scene_seed'] for row in result['anchors']], [1, 3])
+        with self.assertRaisesRegex(ValueError, 'same frozen anchors'):
+            paired_anchor_metric_difference(first[:-1], second, 'qd_spearman')
+
     def test_quartiles_use_within_anchor_rank_and_exclude_constant_scores(self):
         base = np.arange(32, dtype=float)
         failure = np.repeat((base >= 16).astype(float)[:, None], 8, axis=1)

@@ -22,3 +22,33 @@ def within_anchor_failure_quartiles(scores_by_anchor, failures_by_anchor):
     return dict(anchor_count=len(scores_by_anchor), defined_anchors=len(rates),
                 failure_rate_by_score_quartile_low_to_high=(
                     np.asarray(rates).mean(axis=0).tolist() if rates else None))
+
+
+def paired_anchor_metric_difference(first_rows, second_rows, metric):
+    """Compare two models only where the same fixed anchor defines a metric."""
+    def indexed(rows):
+        result = {}
+        for row in rows:
+            identity = (int(row['scene_seed']), int(row['query_index']))
+            if identity in result:
+                raise ValueError(f'Duplicate Oracle anchor: {identity}')
+            result[identity] = row['metrics'][metric]
+        return result
+
+    first, second = indexed(first_rows), indexed(second_rows)
+    if not first or set(first) != set(second):
+        raise ValueError('Paired Oracle models must cover the same frozen anchors')
+    pairs = []
+    for seed, query in sorted(first):
+        a, b = first[(seed, query)], second[(seed, query)]
+        if a is None or b is None or np.isnan(a) or np.isnan(b):
+            continue
+        if not np.isfinite(a) or not np.isfinite(b):
+            raise ValueError('Infinite Oracle metric')
+        pairs.append(dict(scene_seed=seed, query_index=query, first=float(a),
+                          second=float(b), difference=float(a - b)))
+    differences = np.asarray([row['difference'] for row in pairs], dtype=float)
+    return dict(metric=metric, common_defined_anchors=len(pairs),
+                mean_difference=float(differences.mean()) if len(pairs) else None,
+                std_difference=float(differences.std(ddof=1)) if len(pairs) > 1 else None,
+                anchors=pairs)
