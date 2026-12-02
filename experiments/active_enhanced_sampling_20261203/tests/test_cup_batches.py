@@ -4,10 +4,24 @@ import unittest
 from pathlib import Path
 
 from experiments.active_enhanced_sampling_20261203.cup_batches import (
-    archive_incomplete_trace, batches, complete_batch, make_eval_command)
+    archive_incomplete_trace, batches, complete_batch, make_eval_command,
+    random_selection_index)
 
 
 class CupBatchTest(unittest.TestCase):
+    def test_random_selection_is_seeded_by_scene_and_decision(self):
+        first = [random_selection_index(500000, i) for i in range(20)]
+        second = [random_selection_index(500000, i) for i in range(20)]
+        self.assertEqual(first, second)
+        self.assertTrue(all(0 <= index < 32 for index in first))
+        self.assertGreater(len(set(first)), 1)
+
+    def test_random_mode_uses_candidate_wrapper(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            argv = make_eval_command(root, root / 'scenes.json', 18947, 10, mode='random')
+            self.assertTrue(any(str(part).endswith('cup_random_eval.py') for part in argv))
+
     def test_failed_attempt_is_preserved_before_retry(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

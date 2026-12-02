@@ -9,6 +9,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import numpy as np
+
 
 AUDIT = Path('/hdd/robotwin-hil-worktrees/dagger-audit')
 RUNTIME = AUDIT / 'outputs/place_empty_cup_3epoch_20261122/eval_runtime'
@@ -23,6 +25,10 @@ def batches(scenes, size=10):
     if len(set(seeds)) != 100:
         raise ValueError('Cup scene IDs are not unique')
     return [scenes[start:start + size] for start in range(0, 100, size)]
+
+
+def random_selection_index(scene_seed, decision):
+    return int(np.random.default_rng([20261203, int(scene_seed), int(decision)]).integers(32))
 
 
 def complete_batch(root, scenes):
@@ -41,17 +47,23 @@ def complete_batch(root, scenes):
         return False
 
 
-def make_eval_command(folder, batch_manifest, port, count):
+def make_eval_command(folder, batch_manifest, port, count, mode='native'):
     folder = Path(folder).resolve()
     batch_manifest = Path(batch_manifest).resolve()
-    return [str(SIM_PY), '-u', str(RUNTIME / 'scripts/eval_fixed100.py'),
+    if mode not in ('native', 'random'):
+        raise ValueError(f'Unsupported cup mode: {mode}')
+    entry = ([str(RUNTIME / 'scripts/eval_fixed100.py')] if mode == 'native'
+             else [str(Path(__file__).with_name('cup_random_eval.py')),
+                   '--evaluator', str(RUNTIME / 'scripts/eval_fixed100.py'),
+                   '--pools', str(folder / 'pools')])
+    return [str(SIM_PY), '-u', *entry,
             '--task_name', 'place_empty_cup', '--env_cfg_type', 'aloha_agilex',
             '--policy_name', 'Pi_05', '--host', '127.0.0.1', '--port', str(port),
             '--protocol', 'ws', '--root_dir', str(RUNTIME), '--device_id', '0',
             '--task_config', 'demo_clean', '--seed', '0', '--test_num', str(count),
             '--eval_batch', 'false', '--expert_check', 'false',
             '--instruction_type', 'seen', '--frequency', '50',
-            '--additional_info', 'ckpt_setting=active_enhanced_sampling_native,action_type=joint',
+            '--additional_info', f'ckpt_setting=active_enhanced_sampling_{mode},action_type=joint',
             '--trace_dir', str(folder / 'trace'), '--scene_manifest', str(batch_manifest)]
 
 
@@ -88,6 +100,8 @@ def run(args):
         raise RuntimeError(f'Actor port {args.port} already in use')
     server = None
     try:
+        if args.mode == 'random':
+            os.environ['SUPPORT_FIXED_FLOW'] = '1'
         server = start_server('place_empty_cup', dict(SPECS['place_empty_cup'], port=args.port), args.output)
         if server is None:
             raise RuntimeError('Actor server was not started by this run')
@@ -98,7 +112,7 @@ def run(args):
             batch_manifest = folder / 'scenes.json'
             payload = dict(source, episodes=group)
             batch_manifest.write_text(json.dumps(payload, indent=2) + '\n')
-            argv = make_eval_command(folder, batch_manifest, args.port, len(group))
+            argv = make_eval_command(folder, batch_manifest, args.port, len(group), mode=args.mode)
             (folder / 'command.json').write_text(json.dumps(dict(
                 argv=argv, actor=str(ACTOR),
                 scene_manifest_sha256=hashlib.sha256(manifest_path.read_bytes()).hexdigest()), indent=2) + '\n')
@@ -110,7 +124,7 @@ def run(args):
                                stderr=subprocess.STDOUT, check=True)
             if not complete_batch(folder, group):
                 raise RuntimeError(f'Batch {index} trace failed verification')
-            print(f'Native cup batch {index + 1}/10 complete', flush=True)
+            print(f'{args.mode} cup batch {index + 1}/10 complete', flush=True)
     finally:
         if server is not None and server.poll() is None:
             os.killpg(server.pid, signal.SIGTERM)
@@ -121,5 +135,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--scenes', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--mode', choices=('native', 'random'), default='native')
     parser.add_argument('--port', type=int, default=18947)
     run(parser.parse_args())
