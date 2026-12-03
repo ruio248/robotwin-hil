@@ -1,0 +1,29 @@
+{
+  "status": "completed_excluded_smoke",
+  "checkpoint_sha256": "3c6a2b5b0e89d96c9bbef302320abc0f31164cbd1923ad7b2fd3b0da4ab45818",
+  "scene_seeds": [
+    500000,
+    500001,
+    500002
+  ],
+  "arms": {
+    "max": {
+      "episodes": 3,
+      "successes": 3,
+      "queries": 51,
+      "mean_q_spread": 0.12407324828353583,
+      "trace_manifest_sha256": "dc5a9f3cdb3e9a2784ad7022ee313244a7b6823ba6892a7d24b14b22a855a684"
+    },
+    "min": {
+      "episodes": 3,
+      "successes": 3,
+      "queries": 48,
+      "mean_q_spread": 0.11196388800938924,
+      "trace_manifest_sha256": "ba41d76a038f9f4d35b4a436f7c7c000292d856584c9a36030a4748c03fde52b"
+    }
+  },
+  "limitations": [
+    "Smoke seeds overlap the formal 100-scene cohort but use fresh resets.",
+    "Smoke results are excluded from checkpoint selection and formal statistics."
+  ]
+}

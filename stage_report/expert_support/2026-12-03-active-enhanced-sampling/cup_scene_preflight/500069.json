@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500069,
+  "instruction": "Use the arm to position the cup with light blue color on the round coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.392
+}

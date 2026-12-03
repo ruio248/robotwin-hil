@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500062,
+  "instruction": "Move the medium blue cylindrical cup to the light gray round grainy coaster using the arm.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.396
+}

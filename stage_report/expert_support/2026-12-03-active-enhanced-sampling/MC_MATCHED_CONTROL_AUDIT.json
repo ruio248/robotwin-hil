@@ -1,0 +1,50 @@
+{
+  "task": "place_dual_shoes",
+  "purpose": "existing 10k three-seed MC-D control for future matched MC Q + EGR comparison",
+  "status": "source protocol verified; equivalence must be rechecked against final joint trainer settings",
+  "source_training_script": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/train_offline_q.py",
+  "source_training_script_sha256": "37e236684918e0a4ddcff644f390bab6f0453c355bea89bab6cb22c05b0fe5ea",
+  "source_protocol": {
+    "architecture": "three 256-wide Linear LayerNorm SiLU blocks",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 256,
+    "gradient_clip_norm": 1.0,
+    "training_updates": 10000,
+    "loss": "MC-D MSE",
+    "checkpoint_steps": [
+      1000,
+      3000,
+      5000,
+      10000
+    ],
+    "gamma": 0.9
+  },
+  "checkpoints": [
+    {
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/1042/q_10000.pt",
+      "checkpoint_sha256": "2c1b8374f3265ebf2a32f4a6810af85154b7ce0ab315c928f18f14dfd815d0c4",
+      "train_episodes": 90,
+      "validation_episodes": 10,
+      "normalization_matches_frozen_d": true
+    },
+    {
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_10000.pt",
+      "checkpoint_sha256": "cc11e07cd40dc29ca4542f323754d301c71e13cf4c97edfe676b2c1758b5f407",
+      "train_episodes": 90,
+      "validation_episodes": 10,
+      "normalization_matches_frozen_d": true
+    },
+    {
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/3042/q_10000.pt",
+      "checkpoint_sha256": "94fb8727e04ed43597b23e726534c5355171e76980cc690ebe34fe0286d0919f",
+      "train_episodes": 90,
+      "validation_episodes": 10,
+      "normalization_matches_frozen_d": true
+    }
+  ]
+}

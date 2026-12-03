@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500099,
+  "instruction": "Grab the plastic cup for drinks and set it onto the light gray round grainy coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.389
+}

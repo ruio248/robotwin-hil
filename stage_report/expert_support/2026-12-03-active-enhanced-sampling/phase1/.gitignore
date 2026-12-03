@@ -1,0 +1,4 @@
+# Full image traces and validated physical replays are retained locally.
+formal/
+smoke/
+replay/

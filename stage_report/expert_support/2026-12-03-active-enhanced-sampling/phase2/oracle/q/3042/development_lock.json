@@ -1,0 +1,10 @@
+{
+  "kind": "q",
+  "seed": 3042,
+  "step": 1000,
+  "checkpoint_sha256": "984e66ca6955caea74dd214ba0d3d58dcaf68c7320c07e0e2aa3eec274d84cc4",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/oracle/q/3042/development.json",
+  "development_result_sha256": "7d1a4f8b020c244545e88b8bbbfd33cb278ec0b9f8bb665c4f662c0295f50b0d",
+  "selection_rule": "minimum validation state BCE"
+}

@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500076,
+  "instruction": "Position the smooth blue cup for liquids squarely on top of the small coaster with grain texture.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

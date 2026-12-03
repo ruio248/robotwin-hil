@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500088,
+  "instruction": "Position the cup with smooth plastic surface above and drop it on the round coaster",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.39
+}

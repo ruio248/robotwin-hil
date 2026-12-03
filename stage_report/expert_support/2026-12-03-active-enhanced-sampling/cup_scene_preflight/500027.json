@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500027,
+  "instruction": "Use the arm to set the medium-sized plastic blue cup on the flat surface gray wooden coaster",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

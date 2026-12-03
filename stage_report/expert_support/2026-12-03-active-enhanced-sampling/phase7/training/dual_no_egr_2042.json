@@ -1,0 +1,234 @@
+{
+  "kind": "dual_no_egr",
+  "seed": 2042,
+  "step": 10000,
+  "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/dual_no_egr/2042/checkpoint_10000.pt",
+  "checkpoint_sha256": "feddf16eec6f7445186c71cf179fa9167f650ed95f8fe556c6dfb36772e4737e",
+  "source_hashes": {
+    "asset_manifest": "6470580454c3badb304e1b58a2a88454df18dcfa231c21a4ffeb0cc8c04ff76f",
+    "cache_manifest": "7ea25e3abb202e2b4723e41fdf376acb77e204cfda90809b386feaed0be0917a",
+    "normalization_checkpoint": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66",
+    "frozen_discriminator": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe"
+  },
+  "curve": [
+    {
+      "step": 1000,
+      "batch_losses": {
+        "total": 0.16315335035324097,
+        "mc": 0.11287783086299896,
+        "failure": 0.050275519490242004,
+        "geometry": 0.0
+      },
+      "train": {
+        "mc_rmse": 0.3409148156642914,
+        "failure_bce": 0.04725874215364456,
+        "observed_failure": 0.7303807139396667,
+        "predicted_failure": 0.7309322953224182
+      },
+      "validation": {
+        "mc_rmse": 2.125965118408203,
+        "failure_bce": 0.5544672012329102,
+        "observed_failure": 0.733496367931366,
+        "predicted_failure": 0.6622287631034851
+      },
+      "geometry_train": {
+        "mc": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.695141640971,
+          "pairwise_accuracy": 0.449811453840102,
+          "mean_score_spread": 0.03849772077750818
+        },
+        "failure": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6920456540164895,
+          "pairwise_accuracy": 0.5311248112277656,
+          "mean_score_spread": 0.042422709074421666
+        }
+      },
+      "geometry_validation": {
+        "mc": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.69515914030207,
+          "pairwise_accuracy": 0.48786950443380084,
+          "mean_score_spread": 0.08195117608122869
+        },
+        "failure": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.6931510785170898,
+          "pairwise_accuracy": 0.48173233671651433,
+          "mean_score_spread": 0.08687584949742763
+        }
+      },
+      "elapsed_seconds": 0.9881928359391168
+    },
+    {
+      "step": 3000,
+      "batch_losses": {
+        "total": 0.05798417702317238,
+        "mc": 0.0566600076854229,
+        "failure": 0.0013241700362414122,
+        "geometry": 0.0
+      },
+      "train": {
+        "mc_rmse": 0.33759933710098267,
+        "failure_bce": 0.001953858183696866,
+        "observed_failure": 0.7303807139396667,
+        "predicted_failure": 0.7289226055145264
+      },
+      "validation": {
+        "mc_rmse": 1.9886689186096191,
+        "failure_bce": 1.151041865348816,
+        "observed_failure": 0.733496367931366,
+        "predicted_failure": 0.6246427297592163
+      },
+      "geometry_train": {
+        "mc": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6941847694744487,
+          "pairwise_accuracy": 0.46084841250463454,
+          "mean_score_spread": 0.030227064112519835
+        },
+        "failure": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6923877242120666,
+          "pairwise_accuracy": 0.5107961892876843,
+          "mean_score_spread": 0.08181479597262431
+        }
+      },
+      "geometry_validation": {
+        "mc": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.6943201963891303,
+          "pairwise_accuracy": 0.4851718760251745,
+          "mean_score_spread": 0.06632818732786616
+        },
+        "failure": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.6944847239585568,
+          "pairwise_accuracy": 0.4772278776805947,
+          "mean_score_spread": 0.17299193868396479
+        }
+      },
+      "elapsed_seconds": 2.900649824994616
+    },
+    {
+      "step": 5000,
+      "batch_losses": {
+        "total": 0.02725878544151783,
+        "mc": 0.026111291721463203,
+        "failure": 0.001147494069300592,
+        "geometry": 0.0
+      },
+      "train": {
+        "mc_rmse": 0.1429869532585144,
+        "failure_bce": 0.0010347802890464664,
+        "observed_failure": 0.7303807139396667,
+        "predicted_failure": 0.72947096824646
+      },
+      "validation": {
+        "mc_rmse": 2.1197926998138428,
+        "failure_bce": 1.7158243656158447,
+        "observed_failure": 0.733496367931366,
+        "predicted_failure": 0.6060032248497009
+      },
+      "geometry_train": {
+        "mc": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6939978501018466,
+          "pairwise_accuracy": 0.46225459609524067,
+          "mean_score_spread": 0.02953158038849263
+        },
+        "failure": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6916732343084493,
+          "pairwise_accuracy": 0.51497630738902,
+          "mean_score_spread": 0.10543875472291624
+        }
+      },
+      "geometry_validation": {
+        "mc": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.6941153167438281,
+          "pairwise_accuracy": 0.4854015151132802,
+          "mean_score_spread": 0.06665493677788918
+        },
+        "failure": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.694808593464134,
+          "pairwise_accuracy": 0.4791987362279635,
+          "mean_score_spread": 0.2188918863961456
+        }
+      },
+      "elapsed_seconds": 4.803257187944837
+    },
+    {
+      "step": 10000,
+      "batch_losses": {
+        "total": 0.010686895810067654,
+        "mc": 0.010655026882886887,
+        "failure": 3.1869247322902083e-05,
+        "geometry": 0.0
+      },
+      "train": {
+        "mc_rmse": 0.10353504866361618,
+        "failure_bce": 2.6386784156784415e-05,
+        "observed_failure": 0.7303807139396667,
+        "predicted_failure": 0.7303891181945801
+      },
+      "validation": {
+        "mc_rmse": 2.128519296646118,
+        "failure_bce": 1.9624003171920776,
+        "observed_failure": 0.733496367931366,
+        "predicted_failure": 0.6743239164352417
+      },
+      "geometry_train": {
+        "mc": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6939089933173075,
+          "pairwise_accuracy": 0.46423953048841143,
+          "mean_score_spread": 0.03161294929076223
+        },
+        "failure": {
+          "observations": 1117,
+          "valid_pairs": 442332,
+          "loss": 0.6915508113064325,
+          "pairwise_accuracy": 0.5147705795646709,
+          "mean_score_spread": 0.1646695474267753
+        }
+      },
+      "geometry_validation": {
+        "mc": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.6940802008206443,
+          "pairwise_accuracy": 0.48270641021111654,
+          "mean_score_spread": 0.06966932364013217
+        },
+        "failure": {
+          "observations": 436,
+          "valid_pairs": 198137,
+          "loss": 0.6968528037398839,
+          "pairwise_accuracy": 0.4789261975299919,
+          "mean_score_spread": 0.32446250346822475
+        }
+      },
+      "elapsed_seconds": 9.608926185988821
+    }
+  ],
+  "development_result_sha256": "405ee5030bb197dfd5b8168bc8b6a6e5c4b8df1dcd602483ab38a9fe898f61ab",
+  "development_lock_sha256": "352ad1f72f3c53f91fef66da425cdd89429306c1205233aeebeab0a99a0cf421",
+  "final_result_sha256": "e0d61a6a74968dba71f40697054d42b5289b7fa35d84cda3136cdbc35795f846"
+}

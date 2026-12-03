@@ -1,0 +1,246 @@
+{
+  "status": "all_selected_checkpoints_verified",
+  "total_checkpoints": 29,
+  "selected_checkpoints": [
+    {
+      "method": "cup_mc_q_s10",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/cup_mc/seed1042/q_10000.pt",
+      "sha256": "3c6a2b5b0e89d96c9bbef302320abc0f31164cbd1923ad7b2fd3b0da4ab45818",
+      "bytes": 6824098,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase1/CUP_MC_TRAINING.json"
+    },
+    {
+      "method": "shoes_historical_mc_q_s10",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_5000.pt",
+      "sha256": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66",
+      "bytes": 2273413,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/ASSET_MANIFEST.json"
+    },
+    {
+      "method": "shoes_matched_mc_only_10k",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/1042/q_10000.pt",
+      "sha256": "2c1b8374f3265ebf2a32f4a6810af85154b7ce0ab315c928f18f14dfd815d0c4",
+      "bytes": 2273953,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/MC_MATCHED_CONTROL_AUDIT.json"
+    },
+    {
+      "method": "shoes_matched_mc_only_10k",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/2042/q_10000.pt",
+      "sha256": "cc11e07cd40dc29ca4542f323754d301c71e13cf4c97edfe676b2c1758b5f407",
+      "bytes": 2273953,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/MC_MATCHED_CONTROL_AUDIT.json"
+    },
+    {
+      "method": "shoes_matched_mc_only_10k",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/jg_runs/mc/100/3042/q_10000.pt",
+      "sha256": "94fb8727e04ed43597b23e726534c5355171e76980cc690ebe34fe0286d0919f",
+      "bytes": 2273953,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/MC_MATCHED_CONTROL_AUDIT.json"
+    },
+    {
+      "method": "shoes_failure_q_fixed10k",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/q/1042/checkpoint_10000.pt",
+      "sha256": "4fb83e4f9fc06dc5e078f74490b645653661e41d364329e19e8257f19a981c77",
+      "bytes": 6824472,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/PHASE6_COMPLETE.json"
+    },
+    {
+      "method": "shoes_failure_q_fixed10k",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/q/2042/checkpoint_10000.pt",
+      "sha256": "2912f14325d5c0bf31d5531a9db1d0bfabecb50dddb2638ae5791b51e43d5378",
+      "bytes": 6824472,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/PHASE6_COMPLETE.json"
+    },
+    {
+      "method": "shoes_failure_q_fixed10k",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/q/3042/checkpoint_10000.pt",
+      "sha256": "6195f8c40bbff425a492fb4eb47b5f71969f4dcdcec3e08c82498e59f192d6e6",
+      "bytes": 6824472,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/PHASE6_COMPLETE.json"
+    },
+    {
+      "method": "q",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/q/1042/checkpoint_1000.pt",
+      "sha256": "19fab19e574c1a0a3fcc6e245622811c444f456b55d2db632a181e7115348ae1",
+      "bytes": 6824402,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/training/q_1042.json"
+    },
+    {
+      "method": "q",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/q/2042/checkpoint_1000.pt",
+      "sha256": "dc8b76fc7a41644431d9f07e78ffefbb56178086ea9d235bb2b976cc19da7928",
+      "bytes": 6824402,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/training/q_2042.json"
+    },
+    {
+      "method": "q",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/q/3042/checkpoint_1000.pt",
+      "sha256": "984e66ca6955caea74dd214ba0d3d58dcaf68c7320c07e0e2aa3eec274d84cc4",
+      "bytes": 6824402,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/training/q_3042.json"
+    },
+    {
+      "method": "v",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/v/1042/checkpoint_1000.pt",
+      "sha256": "2465fe777ad0f0cd4c53617bdfd62d6c4a1420e846db25709ff4794b838bc313",
+      "bytes": 6393538,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/training/v_1042.json"
+    },
+    {
+      "method": "v",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/v/2042/checkpoint_1000.pt",
+      "sha256": "5d0bdc1d94956c70036320f633f2fc721bdcb116799e32d5e1421ef7707d1300",
+      "bytes": 6393538,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/training/v_2042.json"
+    },
+    {
+      "method": "v",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/v/3042/checkpoint_1000.pt",
+      "sha256": "1627072dcc1ad77d546747ee99c8e7922ad36fe3d47b7af606be225973feaf40",
+      "bytes": 6393538,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase2/training/v_3042.json"
+    },
+    {
+      "method": "egr_only",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/egr_only/1042/checkpoint_1000.pt",
+      "sha256": "f50ad01f319dcbcdc7b011260cdb0a3b5f4e9975e0ec9949358918facfe518e0",
+      "bytes": 6824786,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase4/training/1042.json"
+    },
+    {
+      "method": "egr_only",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/egr_only/2042/checkpoint_1000.pt",
+      "sha256": "311bbb254d5ed53f1dd4cdfe26bfcb8967d50dbcad699eb952130df56bead0d6",
+      "bytes": 6824786,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase4/training/2042.json"
+    },
+    {
+      "method": "egr_only",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/egr_only/3042/checkpoint_1000.pt",
+      "sha256": "a82513d46b8cf986ebce7d1294e2e0bc5c806a6e84da6a8b281b7d53bfc0ba04",
+      "bytes": 6824786,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase4/training/3042.json"
+    },
+    {
+      "method": "mc_egr",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_10000.pt",
+      "sha256": "05f4a8fa77af7f6972eb75e3e97da906c8dbe2e23534eb9de751bf8fb1493329",
+      "bytes": 6825048,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase5/training/mc_egr_1042.json"
+    },
+    {
+      "method": "mc_egr",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_10000.pt",
+      "sha256": "5d9ff51e2b50ab00190d28c66b656d32917b77004a8c08f1c0664f8ca0ee145c",
+      "bytes": 6825048,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase5/training/mc_egr_2042.json"
+    },
+    {
+      "method": "mc_egr",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_10000.pt",
+      "sha256": "65ef35640495788744d07ba7028976512caa126fd9c46a96396cc3e8bcb15513",
+      "bytes": 6825048,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase5/training/mc_egr_3042.json"
+    },
+    {
+      "method": "failure_egr",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/failure_egr/1042/checkpoint_10000.pt",
+      "sha256": "c62415c810395b9e92e4d2aaeb0a64c21450238f874d4ba1f6944bd2a769104a",
+      "bytes": 6825048,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/training/failure_egr_1042.json"
+    },
+    {
+      "method": "failure_egr",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/failure_egr/2042/checkpoint_10000.pt",
+      "sha256": "c519c82ac7fa620cbfa66fd1400d9ba28729f885b1c920a825d0792c38bd714d",
+      "bytes": 6825048,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/training/failure_egr_2042.json"
+    },
+    {
+      "method": "failure_egr",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/failure_egr/3042/checkpoint_10000.pt",
+      "sha256": "d88da70215ccc7ea10c7f8ffd6993388b65b36ba66b3b7cf80156e01e7597ab5",
+      "bytes": 6825048,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/training/failure_egr_3042.json"
+    },
+    {
+      "method": "dual_no_egr",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/dual_no_egr/1042/checkpoint_10000.pt",
+      "sha256": "8e226cf02f2aeb495edf19e1a69a73f44b02cad750e46005976d6bf9dde8506e",
+      "bytes": 6830624,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/training/dual_no_egr_1042.json"
+    },
+    {
+      "method": "dual_no_egr",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/dual_no_egr/2042/checkpoint_10000.pt",
+      "sha256": "feddf16eec6f7445186c71cf179fa9167f650ed95f8fe556c6dfb36772e4737e",
+      "bytes": 6830624,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/training/dual_no_egr_2042.json"
+    },
+    {
+      "method": "dual_no_egr",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/dual_no_egr/3042/checkpoint_10000.pt",
+      "sha256": "559f9d8876016a26b6e4f918decc193d1499cdffa32fb1c2e48409c0e89acddd",
+      "bytes": 6830624,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/training/dual_no_egr_3042.json"
+    },
+    {
+      "method": "full",
+      "seed": 1042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/full/1042/checkpoint_10000.pt",
+      "sha256": "245445898f44bc4de63f6b8e0c3660ae8e6ea25b14e9b3478bee767f184bab07",
+      "bytes": 6830624,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/training/full_1042.json"
+    },
+    {
+      "method": "full",
+      "seed": 2042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/full/2042/checkpoint_10000.pt",
+      "sha256": "f289a6feecd1fc75e0102a69979afa30ccc604b5dedb048a7336b5f60f24a12e",
+      "bytes": 6830624,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/training/full_2042.json"
+    },
+    {
+      "method": "full",
+      "seed": 3042,
+      "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/full/3042/checkpoint_10000.pt",
+      "sha256": "56142467d0e52d08142e18c95985dd5fe812e08a32113d1a2ef0648dc0fcfec5",
+      "bytes": 6830624,
+      "source": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/training/full_3042.json"
+    }
+  ],
+  "training_records_by_phase": {
+    "phase2": 6,
+    "phase4": 3,
+    "phase5": 3,
+    "phase6": 3,
+    "phase7": 6
+  },
+  "note": "Large checkpoint tensors remain at the verified local paths; Git tracks metadata and hashes."
+}

@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500083,
+  "instruction": "Using the arm, slide the light blue plastic cup onto the round coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.391
+}

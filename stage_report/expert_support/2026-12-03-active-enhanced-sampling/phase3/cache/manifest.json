@@ -1,0 +1,577 @@
+{
+  "source_asset_manifest": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/ASSET_MANIFEST.json",
+  "source_asset_manifest_sha256": "6470580454c3badb304e1b58a2a88454df18dcfa231c21a4ffeb0cc8c04ff76f",
+  "action_scale_sha256": "06c556f28c3fe3d5ed11be905c3e4c4a9d9da94f38c6ff9167b6fc7f294fa266",
+  "definition": "mean over H10 of sum of squared normalized joint-action difference",
+  "time_proxy": "1 - source video frame index / 600; query-index proxy, not physical seconds",
+  "candidate_semantics": "expert reference plus frozen SFT K32",
+  "margin_rule": "25th percentile of positive within-observation TRAIN distances only",
+  "delta": 0.00015607824752805755,
+  "episodes": {
+    "episode_0000000": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000000.npz",
+      "source_sha256": "78af52a45d6d744f3fcb1cc99a620806e688020841a966d81748e9fa7ae0473b",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000000.npz",
+      "cache_sha256": "3604e6597a6c443d78ea54cc2ce4535b20351ea792f45b7d48db372d53cb70ff",
+      "observations": 22
+    },
+    "episode_0000001": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000001.npz",
+      "source_sha256": "10ed18853f480d61297869db66cf1614397fe805ccb71574e22f887741d4a794",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000001.npz",
+      "cache_sha256": "cb3a3cec5c62fec9afb8f7d20e74d1931f870f895d1b02986cb6cdce03e874a1",
+      "observations": 24
+    },
+    "episode_0000002": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000002.npz",
+      "source_sha256": "73c0054f49796e50cf66cbe74348cbbe8c753298628190d8fa66127b29e9d6f8",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000002.npz",
+      "cache_sha256": "501d91c3f873fa6d1db03f73a1b7a967e6d8441bf2a26cf13ce13fabc8885987",
+      "observations": 21
+    },
+    "episode_0000003": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000003.npz",
+      "source_sha256": "b22baaee798bc0acfc0a637d7fc77b44a3aa5bba7421831d22164efa9ddb3a31",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000003.npz",
+      "cache_sha256": "95164bc838a586eec982c041afc5e916e8d2e70b9e9aa208b35ec94ca2dd0303",
+      "observations": 23
+    },
+    "episode_0000004": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000004.npz",
+      "source_sha256": "e8f667a3ba39ee5c0bc8d3383d0deac4a56d13f913beea2e428b9a7cced4bad7",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000004.npz",
+      "cache_sha256": "4e974ea49b69ea9dd4061ad5e7b472f336321642578bc512b76e634a6b048b99",
+      "observations": 23
+    },
+    "episode_0000005": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000005.npz",
+      "source_sha256": "513eff74fa5e481ac068d0f21b44490a81a317707a95f50f95ab333d97697729",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000005.npz",
+      "cache_sha256": "91a4f52a16b493b357ab6d9c9d8236aabd5023c2be2509be57042b3d27f7ec36",
+      "observations": 21
+    },
+    "episode_0000006": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000006.npz",
+      "source_sha256": "df5daad78222186058abdca5d7c20dbb33c6b579c3a34c806f770c42a3b68001",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000006.npz",
+      "cache_sha256": "c55827b78846c59e42b4157728674d2d9b5be74067ef8b9c277a420eacb123e4",
+      "observations": 22
+    },
+    "episode_0000007": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000007.npz",
+      "source_sha256": "28a86bb2e61b4d95c77f48ab9072bf461cbad0cc2d516e3576b213e4b3b7d3b9",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000007.npz",
+      "cache_sha256": "c40f1f213693a58bc0a920b4dd5593b49203c3c7bc7ae4e5b805ced787b1533d",
+      "observations": 22
+    },
+    "episode_0000008": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000008.npz",
+      "source_sha256": "41e143a4f42e4997d830fd292bb6cdd0394147c05f368211e2eed5c74b9b435f",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000008.npz",
+      "cache_sha256": "a476bb1be4940f0726c8ae614d2174ae8a2e84f37aa352f6ba1f6061d990b4cb",
+      "observations": 23
+    },
+    "episode_0000009": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000009.npz",
+      "source_sha256": "69e23d4d1abdea004e15a09160f9b71fa68d9f2789fa38bf70ecc4ee83efb36b",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000009.npz",
+      "cache_sha256": "14be5160d166b130095afea9efb4d266dddb26ee26b0c22287fd34d3c6230f73",
+      "observations": 23
+    },
+    "episode_0000010": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000010.npz",
+      "source_sha256": "f47b2c6620752f69aff17d47f03861c4163eef8ae04886982d5a5ee2915b30ea",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000010.npz",
+      "cache_sha256": "7cc847ec2e04d6c8837874db3dce1b4c4f5baa6af909493a84ecf27583d9032a",
+      "observations": 23
+    },
+    "episode_0000011": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000011.npz",
+      "source_sha256": "cc915647fe0d757b427c2b52796948132b5a6face0628cbb9e12aaa19c261328",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000011.npz",
+      "cache_sha256": "c498e012e43ba3086e3ab690683c7348d4874fdb884c5fd114252eb711835445",
+      "observations": 22
+    },
+    "episode_0000012": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000012.npz",
+      "source_sha256": "1ae3d0fab5d37ca771611e912267c71d1d7d567448f631b465784caf4a5c1ee5",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000012.npz",
+      "cache_sha256": "07777180629abaeaa034b232d395ecb9df39c5337abe80e273b685768b7c61f8",
+      "observations": 21
+    },
+    "episode_0000013": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000013.npz",
+      "source_sha256": "bf6ba24aaa4b54271253bf029b00afe5f357b76365edec2ed6559572c8374e17",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000013.npz",
+      "cache_sha256": "9348649f20abd84f205b1da75921a230b8a6e74b27d9bb9a67ccf95597d22dfc",
+      "observations": 22
+    },
+    "episode_0000014": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000014.npz",
+      "source_sha256": "99dbbced62f2a90d045acb5eb5c5bdd758d606e2100c4d993e7b8c43d5c8c7d6",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000014.npz",
+      "cache_sha256": "2aba30aef5cccc4a37785e9ff24164f20282707b42338bbf8d16d7e7fb30184b",
+      "observations": 24
+    },
+    "episode_0000015": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000015.npz",
+      "source_sha256": "98700a46898db12c8bab0cf0edd13ab9d4957a2a353bc59914bc8a4db0904748",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000015.npz",
+      "cache_sha256": "1603f57a149e1e12a6c242f2d143a4d959e146ff4ce4c6d92ed142ca0cff833a",
+      "observations": 21
+    },
+    "episode_0000016": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000016.npz",
+      "source_sha256": "1692fe86253f0fcc8af339f134603b62873f0544b0237065a235ff2df36218af",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000016.npz",
+      "cache_sha256": "0398d797b5c051f7159a097fb48033a4390384a9c33c2c51e42ae5b9a85f1dc5",
+      "observations": 22
+    },
+    "episode_0000017": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000017.npz",
+      "source_sha256": "9a6d4346790129af4fd206d101d218ec06be68cb2fe91edf109d1b0f5e392c9c",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000017.npz",
+      "cache_sha256": "3471c9ca4e7f28e4a161ba3a4aa0169a1cdf29e0b7235cc842287d444986463c",
+      "observations": 21
+    },
+    "episode_0000018": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000018.npz",
+      "source_sha256": "e42445ca311c7b7ca35fb54cae0c098e706ccfd3d017cde980547fb2285a6241",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000018.npz",
+      "cache_sha256": "453bafd3ea997a4c03e3b2f470d8d6d89fec287156c06e3296bb6b3886c05143",
+      "observations": 22
+    },
+    "episode_0000019": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000019.npz",
+      "source_sha256": "0f8152bfbed9c711d2355d715c0982b7610d8656e7f5fa3c4fb14774ddc8771d",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000019.npz",
+      "cache_sha256": "9f9c49fbdcc0518cbb0e4cc55911d5af56544111c03f5ca1209ad490c8f8c112",
+      "observations": 21
+    },
+    "episode_0000020": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000020.npz",
+      "source_sha256": "960d1031fc7588dc5e4776cf8a2b9c2c17909e2f9e2fe03608a6fcce8f9ed030",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000020.npz",
+      "cache_sha256": "b84d84c1df8a974deaf0abd848936bfd3680081a143185d825779e9badd32c76",
+      "observations": 22
+    },
+    "episode_0000021": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000021.npz",
+      "source_sha256": "7ae130eb917cd55f544fb877b78ff42980b85be44783b08551102b5b976955be",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000021.npz",
+      "cache_sha256": "5ab825c344efbbdb2f3f0614d7d14d7328de9d676c5500ce6065339df28d4588",
+      "observations": 23
+    },
+    "episode_0000022": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000022.npz",
+      "source_sha256": "6488ca9b7f0f9d97f21d02ed19cd66e9640ee1d9f38d5df0c89dc614a4581381",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000022.npz",
+      "cache_sha256": "4c98abe49935da93173b77d2ec1647d480138197da847a73626c8df5280daee1",
+      "observations": 24
+    },
+    "episode_0000023": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000023.npz",
+      "source_sha256": "c4b63577a548b5086f404143a467fc6c24c256a1075009a4850ded5237040153",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000023.npz",
+      "cache_sha256": "5239a95e7512568d2526857f48c01d8480cf2e97328d90ba1481066dda62df9e",
+      "observations": 22
+    },
+    "episode_0000024": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000024.npz",
+      "source_sha256": "77a8aa23000120caf6da86c2d9bbc2b6eb8ac5be5d1cbdc054ee318acb7d31db",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000024.npz",
+      "cache_sha256": "eb6414ee1006988be58117bb591f1086ca1eead659d58a342a3fa822368af1e9",
+      "observations": 22
+    },
+    "episode_0000025": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000025.npz",
+      "source_sha256": "4ca8fd19dcd0da57c8a23e5e1aafcf7d2003a8d9206379df99158e91c0c43bb2",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000025.npz",
+      "cache_sha256": "dc58e52f75e9ade37c9fcf6c92e0b81d931f2ab792f6914adbb4218dbaca6cab",
+      "observations": 22
+    },
+    "episode_0000026": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000026.npz",
+      "source_sha256": "6693caefd1780f74c937b6d88a07f03d366041875e2bfb9eab797fd844c82140",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000026.npz",
+      "cache_sha256": "d30c2e7c3fb5302066e4b3168fb13755df98e2b199d7afb4c77442c420118b03",
+      "observations": 21
+    },
+    "episode_0000027": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000027.npz",
+      "source_sha256": "5486a936641dadf6e25c4eec9bbe0690fdf64e844eda48a273bb0b88a73a2909",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000027.npz",
+      "cache_sha256": "1380959deae7d966489db929917a2928bbf86c543b627ef2d142255f16622ea8",
+      "observations": 21
+    },
+    "episode_0000028": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000028.npz",
+      "source_sha256": "8810447834711d85e6c4c0ea1ec8f96cce05765823de98cb1abdf299c53f017a",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000028.npz",
+      "cache_sha256": "028b9b9f4e02097876091ca474dd81f062419f484d3e5664be4211bab682f78b",
+      "observations": 22
+    },
+    "episode_0000029": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000029.npz",
+      "source_sha256": "eb1059201188b9576b3339c6aec872a941c532b1f776be67317b703149cd316d",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000029.npz",
+      "cache_sha256": "25996ce0adcec236d300e5573e3274ea7663ab66eef0130761d9954540d5021d",
+      "observations": 23
+    },
+    "episode_0000030": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000030.npz",
+      "source_sha256": "7f70417edec19ef4d9ec2a3fa76f74d91238522d437e69b537ee5df8c2f6ae19",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000030.npz",
+      "cache_sha256": "fd5fa1e40a37f48ff78826cd0479b2a9a860eaf3bc040fbc5c2f8a91a87cc218",
+      "observations": 22
+    },
+    "episode_0000031": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000031.npz",
+      "source_sha256": "9d7b43130a127caa2259c717ae92ebae5e45b4788c5a0d0f1b27e28fb44c1813",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000031.npz",
+      "cache_sha256": "de39b41f23bafd4ce817f5cdb7a0bd358ecedeaac1283387062aa38f15faf874",
+      "observations": 24
+    },
+    "episode_0000032": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000032.npz",
+      "source_sha256": "2f3f743a0a0830172d8ee7d8d039a589a8a8c74359520814a2fb7456ab082ef2",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000032.npz",
+      "cache_sha256": "3dfffa77f85101a5fb4114c8bad99940edfd920f5a40c2fae347a92e8e797b0d",
+      "observations": 24
+    },
+    "episode_0000033": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000033.npz",
+      "source_sha256": "a4e21934ac92509b62b9616bc1b1d0b24a3940cfcfa9e742edea3dc78b0331ca",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000033.npz",
+      "cache_sha256": "274f45f04b987cc17157e8fd588a25f29b07b3e28429a0e9b469353a67b9f934",
+      "observations": 21
+    },
+    "episode_0000034": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000034.npz",
+      "source_sha256": "1303e059cb7a9e92975df4765593fa5c1dad09e42d33ce0fef51a0edbf37b0e7",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000034.npz",
+      "cache_sha256": "017b03dc625027f824f8e0661844d2ca267a2bd92ec3466cde7ca1537c7452a1",
+      "observations": 22
+    },
+    "episode_0000035": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000035.npz",
+      "source_sha256": "c50d3bd701aa825d64ed7df765790f73cb5f43f48a3269ca30b6975e51213d3d",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000035.npz",
+      "cache_sha256": "e3f417df339f2f48feb3ee2ef027a412d1d24706562827cd898e6550d2f3782c",
+      "observations": 23
+    },
+    "episode_0000036": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000036.npz",
+      "source_sha256": "7265fa2cdc3a01e3a3942e2e219b7d6b72f5f11327166510ac4720b7004ef575",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000036.npz",
+      "cache_sha256": "0414afecc95d1b5a7384ff6d31b595c75bee30f6d21e8b137ec308dbae4a4cff",
+      "observations": 22
+    },
+    "episode_0000037": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000037.npz",
+      "source_sha256": "ed5fd3740046056b6e6109586cd0313cd0fd3fd470426f2fa775a541e307fefa",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000037.npz",
+      "cache_sha256": "cc925945c65d5248f47a7325a2c1b0e27a660bfe1da8d56ba8c94af0d6770459",
+      "observations": 23
+    },
+    "episode_0000038": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000038.npz",
+      "source_sha256": "8296826905847756a1bf02db5ff209f8377ecadb2f45429a8220d494b4c3ed99",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000038.npz",
+      "cache_sha256": "d9c33eb846d3deeca383fd4bb3a2aadd84b9a4b6f5b092cb6a173edc00be108e",
+      "observations": 22
+    },
+    "episode_0000039": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000039.npz",
+      "source_sha256": "26aa52b19a1f092c1b2fcaa72393777fc8805dbacfa3b745c12e0268fa5e1add",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000039.npz",
+      "cache_sha256": "9c6c025da6437ff30b9a29b8cd8194bad6b80d166e3c9dd009d883122680c4fd",
+      "observations": 22
+    },
+    "episode_0000040": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000040.npz",
+      "source_sha256": "312096a668176cda2180e911b55c74ad0d75c5963962877fc66a883ae77281e9",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000040.npz",
+      "cache_sha256": "3fb45a71ec715634a971331a22f6b1ca6315a16d43aadc9cee963031c41dcf2d",
+      "observations": 22
+    },
+    "episode_0000041": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000041.npz",
+      "source_sha256": "838950969363c76752df2bf81ba285ca78e9b4cfc66f1e7387c708decaccb360",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000041.npz",
+      "cache_sha256": "931ba4e11d2d7249e210664bf5789e8ef08448c2cb211800a94fccd83c3d6a4e",
+      "observations": 23
+    },
+    "episode_0000042": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000042.npz",
+      "source_sha256": "a791da5bc04b7c0221422ce34baf47c0d61a404a880eb1352f72f1b47318863b",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000042.npz",
+      "cache_sha256": "efdf48da5d88b4ab607b77780f55583a0d2708c2b79465b081160884525c4ec8",
+      "observations": 22
+    },
+    "episode_0000043": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000043.npz",
+      "source_sha256": "8367073aaeece662162c8a23a235f2ba1ccef0903e6b74e0ba6ddcade7dacf83",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000043.npz",
+      "cache_sha256": "f4fc92d99f240d2e6ce3871845d5200e4a580e9ac1e010eac47f44e78be00d08",
+      "observations": 22
+    },
+    "episode_0000044": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000044.npz",
+      "source_sha256": "f38577f62737614c825a226e805aac4975cc412c2df043f5ff09d0850d6f8ca9",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000044.npz",
+      "cache_sha256": "e8ab7e75db35d4a7f1c2762e78067100f9ae40e3f7f30e8d23f349386fa849dd",
+      "observations": 22
+    },
+    "episode_0000045": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000045.npz",
+      "source_sha256": "93c50db28231801c359b027aa42f14463106a16759f0453d1e0a02339664e564",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000045.npz",
+      "cache_sha256": "fdf163045761c0228a5789a65062d08844f13929a52f0fbfbdd284ee7a7da68c",
+      "observations": 22
+    },
+    "episode_0000046": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000046.npz",
+      "source_sha256": "d59765e9c24931fdb26c2125b2a3105dd70a8bdaae0207c69a50f3aa5aaec90a",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000046.npz",
+      "cache_sha256": "f7bc75f83ec54e61f88ec943c6a27e8bb4f4d1f91ef09c30f20b297e12081fb1",
+      "observations": 22
+    },
+    "episode_0000047": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000047.npz",
+      "source_sha256": "ca517610dcd74ee4ac163c01907479d790620d363243d557adb18dfc54e64bb2",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000047.npz",
+      "cache_sha256": "beea16fa4de121a87a191dd3d73844d092ab112ca0e4b1c1bacb769ce183c62d",
+      "observations": 24
+    },
+    "episode_0000048": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000048.npz",
+      "source_sha256": "0f08ec20aa5b8607f1d1bf7bbcae8093b144770cf496e96ce9759221d361de6a",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000048.npz",
+      "cache_sha256": "cd76ab3911250d376ddb75c9857ef6b61c4f97fd8732192233b11b941a7c3d8f",
+      "observations": 23
+    },
+    "episode_0000049": {
+      "split": "train",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/train/episodes/episode_0000049.npz",
+      "source_sha256": "f95e4f6f60f99d20bce3980c94bc4cd904628042b809e0feb628e78a8f0d892f",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/episode_0000049.npz",
+      "cache_sha256": "e2ba95e207a9c428b4ecedac32d82d1170aed9e07b6d61aa1b779d28d5e3f669",
+      "observations": 25
+    },
+    "test_seed_8200000": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200000.npz",
+      "source_sha256": "cc1a662382384eebce777ab1bcd5771a8f17b1548fd02bef3c7641eb9ef973bb",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200000.npz",
+      "cache_sha256": "f0168fb0cd13279be0f754ff83da6fe930ed70939e41d7fcb416eaf200c42930",
+      "observations": 22
+    },
+    "test_seed_8200003": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200003.npz",
+      "source_sha256": "4aedab3667bc786c43c310471044429ac0a74e75b832d451dee37456e17f828e",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200003.npz",
+      "cache_sha256": "5b506238f0de74761478124148c976b0a67b9502fddef29270cb2c920be7e622",
+      "observations": 22
+    },
+    "test_seed_8200004": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200004.npz",
+      "source_sha256": "979e70613de275c12d297e6989f1bc31800a9e39954253c5cb6acb9ce645f99a",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200004.npz",
+      "cache_sha256": "86b97bd178e05b1159c9226885653ee280cd068b98543ab04f3c4fdbd89055af",
+      "observations": 21
+    },
+    "test_seed_8200005": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200005.npz",
+      "source_sha256": "8a1285d4808b0e3d874816ead794156cbfaacdb9382a93e9709e9166058c8984",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200005.npz",
+      "cache_sha256": "54d7baf888a2650173f0028edc79061098ffc8224f66e50b154079c758bb2b5f",
+      "observations": 22
+    },
+    "test_seed_8200006": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200006.npz",
+      "source_sha256": "60b6bd93c83a2660ff08b217b729a1c619296bf7e05c33e7ab405740e5cf994d",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200006.npz",
+      "cache_sha256": "8b31af4cd300f801d31962bfae4db37092397331b55c61c95bed8fa1cc02b82c",
+      "observations": 23
+    },
+    "test_seed_8200007": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200007.npz",
+      "source_sha256": "f4dc2d1e8fb872561cbabf212ba0921b633ff646d1bd4ff7f01f410876c88586",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200007.npz",
+      "cache_sha256": "ae7345d29b9f69c69f5cf7b33494025a8aa98ba7bf2de99ae55ae152fb1b35d4",
+      "observations": 21
+    },
+    "test_seed_8200009": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200009.npz",
+      "source_sha256": "aba967ebdee2572efd90b33ff6734550f7dfe2f092d5aaff7e3f78d378ab1a55",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200009.npz",
+      "cache_sha256": "735c40733ac9a082e1e7abb9cdbf554969aa8041d6ff1f54a37f47a92ff40e7a",
+      "observations": 22
+    },
+    "test_seed_8200013": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200013.npz",
+      "source_sha256": "7b5da1a0385eae800b293c66d3a9aa5e17bf518fabc5a5af09f9498e62a4d837",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200013.npz",
+      "cache_sha256": "33ae7f4d96b68d487fbac18d7f5f7342f3268fe9aa62536866c16f1273696977",
+      "observations": 21
+    },
+    "test_seed_8200016": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200016.npz",
+      "source_sha256": "a87c0b05ae0322955e3b8b0d1515eaba3e1946cba6f4db01dce52ec2c039ee40",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200016.npz",
+      "cache_sha256": "3ff6eb28dda498c648c6b68766941f282ad61e49b537c8945d04b25cd02e7e73",
+      "observations": 24
+    },
+    "test_seed_8200018": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200018.npz",
+      "source_sha256": "854d23a8258cb03f16c8b913b37a274b06b319af32743de9d408c2d735eaa6f0",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200018.npz",
+      "cache_sha256": "8beb694c68daf874d69014158963cecea7b5190bfe2d9db7cabac5a73d5442dd",
+      "observations": 22
+    },
+    "test_seed_8200019": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200019.npz",
+      "source_sha256": "af05f6976d7c4574a4fdbc9464e04c2d4dcb46835c24335dd598bf920492cca3",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200019.npz",
+      "cache_sha256": "96f5d1223596cac59964900a8ddb3d569c5053c020e755e9b03a45fbe5d173de",
+      "observations": 22
+    },
+    "test_seed_8200021": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200021.npz",
+      "source_sha256": "0160248be4d20ef9544b70ac7b2047e193a8e153ff686f2c8cbfca95bfda68cd",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200021.npz",
+      "cache_sha256": "7e6f468229e85e38746b18e58dc15325dcfd295338d566990d220651a66c6c06",
+      "observations": 21
+    },
+    "test_seed_8200022": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200022.npz",
+      "source_sha256": "dc276e8b46f0a04d39d14606a5e2d0b7fe6514fd97b3c7f29b40944d58198e83",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200022.npz",
+      "cache_sha256": "051da95dc6d60ec9e40a4e2107073b5e08f8ac2109e60cdcc9877ddbc72eb744",
+      "observations": 21
+    },
+    "test_seed_8200023": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200023.npz",
+      "source_sha256": "cfd9c063aef1bfdf51b0d04a18fe3529cffbb19f9bf41d4a1cc19f2385c7c507",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200023.npz",
+      "cache_sha256": "8e048e9b7c09eca0a9de7c56800d97b6bd74fbbb21ae67b9bd43dc87b224b06f",
+      "observations": 23
+    },
+    "test_seed_8200025": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200025.npz",
+      "source_sha256": "166d97e4b8f6f34f9ca8a7d2f4d9ee3d2d48eeaccb2975b477727ed7d6196b15",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200025.npz",
+      "cache_sha256": "a1eee575dedaa1035d83b8e4ab0ca794e5902929864364162effaab56a018b02",
+      "observations": 21
+    },
+    "test_seed_8200027": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200027.npz",
+      "source_sha256": "91e322df3be7238661a99c9a541de1ddbaf38a3e133a6aa09424c6ba2cd4b007",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200027.npz",
+      "cache_sha256": "eb70feacd88dfe8475a74e3fb984cbc0accf057c90b0aa1f9f50061ba6a0bc48",
+      "observations": 22
+    },
+    "test_seed_8200028": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200028.npz",
+      "source_sha256": "b6e726d397201afdda1035ba0c7ceb758da7c8d33c670c54647e0c556f47be3e",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200028.npz",
+      "cache_sha256": "c710a1dc486a09056b8968eed1b6cd902fcd26184b3a57fb211527f905022fc1",
+      "observations": 21
+    },
+    "test_seed_8200029": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200029.npz",
+      "source_sha256": "0fe775cb266568e9831dd74b63e657f862f59fea38b971d085f950c0a59d1ee6",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200029.npz",
+      "cache_sha256": "756bcb8801b785f049bf6e468df6750b14f40f587513ef7bf2f1631c9d2c0577",
+      "observations": 23
+    },
+    "test_seed_8200032": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200032.npz",
+      "source_sha256": "55bf08d191948ac1a82b68791310c9fd6cddefe11edfb8ea5af56fb03964b3fd",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200032.npz",
+      "cache_sha256": "32e200949ac928049ce06db6e7ade690325075b5320b521a70acfb7a7f3a5fe9",
+      "observations": 21
+    },
+    "test_seed_8200034": {
+      "split": "test",
+      "source": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/support_three_tasks_20261123/matched_sft_k32/place_dual_shoes/test/episodes/scene_8200034.npz",
+      "source_sha256": "7a4776ca0bee9dd9aef2afa9f986ec1d8be47813379fca7ec33e0570b3eab16f",
+      "cache": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase3/cache/test_seed_8200034.npz",
+      "cache_sha256": "3359b17abd5789252e2a0c188d7822fcdaf67bf71c29353eb16d9c2c562ce2f7",
+      "observations": 21
+    }
+  },
+  "train_episodes": 50,
+  "validation_episodes": 20,
+  "observations": 1553,
+  "policy_candidate_actions": 49696,
+  "mean_candidate_rms_from_pool_mean": 0.008768128073298721
+}

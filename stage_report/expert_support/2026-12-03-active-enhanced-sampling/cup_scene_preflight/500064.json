@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500064,
+  "instruction": "Pick the rounded base blue cup up and drop it on the coaster made of smooth wood.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.391
+}

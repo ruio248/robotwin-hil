@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500042,
+  "instruction": "Grab the light blue plastic cup and lower it onto the wooden coaster",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

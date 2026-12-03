@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500070,
+  "instruction": "Position the rounded base blue cup squarely on top of the coaster made of smooth wood.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 3.295
+}

@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500066,
+  "instruction": "Make sure the cylindrical light blue cup ends up on the light gray round grainy coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.39
+}

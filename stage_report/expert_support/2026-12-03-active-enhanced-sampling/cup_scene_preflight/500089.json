@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500089,
+  "instruction": "Use the arm to set the smooth blue drinking cup on the coaster made of smooth wood",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.391
+}

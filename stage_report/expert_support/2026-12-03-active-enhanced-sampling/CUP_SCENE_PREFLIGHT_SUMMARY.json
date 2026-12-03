@@ -1,0 +1,14 @@
+{
+  "task": "place_empty_cup",
+  "scene_count": 100,
+  "valid_count": 100,
+  "scene_seed_min": 500000,
+  "scene_seed_max": 500099,
+  "preflight": "simulator_setup_and_observation_only",
+  "expert_success_screened": false,
+  "policy_rollouts": 0,
+  "step_limits": [
+    500
+  ],
+  "scene_manifest_sha256": "cf22378ba8cc3c51155161f1d7a630317ccc5d3adef7c42da72c61d8ba1d11d1"
+}

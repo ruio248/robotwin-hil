@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500010,
+  "instruction": "Lift the plastic cup for drinks up and drop it on the light gray round grainy coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 3.38
+}

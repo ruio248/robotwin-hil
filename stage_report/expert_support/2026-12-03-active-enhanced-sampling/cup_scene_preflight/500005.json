@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500005,
+  "instruction": "Use the arm to set the cylindrical light blue cup on the wooden coaster",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.393
+}

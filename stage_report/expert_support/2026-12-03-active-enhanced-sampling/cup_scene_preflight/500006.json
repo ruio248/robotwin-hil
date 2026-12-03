@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500006,
+  "instruction": "Grab the plastic cup for drinks and place it over the smooth round palm-sized coaster.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.39
+}

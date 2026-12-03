@@ -1,0 +1,10 @@
+{
+  "kind": "egr_only",
+  "seed": 2042,
+  "step": 1000,
+  "checkpoint_sha256": "311bbb254d5ed53f1dd4cdfe26bfcb8967d50dbcad699eb952130df56bead0d6",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase4/oracle/2042/development.json",
+  "development_result_sha256": "74d88be1cb45aeaca81c54646cd0ef2ec778f1a066e6a40495da3386ebf1c7cf",
+  "selection_rule": "minimum held-out expert geometry pairwise softplus loss"
+}

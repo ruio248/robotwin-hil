@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500063,
+  "instruction": "Drop the cup with light blue color firmly on the light gray streaked wooden coaster using arm",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.392
+}

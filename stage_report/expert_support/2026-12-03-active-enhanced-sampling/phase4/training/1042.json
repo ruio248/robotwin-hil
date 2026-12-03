@@ -1,0 +1,88 @@
+{
+  "kind": "egr_only",
+  "seed": 1042,
+  "step": 1000,
+  "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/egr_only/1042/checkpoint_1000.pt",
+  "checkpoint_sha256": "f50ad01f319dcbcdc7b011260cdb0a3b5f4e9975e0ec9949358918facfe518e0",
+  "selection_rule": "minimum held-out expert geometry pairwise softplus loss",
+  "cache_manifest_sha256": "7ea25e3abb202e2b4723e41fdf376acb77e204cfda90809b386feaed0be0917a",
+  "phase3_complete_sha256": "63888ce7884a4f87b3c5f0d7d247de2a9c733619fa634a3b89c371778015871f",
+  "curve": [
+    {
+      "step": 1000,
+      "batch_loss": 0.67744380235672,
+      "train": {
+        "observations": 1117,
+        "valid_pairs": 442332,
+        "loss": 0.6253182964936052,
+        "pairwise_accuracy": 0.6399955237242614,
+        "mean_score_spread": 1.3118960846719085
+      },
+      "validation": {
+        "observations": 436,
+        "valid_pairs": 198137,
+        "loss": 0.7353275633128057,
+        "pairwise_accuracy": 0.5364772859183292,
+        "mean_score_spread": 2.3505229545295787
+      },
+      "elapsed_seconds": 1.4128371080150828
+    },
+    {
+      "step": 3000,
+      "batch_loss": 0.49083369970321655,
+      "train": {
+        "observations": 1117,
+        "valid_pairs": 442332,
+        "loss": 0.5146949031019827,
+        "pairwise_accuracy": 0.7448195020934502,
+        "mean_score_spread": 5.135468360880388
+      },
+      "validation": {
+        "observations": 436,
+        "valid_pairs": 198137,
+        "loss": 0.884390952060238,
+        "pairwise_accuracy": 0.5465460767045024,
+        "mean_score_spread": 5.917737120882086
+      },
+      "elapsed_seconds": 3.537748862989247
+    },
+    {
+      "step": 5000,
+      "batch_loss": 0.5026395916938782,
+      "train": {
+        "observations": 1117,
+        "valid_pairs": 442332,
+        "loss": 0.44976290742516367,
+        "pairwise_accuracy": 0.7932051038586401,
+        "mean_score_spread": 6.5719685157495835
+      },
+      "validation": {
+        "observations": 436,
+        "valid_pairs": 198137,
+        "loss": 0.9796091276273645,
+        "pairwise_accuracy": 0.5710291364056184,
+        "mean_score_spread": 9.008620738983154
+      },
+      "elapsed_seconds": 5.717479986953549
+    },
+    {
+      "step": 10000,
+      "batch_loss": 0.3397843539714813,
+      "train": {
+        "observations": 1117,
+        "valid_pairs": 442332,
+        "loss": 0.3602728260831937,
+        "pairwise_accuracy": 0.8374433683296709,
+        "mean_score_spread": 12.80352081052939
+      },
+      "validation": {
+        "observations": 436,
+        "valid_pairs": 198137,
+        "loss": 1.2397131920558755,
+        "pairwise_accuracy": 0.5661183928292041,
+        "mean_score_spread": 14.456090087190681
+      },
+      "elapsed_seconds": 10.946997476974502
+    }
+  ]
+}

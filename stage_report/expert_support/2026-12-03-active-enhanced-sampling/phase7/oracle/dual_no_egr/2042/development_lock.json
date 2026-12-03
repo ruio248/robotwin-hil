@@ -1,0 +1,10 @@
+{
+  "kind": "dual_no_egr",
+  "seed": 2042,
+  "step": 10000,
+  "checkpoint_sha256": "feddf16eec6f7445186c71cf179fa9167f650ed95f8fe556c6dfb36772e4737e",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/oracle/dual_no_egr/2042/development.json",
+  "development_result_sha256": "405ee5030bb197dfd5b8168bc8b6a6e5c4b8df1dcd602483ab38a9fe898f61ab",
+  "selection_rule": "fixed 10000-step checkpoint; equal within-pool rank weights 0.5/0.5"
+}

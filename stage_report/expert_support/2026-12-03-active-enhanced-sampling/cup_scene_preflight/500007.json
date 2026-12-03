@@ -1,0 +1,7 @@
+{
+  "scene_seed": 500007,
+  "instruction": "Stick the medium-sized plastic blue cup onto the round coaster with light streaks using the arm.",
+  "valid": true,
+  "step_limit": 500,
+  "elapsed_seconds": 0.392
+}

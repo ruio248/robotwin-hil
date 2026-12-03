@@ -1,0 +1,46 @@
+{
+  "status": "matched_mc_target_parity",
+  "source_trainer": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/offline_q_oracle_benchmark_20261130/train_offline_q.py",
+  "source_trainer_sha256": "37e236684918e0a4ddcff644f390bab6f0453c355bea89bab6cb22c05b0fe5ea",
+  "joint_trainer": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/experiments/active_enhanced_sampling_20261203/train_supervised_egr.py",
+  "joint_trainer_sha256": "9e18517efa640195db546c0582ee0467fe40bf3e5dd0cbe1899e978ae70b71a2",
+  "asset_manifest_sha256": "6470580454c3badb304e1b58a2a88454df18dcfa231c21a4ffeb0cc8c04ff76f",
+  "frozen_d_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "split_results": {
+    "train": {
+      "episodes": 90,
+      "chunks": 3861,
+      "max_abs_error": {
+        "feat_max_abs_error": 0.0,
+        "state_max_abs_error": 0.0,
+        "action_max_abs_error": 0.0,
+        "time_max_abs_error": 0.0,
+        "reward_max_abs_error": 0.0,
+        "ret_max_abs_error": 5.7220458984375e-06
+      }
+    },
+    "validation": {
+      "episodes": 10,
+      "chunks": 409,
+      "max_abs_error": {
+        "feat_max_abs_error": 0.0,
+        "state_max_abs_error": 0.0,
+        "action_max_abs_error": 0.0,
+        "time_max_abs_error": 0.0,
+        "reward_max_abs_error": 0.0,
+        "ret_max_abs_error": 4.76837158203125e-06
+      }
+    }
+  },
+  "training_settings": {
+    "architecture": "three Linear-LayerNorm-SiLU blocks of width 256",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 256,
+    "gradient_clip_norm": 1.0,
+    "updates": 10000,
+    "loss": "MC-D MSE plus 0.1 geometry ranking on negative MC output"
+  },
+  "note": "Historical source tensors and new MC+EGR loader agree exactly except float32 MC-return accumulation rounding under 1e-5; D100 train and validation splits both checked."
+}

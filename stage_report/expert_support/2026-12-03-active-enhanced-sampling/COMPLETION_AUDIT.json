@@ -1,0 +1,46 @@
+{
+  "status": "all_local_deliverables_verified",
+  "checks": {
+    "seven_phases": {
+      "status": "verified",
+      "files": 7
+    },
+    "cup_four_arm_closed_loop": {
+      "native": {
+        "success": 72,
+        "queries": 2537,
+        "summary_sha256": "65228085f167c8b8669abfa0b7679f1e89129706cbafd653518cf5bc07f950b0",
+        "reward_sha256": "269e4627be6b6769a17b2ac68a2a535dedc4415769746174c6b198428054d9e1"
+      },
+      "random": {
+        "success": 72,
+        "queries": 2549,
+        "summary_sha256": "48f92b01561602d1d5c149bb18d65bb8424cedf417803e0539c124c22ce22024",
+        "reward_sha256": "8425dda8ccfa4453efe9e84c9d3ea2f8073950ea603e414f75802ec6a2cbe005"
+      },
+      "max": {
+        "success": 71,
+        "queries": 2650,
+        "summary_sha256": "8aa2825dde0208a7425903fad66065704911f9cd01ef356c48e9822dfb7cbb88",
+        "reward_sha256": "e15b98b888070746555fe1a0cedaca0e2700d48e7e15f9401ed68ae479eb6244"
+      },
+      "min": {
+        "success": 76,
+        "queries": 2444,
+        "summary_sha256": "f4c427abf046739aa2d5fe97de38f8a04111223d29c08c1e9c4a5d6f1501dec8",
+        "reward_sha256": "d103b000ed8ca07819f2a724dd45c247d81bd5dc7681b68bbbdd98bbdbd4f738"
+      }
+    },
+    "shoes_oracle": {
+      "status": "verified",
+      "method_head_stage_seed_references": 78,
+      "unique_evaluations": 54,
+      "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971"
+    },
+    "oracle_aggregate": "6ac31c0ff2322e4cbe32e4abb15668a6c039dd65eb5dbafaa47c6fd439415c50",
+    "checkpoints": 29,
+    "resources": "86f2655063c449f7338d9086a63bf8e389295c5d0fe51eac75393cabb0e2f277",
+    "report_and_figures": "verified"
+  },
+  "note": "GitHub publication must be checked separately after pushing the branch."
+}
