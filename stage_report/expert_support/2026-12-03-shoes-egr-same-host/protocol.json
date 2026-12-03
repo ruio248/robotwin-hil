@@ -1,0 +1,41 @@
+{
+  "task": "place_dual_shoes",
+  "host": "ruio-System-Product-Name",
+  "gpu_uuid": "GPU-841d1ef1-8a6b-6b19-1c3e-5ba845645c6a",
+  "reference_checkout": "c60c44214085fe8d6f0a76c67114dacc4872d589",
+  "scene_sha256": "80969d548148d8aed9e1fbc781d959da33f5612d61a9ab8473c1aae75d826fba",
+  "official_scenes": 100,
+  "baseline_protocol_sha256": "9443e29a807870db640c426f020c891d8a6f6a0be8bdfcff641acd0784662bad",
+  "baseline_dir": "/hdd/robotwin-hil-worktrees/shoes-mc-s10-closed-loop-20261203/outputs/shoes_mc_s10_closed_loop_20261203",
+  "egr_dir": "/hdd/robotwin-hil-worktrees/shoes-egr-same-host-20261203/outputs/shoes_egr_same_host_20261203",
+  "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_10000.pt",
+  "checkpoint_sha256": "5d9ff51e2b50ab00190d28c66b656d32917b77004a8c08f1c0664f8ca0ee145c",
+  "seed": 2042,
+  "step": 10000,
+  "weight": 0.1,
+  "direction": "negative",
+  "horizon": 10,
+  "candidates": 32,
+  "gamma": 0.9,
+  "scoring": "raw discounted failure propensity; max and min at every decision",
+  "actor": "/hdd/robotwin-hil-worktrees/dagger-audit/checkpoints/h10/tju_a800_eval_20261117/checkpoints/place_dual_shoes/full_h10_sft/4999",
+  "discriminator_sha256": "6e72a58b500a96e2d10f0b6451b038c417a31289be3dfdd9a3481b14bbb607fe",
+  "smoke_scene": 430002,
+  "fixed_feature_q_max_abs_error": 3.337860107421875e-06,
+  "initial_candidates": "Generate all 32 candidates on each live observation including the first. Share the same deterministic per-scene, per-query candidate noise. Record initial observation and pool hash agreement.",
+  "arms": [
+    "native",
+    "random",
+    "max",
+    "min",
+    "egr_max",
+    "egr_min"
+  ],
+  "bootstrap": {
+    "unit": "scene",
+    "seed": 42,
+    "replicates": 10000
+  },
+  "training_environment_interactions": 0,
+  "additional_eval_episodes": 200
+}
