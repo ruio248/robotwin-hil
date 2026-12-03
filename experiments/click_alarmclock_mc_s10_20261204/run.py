@@ -138,7 +138,13 @@ if __name__=='__main__':
         with (ROOT/'run.lock').open('a') as lock:
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
             if not (ROOT/'completed.json').is_file():
-                try: run()
+                try:
+                    fresh=busy()
+                    while not fresh['available']:
+                        status('waiting_for_gpu',observed=fresh)
+                        time.sleep(45)
+                        fresh=busy()
+                    run()
                 except BaseException as exc:
                     last=read(ROOT/'progress.json') if (ROOT/'progress.json').exists() else {}
                     status('error',error=repr(exc),last=last)
