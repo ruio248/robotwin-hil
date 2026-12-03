@@ -4,6 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
+import numpy as np
+
 
 METHODS = (
     ('Historical MC Q S10 (step 5000)', 'historical'),
@@ -59,6 +61,23 @@ def paired_table(aggregate):
     return '\n'.join(lines)
 
 
+def quartile_table(aggregate):
+    lines = ['| Method | Split | Defined seed × anchors | Q1 low score | Q2 | Q3 | Q4 high score |',
+             '| --- | --- | ---: | ---: | ---: | ---: | ---: |']
+    for label, key in METHODS:
+        if key == 'historical':
+            continue
+        for stage in ('development', 'final'):
+            by_seed = aggregate['methods'][key][stage]['failure_quartiles']
+            defined = [row['low_to_high_mean'] for row in by_seed.values()
+                       if row['low_to_high_mean'] is not None]
+            rates = np.asarray(defined).mean(axis=0).tolist() if defined else [None] * 4
+            count = sum(row['defined_anchors'] for row in by_seed.values())
+            lines.append('| ' + ' | '.join([label, stage, str(count)]
+                                         + [display(value) for value in rates]) + ' |')
+    return '\n'.join(lines)
+
+
 def training_costs(report):
     output = []
     for phase, glob in (('phase2', 'phase2/training/*.json'),
@@ -109,6 +128,12 @@ def run(args):
         '', 'Score spread is in each model head’s own units; compare its direction within matched methods '
         'and use the rank-based diagnostics for comparisons across output scales.',
         '', '## Paired comparisons', '', paired_table(aggregate),
+        '', '## Candidate score quartiles versus true failure', '',
+        'Each anchor is ranked by the method score and split into four groups of eight candidates. '
+        'Cells are mean eight-continuation failure rates, first within anchor and then across defined '
+        'anchors and seeds. A constant-score anchor is excluded from this rank diagnostic. '
+        'MC return heads score larger as better, while failure and geometry risk heads score larger as riskier.', '',
+        quartile_table(aggregate),
         '', '## Training GPU time', '',
         '| Phase | Method | Seed | GPU hours |', '| --- | --- | ---: | ---: |',
         *[f"| {row['phase']} | {row['kind']} | {row['seed']} | {row['gpu_hours']:.3f} |"

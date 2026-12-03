@@ -33,6 +33,30 @@ def anchor_identity(row):
     return int(row['scene_seed']), int(row['query_index'])
 
 
+def failure_quartiles(rows):
+    """Average true eight-continuation failure rates by within-anchor score rank."""
+    defined = []
+    per_anchor = {}
+    for row in rows:
+        scores = np.asarray(row['score_logits'], dtype=float)
+        failures = np.asarray(row['oracle_qf'], dtype=float)
+        if (scores.shape != (32,) or failures.shape != (32,)
+                or not np.isfinite(scores).all() or not np.isfinite(failures).all()
+                or np.any((failures < 0) | (failures > 1))):
+            raise ValueError('Oracle quartiles require finite K32 scores and failure probabilities')
+        key = f'{anchor_identity(row)[0]}:{anchor_identity(row)[1]}'
+        if np.ptp(scores) <= 1e-10:
+            per_anchor[key] = None
+            continue
+        order = np.argsort(scores, kind='stable')
+        rates = [float(failures[indices].mean()) for indices in np.array_split(order, 4)]
+        defined.append(rates)
+        per_anchor[key] = rates
+    return dict(anchor_count=len(rows), defined_anchors=len(defined),
+                low_to_high_mean=np.asarray(defined).mean(axis=0).tolist() if defined else None,
+                per_anchor=per_anchor)
+
+
 def load_result(path, stage, seed, head):
     payload = json.loads(path.read_text())
     if (payload['stage'] != stage or payload['seed'] != seed
@@ -52,7 +76,8 @@ def load_result(path, stage, seed, head):
     return dict(path=str(path), sha256=sha256(path),
                 checkpoint_sha256=payload['checkpoint_sha256'],
                 metrics={metric: payload['summary'][head][metric] if head else payload['summary'][metric]
-                         for metric in METRICS}, anchors=rows)
+                         for metric in METRICS}, anchors=rows,
+                failure_quartiles=failure_quartiles(rows))
 
 
 def summarize_method(report, phase, kind, head):
@@ -74,6 +99,7 @@ def summarize_method(report, phase, kind, head):
                                             sha256=by_seed[seed]['sha256'],
                                             checkpoint_sha256=by_seed[seed]['checkpoint_sha256'])
                             for seed in SEEDS},
+            failure_quartiles={str(seed): by_seed[seed]['failure_quartiles'] for seed in SEEDS},
             per_anchor={str(seed): {f'{anchor_identity(row)[0]}:{anchor_identity(row)[1]}':
                                      {metric: row['metrics'][metric] for metric in METRICS}
                                      for row in by_seed[seed]['anchors']} for seed in SEEDS})
