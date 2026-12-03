@@ -7,6 +7,15 @@ import numpy as np
 
 root=Path(os.environ['SHOES_EGR_ROOT'])
 runtime=root/'parity/runtime'
+# Resolve Ubuntu-authored absolute asset locations in the isolated JG copy.
+# Replace rather than edit in place; rsync may have hard-linked shared meshes.
+for config_path in (runtime/'assets/embodiments/aloha-agilex').glob('curobo_*.yml'):
+    original=config_path.read_text()
+    mapped=original.replace('/hdd/robotwin-hil-enhanced-sampling/RoboTwin/assets/',str(runtime/'assets')+'/')
+    if mapped!=original:
+        tmp=config_path.with_suffix('.mapped.tmp')
+        tmp.write_text(mapped)
+        tmp.replace(config_path)
 os.chdir(runtime)
 sys.path[:0]=[str(runtime/'scripts'),str(runtime),str(runtime/'description/utils')]
 import eval_fixed100 as ev

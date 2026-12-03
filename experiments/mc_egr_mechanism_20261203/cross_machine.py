@@ -37,6 +37,17 @@ def run():
     egr=FailureQ(eck['normalization']).eval(); egr.load_state_dict(eck['model'])
     import copy
     egpu=copy.deepcopy(egr).cuda()
+    from importlib.util import spec_from_file_location, module_from_spec
+    from torchvision.models import resnet18
+    prep=DEST/'encode_matched_pairs_r3m.py'
+    weights=DEST/'resnet18-f37072fd.pth'
+    assert sha(prep)=='88640c0722a4ce4377ada1dfbb2768a3efca360e5e3025f29746cbf6c563eefa'
+    assert sha(weights)=='f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec'
+    spec=spec_from_file_location('archived_image_preprocessing',prep)
+    image_preprocessing=module_from_spec(spec); spec.loader.exec_module(image_preprocessing)
+    encoder=resnet18(weights=None);encoder.fc=torch.nn.Identity()
+    encoder.load_state_dict({k:v for k,v in torch.load(weights,map_location='cpu',weights_only=True).items() if not k.startswith('fc.')})
+    encoder=encoder.cuda().eval()
     qchecks=[]
     env=dict(os.environ,SHOES_EGR_ROOT=str(ROOT))
     for row in data(scenes)['episodes'][:3]:
@@ -45,13 +56,18 @@ def run():
         reached=next((ROOT/'frozen').glob(f'**/max/batch_00/reached/{seed}.npz'))
         with np.load(pool) as p,np.load(reached) as r,torch.inference_mode():
             assert str(p['checkpoint_sha256'])==sha(qpath)
-            f=torch.tensor(r['features'][0],dtype=torch.float32).expand(32,-1)
+            trace=next((ROOT/'frozen').glob(f'**/max/batch_00/trace/episodes/*seed_{seed}/query_0000.npz'))
+            with np.load(trace) as obs:
+                views=[encoder(image_preprocessing.image_tensor(obs['rgb_'+cam])[None].cuda()).float().cpu() for cam in ('cam_head','cam_left_wrist','cam_right_wrist')]
+            f=torch.cat(views,dim=1).expand(32,-1)
+            reached_batch_feat=torch.tensor(r['features'][0],dtype=torch.float32).expand(32,-1)
             s=torch.tensor(r['state'][0],dtype=torch.float32).expand(32,-1)
             a=torch.tensor(p['actions'],dtype=torch.float32)
             inputs=[f,s,a,torch.ones(32,1)]
             gpu=[t.cuda() for t in inputs]
             q=qc(*gpu).cpu().numpy(); ep=egr(*inputs).numpy(); eq=egpu(*gpu).cpu().numpy()
-            qchecks.append(dict(seed=seed,ubuntu_jg_mc_max_abs=float(np.abs(q-p['scores']).max()),mc_argmax_agrees=int(q.argmax())==int(p['selected']),egr_cpu_gpu_max_abs=float(np.abs(ep-eq).max()),egr_indices_agree=bool(ep.argmax()==eq.argmax() and ep.argmin()==eq.argmin())))
+            retrospective=qc(reached_batch_feat.cuda(),*gpu[1:]).cpu().numpy()
+            qchecks.append(dict(seed=seed,saved_batch_vs_online_max_abs=float(np.abs(retrospective-p['scores']).max()),ubuntu_jg_mc_max_abs=float(np.abs(q-p['scores']).max()),mc_argmax_agrees=int(q.argmax())==int(p['selected']),egr_cpu_gpu_max_abs=float(np.abs(ep-eq).max()),egr_indices_agree=bool(ep.argmax()==eq.argmax() and ep.argmin()==eq.argmin())))
     status={}
     render_env=dict(env,PYTHONPATH=str(HOME/'robotwin_hil/RoboTwin/envs/curobo/src')+':'+str(ACTOR/'XPolicyLab'),PATH=f'{HOME}/robotwin_hil/conda/bin:'+os.environ['PATH'],LD_LIBRARY_PATH=f'{HOME}/robotwin_hil/conda/lib:/usr/local/cuda-12.8/lib64',VK_ICD_FILENAMES='/usr/share/vulkan/icd.d/nvidia_icd.json',PYTHONNOUSERSITE='1',CUDA_HOME='/usr/local/cuda-12.8',ROBOTWIN_ROOT=str(DEST/'runtime'))
     for row in qchecks:

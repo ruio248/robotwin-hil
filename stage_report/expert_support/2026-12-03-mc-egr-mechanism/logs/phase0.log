@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/ssd_data/mc_egr_mechanism_20261203/source/experiments/mc_egr_mechanism_20261203/freeze.py", line 136, in <module>
+    run()
+  File "/ssd_data/mc_egr_mechanism_20261203/source/experiments/mc_egr_mechanism_20261203/freeze.py", line 86, in run
+    assert margin == c['delta']
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Phase 0 frozen: 100 D100 episodes, 70 expert episodes, 384 Oracle candidates, 3072 continuations.

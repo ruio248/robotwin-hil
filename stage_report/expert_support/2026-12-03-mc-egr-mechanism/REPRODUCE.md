@@ -21,7 +21,7 @@ Run collect_time_evidence.py on Ubuntu with the source HDF5 directory (the task'
 
 ## Cross-machine check
 
-The first three fixed Ubuntu scenes supply the query-zero RGB, robot state, candidate pools, historical Q scores and saved feature vectors. Copy the completed batch_00 max pools, first query traces and reached files for these three seeds and the 100-scene manifest and protocol to frozen using the same path mapping. Stage the Ubuntu evaluator, task code, camera/embodiment configuration and Shoes assets into parity/runtime under the JG working root. The JG actor probe runs the archived four-candidate batched fixed-noise adapter. The render probe initializes an independent JG scene. Inspect PHASE6_GATE.json and its logs for parity measurements and runtime errors. Calibration scenes are excluded from formal closed-loop episode counts.
+The first three fixed Ubuntu scenes supply the query-zero RGB, robot state, candidate pools, historical Q scores and saved feature vectors. Copy the completed batch_00 max pools, first query traces and reached files for these three seeds and the 100-scene manifest and protocol to frozen using the same path mapping. Stage the Ubuntu evaluator, task code, camera/embodiment configuration and Shoes assets into parity/runtime under the JG working root. Copy the hash-locked resnet18-f37072fd.pth and the original coverage_benchmark/encode_matched_pairs_r3m.py to parity/ for current RGB-to-Q scoring. The JG actor probe runs the archived four-candidate batched fixed-noise adapter. The render probe initializes an independent JG scene. Inspect PHASE6_GATE.json and its logs for parity measurements and runtime errors. Calibration scenes are excluded from formal closed-loop episode counts.
 
 ## Output
 

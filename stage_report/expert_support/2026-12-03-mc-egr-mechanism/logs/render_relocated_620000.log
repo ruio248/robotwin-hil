@@ -1,0 +1,8 @@
+missing pytorch3d
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+/home/ruihao/robotwin_hil/RoboTwin/envs/curobo/src/curobo/opt/opt_base.py:298: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  self.problem_kernel_ = torch.sparse_coo_tensor(
+[2026-12-03 22:32:58.688] [svulkan2] [error] OIDN Error: unsupported device type: CUDA
+[2026-12-03 22:32:58.700] [svulkan2] [error] OIDN Error: invalid handle
+[2026-12-03 22:32:58.711] [svulkan2] [error] OIDN Error: invalid handle
+[2026-12-03 22:32:58.726] [svulkan2] [error] OIDN Error: invalid handle

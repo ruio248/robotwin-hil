@@ -1,0 +1,41 @@
+direction_tests
+phase0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/ssd_data/mc_egr_mechanism_20261203/source/experiments/mc_egr_mechanism_20261203/run.py", line 37, in <module>
+    run()
+  File "/ssd_data/mc_egr_mechanism_20261203/source/experiments/mc_egr_mechanism_20261203/run.py", line 19, in run
+    invoke('phase0',prefix+'freeze')
+  File "/ssd_data/mc_egr_mechanism_20261203/source/experiments/mc_egr_mechanism_20261203/run.py", line 13, in invoke
+    subprocess.run(cmd,cwd=SOURCE,stdout=output,stderr=subprocess.STDOUT,check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/ruihao/train_critic/.venv/bin/python3', '-u', '-m', 'experiments.mc_egr_mechanism_20261203.freeze']' returned non-zero exit status 1.
+direction_tests
+phase0
+positive_0.1_1042
+positive_0.1_2042
+positive_0.1_3042
+negative_0.01_1042
+negative_0.01_2042
+negative_0.01_3042
+positive_0.01_1042
+positive_0.01_2042
+positive_0.01_3042
+negative_0.5_1042
+negative_0.5_2042
+negative_0.5_3042
+positive_0.5_1042
+positive_0.5_2042
+positive_0.5_3042
+negative_1_1042
+negative_1_2042
+negative_1_3042
+positive_1_1042
+positive_1_2042
+positive_1_3042
+phase3_time
+phase4_5
+phase6_gate
+report

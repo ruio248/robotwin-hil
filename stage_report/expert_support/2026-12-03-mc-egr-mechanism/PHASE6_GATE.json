@@ -1,0 +1,87 @@
+{
+  "comparable": false,
+  "scene_sha": "80969d548148d8aed9e1fbc781d959da33f5612d61a9ab8473c1aae75d826fba",
+  "frozen_checkpoint": {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_10000.pt",
+    "sha256": "5d9ff51e2b50ab00190d28c66b656d32917b77004a8c08f1c0664f8ca0ee145c"
+  },
+  "actor": [
+    {
+      "seed": 620000,
+      "noise_match": true,
+      "max_abs": 0.003962453493759788,
+      "rms": 0.0006344496944305592
+    },
+    {
+      "seed": 620001,
+      "noise_match": true,
+      "max_abs": 0.0035221772087600245,
+      "rms": 0.0006316849012399479
+    },
+    {
+      "seed": 620002,
+      "noise_match": true,
+      "max_abs": 0.0035731626177606945,
+      "rms": 0.0006164814345061073
+    }
+  ],
+  "render": [
+    {
+      "seed": 620000,
+      "shoe_id": 2,
+      "expected_shoe_id": 2,
+      "limit": 600,
+      "rgb_max_abs": 97.0,
+      "rgb_mean_abs": 4.889136284722222,
+      "state_max_abs": 0.0
+    }
+  ],
+  "q": [
+    {
+      "seed": 620000,
+      "saved_batch_vs_online_max_abs": 0.0008416175842285156,
+      "ubuntu_jg_mc_max_abs": 0.002870798110961914,
+      "mc_argmax_agrees": true,
+      "egr_cpu_gpu_max_abs": 4.0531158447265625e-06,
+      "egr_indices_agree": true
+    },
+    {
+      "seed": 620001,
+      "saved_batch_vs_online_max_abs": 0.0032308101654052734,
+      "ubuntu_jg_mc_max_abs": 0.0051184892654418945,
+      "mc_argmax_agrees": true,
+      "egr_cpu_gpu_max_abs": 2.2649765014648438e-06,
+      "egr_indices_agree": true
+    },
+    {
+      "seed": 620002,
+      "saved_batch_vs_online_max_abs": 0.00040519237518310547,
+      "ubuntu_jg_mc_max_abs": 0.000793159008026123,
+      "mc_argmax_agrees": true,
+      "egr_cpu_gpu_max_abs": 1.3113021850585938e-06,
+      "egr_indices_agree": true
+    }
+  ],
+  "processes": {
+    "render_620000": {
+      "exit": 0,
+      "seconds": 13.301086902618408,
+      "log": "/ssd_data/mc_egr_mechanism_20261203/logs/gate_render_620000.log",
+      "log_sha": "8f3bb8a1315bd97885509c27ca9d9a69d9eaca93df3bf43b977e9138531967b6",
+      "tail": "ce this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n  self.problem_kernel_ = torch.sparse_coo_tensor(\n[2026-12-03 22:34:37.634] [svulkan2] [error] OIDN Error: unsupported device type: CUDA\n[2026-12-03 22:34:37.645] [svulkan2] [error] OIDN Error: invalid handle\n[2026-12-03 22:34:37.656] [svulkan2] [error] OIDN Error: invalid handle\n[2026-12-03 22:34:37.670] [svulkan2] [error] OIDN Error: invalid handle\nmissing pytorch3d\nWarp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.\n"
+    },
+    "actor": {
+      "exit": 0,
+      "seconds": 23.13120412826538,
+      "log": "/ssd_data/mc_egr_mechanism_20261203/logs/gate_actor.log",
+      "log_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tail": ""
+    }
+  },
+  "official_episodes": 0,
+  "gate": "Exact initial RGB; state <=1e-6; historical fixed-input actor max abs <=0.005; same noise hashes, Q tolerance 1e-4 and stable selection.",
+  "disposition": "cross-machine comparability has not passed; formal episodes withheld"
+}

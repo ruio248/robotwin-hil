@@ -1,0 +1,3599 @@
+[
+  {
+    "method": "historical_5k",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.08561267222793686,
+        "expert_ascending_rank": 14.239380999435346,
+        "raw_far_higher_accuracy": 0.5465540676929183,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.1225411417666377,
+        "expert_ascending_rank": 16.94107142857143,
+        "raw_far_higher_accuracy": 0.5545492340952886,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.025977143981387424,
+        "expert_ascending_rank": 13.9875,
+        "raw_far_higher_accuracy": 0.5177942975519669,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.11015182752448574,
+        "expert_ascending_rank": 11.450892857142858,
+        "raw_far_higher_accuracy": 0.5684020075636658,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.06700368670500037,
+        "expert_ascending_rank": 14.53052536231884,
+        "raw_far_higher_accuracy": 0.5328793524946349,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.14618000912117718,
+        "expert_ascending_rank": 16.712500000000002,
+        "raw_far_higher_accuracy": 0.5612145394998522,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.029992814666141093,
+        "expert_ascending_rank": 13.198214285714283,
+        "raw_far_higher_accuracy": 0.5123055363728104,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.02497573579055857,
+        "expert_ascending_rank": 13.309821428571428,
+        "raw_far_higher_accuracy": 0.5256688211044056,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.07092480019380085,
+        "expert_ascending_rank": 14.152527997364952,
+        "raw_far_higher_accuracy": 0.5366000471698051,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.15929921856444074,
+        "expert_ascending_rank": 15.220535714285713,
+        "raw_far_higher_accuracy": 0.574716717470256,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.040780410805105,
+        "expert_ascending_rank": 13.515178571428569,
+        "raw_far_higher_accuracy": 0.5187052456357164,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.011194733575248274,
+        "expert_ascending_rank": 13.425,
+        "raw_far_higher_accuracy": 0.5160390706849551,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.058584299077265777,
+        "expert_ascending_rank": 14.949718849990589,
+        "raw_far_higher_accuracy": 0.5308975549967551,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.15030063086815598,
+        "expert_ascending_rank": 15.281250000000004,
+        "raw_far_higher_accuracy": 0.5714421478577094,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.03167760858747256,
+        "expert_ascending_rank": 14.809821428571428,
+        "raw_far_higher_accuracy": 0.5137858463350924,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": -0.00831160125605498,
+        "expert_ascending_rank": 14.504464285714286,
+        "raw_far_higher_accuracy": 0.5067426989915577,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.040715802313405006,
+        "expert_ascending_rank": 15.272456709956714,
+        "raw_far_higher_accuracy": 0.5238887568306282,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.11475381061848049,
+        "expert_ascending_rank": 15.724107142857145,
+        "raw_far_higher_accuracy": 0.5567878135934914,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.023637569269396273,
+        "expert_ascending_rank": 14.796428571428573,
+        "raw_far_higher_accuracy": 0.5151599979254856,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": -0.01709003007379018,
+        "expert_ascending_rank": 15.070535714285711,
+        "raw_far_higher_accuracy": 0.4994271863114646,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.08608365169156625,
+        "expert_ascending_rank": 13.447395539243365,
+        "raw_far_higher_accuracy": 0.5479137404584892,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.152651509070152,
+        "expert_ascending_rank": 15.539285714285716,
+        "raw_far_higher_accuracy": 0.5707217303564788,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.0011899747135950018,
+        "expert_ascending_rank": 13.591071428571428,
+        "raw_far_higher_accuracy": 0.5066935808364237,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.10643601105480908,
+        "expert_ascending_rank": 10.841964285714283,
+        "raw_far_higher_accuracy": 0.5674095233351002,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.08368177270636577,
+        "expert_ascending_rank": 13.382732213438734,
+        "raw_far_higher_accuracy": 0.5477722792797951,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.1294479457507829,
+        "expert_ascending_rank": 15.46875,
+        "raw_far_higher_accuracy": 0.5615663357908859,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.021573598419118847,
+        "expert_ascending_rank": 13.458928571428572,
+        "raw_far_higher_accuracy": 0.5179672997814373,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.10244555121165652,
+        "expert_ascending_rank": 10.881250000000001,
+        "raw_far_higher_accuracy": 0.565038856178598,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.08561267222793686,
+        "expert_ascending_rank": 14.239380999435346,
+        "raw_far_higher_accuracy": 0.5465540676929183,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.1225411417666377,
+        "expert_ascending_rank": 16.94107142857143,
+        "raw_far_higher_accuracy": 0.5545492340952886,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.025977143981387424,
+        "expert_ascending_rank": 13.9875,
+        "raw_far_higher_accuracy": 0.5177942975519669,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.11015182752448574,
+        "expert_ascending_rank": 11.450892857142858,
+        "raw_far_higher_accuracy": 0.5684020075636658,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.09534949174819034,
+        "expert_ascending_rank": 14.183312158855637,
+        "raw_far_higher_accuracy": 0.5492394976859849,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.12655457669562026,
+        "expert_ascending_rank": 16.433035714285715,
+        "raw_far_higher_accuracy": 0.5559492115882687,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": 0.02876113271191198,
+        "expert_ascending_rank": 14.518749999999997,
+        "raw_far_higher_accuracy": 0.5186598925428146,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.13283459498286082,
+        "expert_ascending_rank": 11.235714285714284,
+        "raw_far_higher_accuracy": 0.5744392183397251,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.08387810107586821,
+        "expert_ascending_rank": 13.465540890269153,
+        "raw_far_higher_accuracy": 0.5455107705481202,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.15097403313109392,
+        "expert_ascending_rank": 15.632142857142858,
+        "raw_far_higher_accuracy": 0.5684002546110134,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": -0.02837657229086975,
+        "expert_ascending_rank": 13.691071428571428,
+        "raw_far_higher_accuracy": 0.49216281579606,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.1275425773809516,
+        "expert_ascending_rank": 10.792857142857143,
+        "raw_far_higher_accuracy": 0.5758908771938651,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.06590740380531443,
+        "expert_ascending_rank": 14.366673724825898,
+        "raw_far_higher_accuracy": 0.5361510311940099,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.14871256802845484,
+        "expert_ascending_rank": 16.364285714285717,
+        "raw_far_higher_accuracy": 0.5625822791844886,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": -0.03396221107555097,
+        "expert_ascending_rank": 14.395535714285714,
+        "raw_far_higher_accuracy": 0.48941932570985386,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.07931893342003979,
+        "expert_ascending_rank": 12.085714285714285,
+        "raw_far_higher_accuracy": 0.5557305994450468,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.054386518336489754,
+        "expert_ascending_rank": 14.70166807829851,
+        "raw_far_higher_accuracy": 0.5309815442196428,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.1007992970861507,
+        "expert_ascending_rank": 17.200892857142858,
+        "raw_far_higher_accuracy": 0.546754454508578,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": -0.023755586632670505,
+        "expert_ascending_rank": 14.400892857142859,
+        "raw_far_higher_accuracy": 0.49208023254694017,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.08642230990683948,
+        "expert_ascending_rank": 12.189285714285715,
+        "raw_far_higher_accuracy": 0.5548479354737395,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "matched_mc",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.0,
+    "direction": "none",
+    "stages": {
+      "all": {
+        "rho": 0.048031162774888995,
+        "expert_ascending_rank": 14.710060229625446,
+        "raw_far_higher_accuracy": 0.5287674012645216,
+        "direction_accuracy": null
+      },
+      "early": {
+        "rho": 0.08473769755357816,
+        "expert_ascending_rank": 16.915178571428573,
+        "raw_far_higher_accuracy": 0.5400059433390669,
+        "direction_accuracy": null
+      },
+      "middle": {
+        "rho": -0.0035832195665454992,
+        "expert_ascending_rank": 14.257142857142858,
+        "raw_far_higher_accuracy": 0.5034526120903029,
+        "direction_accuracy": null
+      },
+      "late": {
+        "rho": 0.06285384239645912,
+        "expert_ascending_rank": 12.668750000000001,
+        "raw_far_higher_accuracy": 0.5432835240481939,
+        "direction_accuracy": null
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.04099228928795998,
+        "expert_ascending_rank": 15.31466803124412,
+        "raw_far_higher_accuracy": 0.5231433368679514,
+        "direction_accuracy": 0.47685666313204866
+      },
+      "early": {
+        "rho": 0.10473223966085313,
+        "expert_ascending_rank": 18.093750000000004,
+        "raw_far_higher_accuracy": 0.5421668210445015,
+        "direction_accuracy": 0.45783317895549835
+      },
+      "middle": {
+        "rho": 0.011509451991509686,
+        "expert_ascending_rank": 14.24375,
+        "raw_far_higher_accuracy": 0.5091990286346759,
+        "direction_accuracy": 0.49080097136532413
+      },
+      "late": {
+        "rho": 0.002912918633212963,
+        "expert_ascending_rank": 13.342857142857145,
+        "raw_far_higher_accuracy": 0.5172430243885295,
+        "direction_accuracy": 0.48275697561147035
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.02054847460493319,
+        "expert_ascending_rank": 15.072611989459816,
+        "raw_far_higher_accuracy": 0.5154571346716783,
+        "direction_accuracy": 0.4845428653283216
+      },
+      "early": {
+        "rho": 0.011450935254665718,
+        "expert_ascending_rank": 17.974107142857143,
+        "raw_far_higher_accuracy": 0.5071588492541221,
+        "direction_accuracy": 0.49284115074587775
+      },
+      "middle": {
+        "rho": 0.04293317096216966,
+        "expert_ascending_rank": 13.760714285714286,
+        "raw_far_higher_accuracy": 0.5192013820612843,
+        "direction_accuracy": 0.4807986179387157
+      },
+      "late": {
+        "rho": 0.0073020319921357785,
+        "expert_ascending_rank": 13.161607142857141,
+        "raw_far_higher_accuracy": 0.5209116813324103,
+        "direction_accuracy": 0.4790883186675897
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.012335566664516967,
+        "expert_ascending_rank": 15.569593450028231,
+        "raw_far_higher_accuracy": 0.5119669546317748,
+        "direction_accuracy": 0.4880330453682252
+      },
+      "early": {
+        "rho": -0.015467922514516166,
+        "expert_ascending_rank": 18.09464285714285,
+        "raw_far_higher_accuracy": 0.4975524893476515,
+        "direction_accuracy": 0.5024475106523484
+      },
+      "middle": {
+        "rho": 0.06093907605743169,
+        "expert_ascending_rank": 13.666071428571428,
+        "raw_far_higher_accuracy": 0.5257443014529267,
+        "direction_accuracy": 0.4742556985470734
+      },
+      "late": {
+        "rho": -0.007897252614484882,
+        "expert_ascending_rank": 14.671428571428573,
+        "raw_far_higher_accuracy": 0.5136787999175243,
+        "direction_accuracy": 0.4863212000824756
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.014673317375620365,
+        "expert_ascending_rank": 16.861322463768115,
+        "raw_far_higher_accuracy": 0.4977237995652355,
+        "direction_accuracy": 0.5022762004347645
+      },
+      "early": {
+        "rho": -0.055006702920698,
+        "expert_ascending_rank": 19.51517857142857,
+        "raw_far_higher_accuracy": 0.47833036332419604,
+        "direction_accuracy": 0.521669636675804
+      },
+      "middle": {
+        "rho": 0.01272798516974577,
+        "expert_ascending_rank": 15.52857142857143,
+        "raw_far_higher_accuracy": 0.5059105018896901,
+        "direction_accuracy": 0.49408949811030994
+      },
+      "late": {
+        "rho": 0.0029039852408632803,
+        "expert_ascending_rank": 15.239285714285714,
+        "raw_far_higher_accuracy": 0.5115906360506787,
+        "direction_accuracy": 0.48840936394932133
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.02309466028537096,
+        "expert_ascending_rank": 15.186246588556369,
+        "raw_far_higher_accuracy": 0.5198484063480507,
+        "direction_accuracy": 0.48015159365194926
+      },
+      "early": {
+        "rho": 0.1322211996740818,
+        "expert_ascending_rank": 15.762946428571428,
+        "raw_far_higher_accuracy": 0.5600527360587778,
+        "direction_accuracy": 0.4399472639412222
+      },
+      "middle": {
+        "rho": -0.06607617510397121,
+        "expert_ascending_rank": 14.799107142857144,
+        "raw_far_higher_accuracy": 0.4753256532762407,
+        "direction_accuracy": 0.5246743467237593
+      },
+      "late": {
+        "rho": -0.002058581310043304,
+        "expert_ascending_rank": 14.808035714285714,
+        "raw_far_higher_accuracy": 0.52260147506386,
+        "direction_accuracy": 0.47739852493614
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.006100065908466224,
+        "expert_ascending_rank": 15.949071852060985,
+        "raw_far_higher_accuracy": 0.5033590742686072,
+        "direction_accuracy": 0.4966409257313929
+      },
+      "early": {
+        "rho": 0.04936758318535758,
+        "expert_ascending_rank": 16.044642857142858,
+        "raw_far_higher_accuracy": 0.5203856016596242,
+        "direction_accuracy": 0.4796143983403757
+      },
+      "middle": {
+        "rho": -0.073930138130695,
+        "expert_ascending_rank": 16.27142857142857,
+        "raw_far_higher_accuracy": 0.47107623648331565,
+        "direction_accuracy": 0.5289237635166844
+      },
+      "late": {
+        "rho": 0.007443373279723926,
+        "expert_ascending_rank": 15.289285714285715,
+        "raw_far_higher_accuracy": 0.5198144860921368,
+        "direction_accuracy": 0.4801855139078631
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.036055679961187775,
+        "expert_ascending_rank": 15.984427348014304,
+        "raw_far_higher_accuracy": 0.4898109446269438,
+        "direction_accuracy": 0.5101890553730561
+      },
+      "early": {
+        "rho": -0.04457822001643563,
+        "expert_ascending_rank": 16.47589285714286,
+        "raw_far_higher_accuracy": 0.48042794784350284,
+        "direction_accuracy": 0.5195720521564973
+      },
+      "middle": {
+        "rho": -0.06355866726119355,
+        "expert_ascending_rank": 15.917857142857144,
+        "raw_far_higher_accuracy": 0.47479697843703317,
+        "direction_accuracy": 0.5252030215629668
+      },
+      "late": {
+        "rho": 0.005740337636091483,
+        "expert_ascending_rank": 15.261607142857141,
+        "raw_far_higher_accuracy": 0.5172935542655233,
+        "direction_accuracy": 0.48270644573447674
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.07886101685939671,
+        "expert_ascending_rank": 17.681202945605122,
+        "raw_far_higher_accuracy": 0.46508263116578574,
+        "direction_accuracy": 0.5349173688342143
+      },
+      "early": {
+        "rho": -0.1148868993079863,
+        "expert_ascending_rank": 18.280357142857145,
+        "raw_far_higher_accuracy": 0.4452487930772101,
+        "direction_accuracy": 0.5547512069227898
+      },
+      "middle": {
+        "rho": -0.09940673276589707,
+        "expert_ascending_rank": 17.740178571428572,
+        "raw_far_higher_accuracy": 0.4608814772049209,
+        "direction_accuracy": 0.5391185227950791
+      },
+      "late": {
+        "rho": -0.01666095167518299,
+        "expert_ascending_rank": 16.759821428571428,
+        "raw_far_higher_accuracy": 0.4920199194611186,
+        "direction_accuracy": 0.5079800805388814
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.06068247308041168,
+        "expert_ascending_rank": 14.54916948993036,
+        "raw_far_higher_accuracy": 0.5329547779874508,
+        "direction_accuracy": 0.4670452220125491
+      },
+      "early": {
+        "rho": 0.08348975306473808,
+        "expert_ascending_rank": 17.433035714285715,
+        "raw_far_higher_accuracy": 0.5377574469478352,
+        "direction_accuracy": 0.4622425530521648
+      },
+      "middle": {
+        "rho": 0.0791572718325438,
+        "expert_ascending_rank": 12.47857142857143,
+        "raw_far_higher_accuracy": 0.5370012471661143,
+        "direction_accuracy": 0.4629987528338857
+      },
+      "late": {
+        "rho": 0.019358552993040307,
+        "expert_ascending_rank": 13.446428571428573,
+        "raw_far_higher_accuracy": 0.52449388863917,
+        "direction_accuracy": 0.47550611136083
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.020612458196260158,
+        "expert_ascending_rank": 15.947556700545832,
+        "raw_far_higher_accuracy": 0.5138288753991853,
+        "direction_accuracy": 0.4861711246008148
+      },
+      "early": {
+        "rho": 0.05120983211080714,
+        "expert_ascending_rank": 18.133928571428577,
+        "raw_far_higher_accuracy": 0.5214766408999706,
+        "direction_accuracy": 0.4785233591000293
+      },
+      "middle": {
+        "rho": 0.0386478215909134,
+        "expert_ascending_rank": 14.572321428571431,
+        "raw_far_higher_accuracy": 0.5208527779530674,
+        "direction_accuracy": 0.4791472220469326
+      },
+      "late": {
+        "rho": -0.031379021348994715,
+        "expert_ascending_rank": 14.926785714285717,
+        "raw_far_higher_accuracy": 0.49819100166010405,
+        "direction_accuracy": 0.5018089983398959
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.01818697880801029,
+        "expert_ascending_rank": 16.571596790890275,
+        "raw_far_higher_accuracy": 0.49521214433718785,
+        "direction_accuracy": 0.504787855662812
+      },
+      "early": {
+        "rho": -0.05167920480426175,
+        "expert_ascending_rank": 18.8875,
+        "raw_far_higher_accuracy": 0.4753877216566824,
+        "direction_accuracy": 0.5246122783433176
+      },
+      "middle": {
+        "rho": 0.04449525279346193,
+        "expert_ascending_rank": 14.861607142857144,
+        "raw_far_higher_accuracy": 0.524240574434916,
+        "direction_accuracy": 0.475759425565084
+      },
+      "late": {
+        "rho": -0.047382284296431106,
+        "expert_ascending_rank": 15.752678571428572,
+        "raw_far_higher_accuracy": 0.4864637536450722,
+        "direction_accuracy": 0.5135362463549278
+      }
+    }
+  },
+  {
+    "method": "negative_0.1",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.1,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.05866562132538269,
+        "expert_ascending_rank": 18.76279056088839,
+        "raw_far_higher_accuracy": 0.4733457370942875,
+        "direction_accuracy": 0.5266542629057124
+      },
+      "early": {
+        "rho": -0.14792622548160056,
+        "expert_ascending_rank": 21.00535714285714,
+        "raw_far_higher_accuracy": 0.4316120150263719,
+        "direction_accuracy": 0.5683879849736281
+      },
+      "middle": {
+        "rho": 0.015062125172630845,
+        "expert_ascending_rank": 16.814285714285713,
+        "raw_far_higher_accuracy": 0.5122579074827478,
+        "direction_accuracy": 0.48774209251725226
+      },
+      "late": {
+        "rho": -0.03922090122509838,
+        "expert_ascending_rank": 18.288392857142856,
+        "raw_far_higher_accuracy": 0.47822876786107127,
+        "direction_accuracy": 0.5217712321389288
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.042546754849462645,
+        "expert_ascending_rank": 15.37552700922266,
+        "raw_far_higher_accuracy": 0.5231885481780235,
+        "direction_accuracy": 0.4768114518219765
+      },
+      "early": {
+        "rho": 0.10557268515879381,
+        "expert_ascending_rank": 18.62321428571429,
+        "raw_far_higher_accuracy": 0.5424700350904107,
+        "direction_accuracy": 0.4575299649095893
+      },
+      "middle": {
+        "rho": 0.010588010524686959,
+        "expert_ascending_rank": 14.146428571428572,
+        "raw_far_higher_accuracy": 0.5084987854738892,
+        "direction_accuracy": 0.49150121452611073
+      },
+      "late": {
+        "rho": 0.006929919995231978,
+        "expert_ascending_rank": 13.097321428571428,
+        "raw_far_higher_accuracy": 0.5172617408275648,
+        "direction_accuracy": 0.48273825917243524
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.05334072637720263,
+        "expert_ascending_rank": 14.670652173913044,
+        "raw_far_higher_accuracy": 0.5317844492247719,
+        "direction_accuracy": 0.4682155507752282
+      },
+      "early": {
+        "rho": 0.08739993361678122,
+        "expert_ascending_rank": 18.029464285714283,
+        "raw_far_higher_accuracy": 0.5427771390697839,
+        "direction_accuracy": 0.45722286093021614
+      },
+      "middle": {
+        "rho": 0.04907191215904808,
+        "expert_ascending_rank": 12.467857142857143,
+        "raw_far_higher_accuracy": 0.5233138138290891,
+        "direction_accuracy": 0.4766861861709109
+      },
+      "late": {
+        "rho": 0.02187411483653089,
+        "expert_ascending_rank": 13.180357142857142,
+        "raw_far_higher_accuracy": 0.529180249009296,
+        "direction_accuracy": 0.47081975099070406
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.048756097056463964,
+        "expert_ascending_rank": 14.682491059664974,
+        "raw_far_higher_accuracy": 0.5297572488254892,
+        "direction_accuracy": 0.4702427511745107
+      },
+      "early": {
+        "rho": 0.07603247358330706,
+        "expert_ascending_rank": 17.955357142857146,
+        "raw_far_higher_accuracy": 0.5402548469903867,
+        "direction_accuracy": 0.4597451530096134
+      },
+      "middle": {
+        "rho": 0.029491704013313958,
+        "expert_ascending_rank": 13.319642857142858,
+        "raw_far_higher_accuracy": 0.5144339964161586,
+        "direction_accuracy": 0.48556600358384133
+      },
+      "late": {
+        "rho": 0.03934601421649811,
+        "expert_ascending_rank": 12.459821428571429,
+        "raw_far_higher_accuracy": 0.5345611481845971,
+        "direction_accuracy": 0.465438851815403
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.031390392753449,
+        "expert_ascending_rank": 15.474775315264447,
+        "raw_far_higher_accuracy": 0.5216543612219373,
+        "direction_accuracy": 0.47834563877806274
+      },
+      "early": {
+        "rho": 0.057989161573720416,
+        "expert_ascending_rank": 18.135714285714286,
+        "raw_far_higher_accuracy": 0.5334344601402412,
+        "direction_accuracy": 0.4665655398597588
+      },
+      "middle": {
+        "rho": 0.03527743157907209,
+        "expert_ascending_rank": 14.166071428571428,
+        "raw_far_higher_accuracy": 0.5159366288620127,
+        "direction_accuracy": 0.48406337113798725
+      },
+      "late": {
+        "rho": -0.0013575222662820714,
+        "expert_ascending_rank": 13.839285714285714,
+        "raw_far_higher_accuracy": 0.5152292798503921,
+        "direction_accuracy": 0.4847707201496079
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.03425356884152092,
+        "expert_ascending_rank": 14.71089309241483,
+        "raw_far_higher_accuracy": 0.5249502650247143,
+        "direction_accuracy": 0.4750497349752858
+      },
+      "early": {
+        "rho": 0.13992307289023,
+        "expert_ascending_rank": 15.171428571428573,
+        "raw_far_higher_accuracy": 0.5651699302775832,
+        "direction_accuracy": 0.43483006972241683
+      },
+      "middle": {
+        "rho": -0.06724151088800404,
+        "expert_ascending_rank": 15.183928571428572,
+        "raw_far_higher_accuracy": 0.4742548463164543,
+        "direction_accuracy": 0.5257451536835457
+      },
+      "late": {
+        "rho": 0.025885787879923843,
+        "expert_ascending_rank": 13.59642857142857,
+        "raw_far_higher_accuracy": 0.5342947614716109,
+        "direction_accuracy": 0.4657052385283892
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.02412613439060261,
+        "expert_ascending_rank": 14.92204263128176,
+        "raw_far_higher_accuracy": 0.5160229310344552,
+        "direction_accuracy": 0.4839770689655448
+      },
+      "early": {
+        "rho": 0.12686539654150317,
+        "expert_ascending_rank": 15.305357142857142,
+        "raw_far_higher_accuracy": 0.5527894330738922,
+        "direction_accuracy": 0.44721056692610783
+      },
+      "middle": {
+        "rho": -0.07584634494186235,
+        "expert_ascending_rank": 14.930357142857144,
+        "raw_far_higher_accuracy": 0.4681073730502779,
+        "direction_accuracy": 0.5318926269497222
+      },
+      "late": {
+        "rho": 0.02109550872475725,
+        "expert_ascending_rank": 14.241071428571427,
+        "raw_far_higher_accuracy": 0.5277697026178304,
+        "direction_accuracy": 0.4722302973821697
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.023712070370676075,
+        "expert_ascending_rank": 15.046515622059099,
+        "raw_far_higher_accuracy": 0.5169244118503136,
+        "direction_accuracy": 0.48307558814968654
+      },
+      "early": {
+        "rho": 0.10068655400494346,
+        "expert_ascending_rank": 15.677678571428572,
+        "raw_far_higher_accuracy": 0.5427320646851757,
+        "direction_accuracy": 0.45726793531482424
+      },
+      "middle": {
+        "rho": -0.06410728712318532,
+        "expert_ascending_rank": 14.833928571428569,
+        "raw_far_higher_accuracy": 0.4746371858680412,
+        "direction_accuracy": 0.5253628141319588
+      },
+      "late": {
+        "rho": 0.03540620970620528,
+        "expert_ascending_rank": 14.310714285714283,
+        "raw_far_higher_accuracy": 0.5344018173972699,
+        "direction_accuracy": 0.4655981826027301
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.007087632027445544,
+        "expert_ascending_rank": 15.199243600602296,
+        "raw_far_higher_accuracy": 0.5071513041587258,
+        "direction_accuracy": 0.4928486958412742
+      },
+      "early": {
+        "rho": 0.07110503629752132,
+        "expert_ascending_rank": 15.904464285714287,
+        "raw_far_higher_accuracy": 0.5281890003270424,
+        "direction_accuracy": 0.47181099967295753
+      },
+      "middle": {
+        "rho": -0.07251158975931077,
+        "expert_ascending_rank": 14.617857142857138,
+        "raw_far_higher_accuracy": 0.4703837507862624,
+        "direction_accuracy": 0.5296162492137376
+      },
+      "late": {
+        "rho": 0.02334935387546689,
+        "expert_ascending_rank": 14.794642857142858,
+        "raw_far_higher_accuracy": 0.5237018034591534,
+        "direction_accuracy": 0.4762981965408466
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.05254970861674253,
+        "expert_ascending_rank": 15.019234660267268,
+        "raw_far_higher_accuracy": 0.5282964308222016,
+        "direction_accuracy": 0.4717035691777983
+      },
+      "early": {
+        "rho": 0.07675745464733096,
+        "expert_ascending_rank": 18.180357142857144,
+        "raw_far_higher_accuracy": 0.5340413022525559,
+        "direction_accuracy": 0.4659586977474441
+      },
+      "middle": {
+        "rho": 0.06589061380355384,
+        "expert_ascending_rank": 13.283928571428572,
+        "raw_far_higher_accuracy": 0.5305355429167821,
+        "direction_accuracy": 0.46946445708321793
+      },
+      "late": {
+        "rho": 0.014454148888314717,
+        "expert_ascending_rank": 13.259821428571428,
+        "raw_far_higher_accuracy": 0.5204592750103909,
+        "direction_accuracy": 0.479540724989609
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.04303699318931653,
+        "expert_ascending_rank": 15.218139469226426,
+        "raw_far_higher_accuracy": 0.5242251433185368,
+        "direction_accuracy": 0.47577485668146313
+      },
+      "early": {
+        "rho": 0.09125961142229308,
+        "expert_ascending_rank": 17.5625,
+        "raw_far_higher_accuracy": 0.5415668495431476,
+        "direction_accuracy": 0.45843315045685235
+      },
+      "middle": {
+        "rho": 0.06441547703961578,
+        "expert_ascending_rank": 13.264285714285714,
+        "raw_far_higher_accuracy": 0.5312649903673993,
+        "direction_accuracy": 0.4687350096326009
+      },
+      "late": {
+        "rho": -0.02977199508472731,
+        "expert_ascending_rank": 14.59642857142857,
+        "raw_far_higher_accuracy": 0.49871520468025593,
+        "direction_accuracy": 0.5012847953197441
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.056904324244805404,
+        "expert_ascending_rank": 15.322484942593638,
+        "raw_far_higher_accuracy": 0.5286121163972977,
+        "direction_accuracy": 0.4713878836027024
+      },
+      "early": {
+        "rho": 0.11625066447016666,
+        "expert_ascending_rank": 17.535714285714285,
+        "raw_far_higher_accuracy": 0.5515958110769366,
+        "direction_accuracy": 0.44840418892306344
+      },
+      "middle": {
+        "rho": 0.07356439137315764,
+        "expert_ascending_rank": 13.316071428571428,
+        "raw_far_higher_accuracy": 0.5343302943186906,
+        "direction_accuracy": 0.4656697056813095
+      },
+      "late": {
+        "rho": -0.021633141888964907,
+        "expert_ascending_rank": 14.85,
+        "raw_far_higher_accuracy": 0.49919204038083764,
+        "direction_accuracy": 0.5008079596191622
+      }
+    }
+  },
+  {
+    "method": "negative_0.01",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.01,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.06116410282579784,
+        "expert_ascending_rank": 15.85689229249012,
+        "raw_far_higher_accuracy": 0.5307226328362538,
+        "direction_accuracy": 0.4692773671637463
+      },
+      "early": {
+        "rho": 0.12092760682863031,
+        "expert_ascending_rank": 17.503571428571426,
+        "raw_far_higher_accuracy": 0.5551113606932827,
+        "direction_accuracy": 0.4448886393067172
+      },
+      "middle": {
+        "rho": 0.0559976117810768,
+        "expert_ascending_rank": 13.894642857142859,
+        "raw_far_higher_accuracy": 0.5271229344981364,
+        "direction_accuracy": 0.4728770655018635
+      },
+      "late": {
+        "rho": 0.0032701467840232173,
+        "expert_ascending_rank": 15.929464285714285,
+        "raw_far_higher_accuracy": 0.508700991820822,
+        "direction_accuracy": 0.49129900817917804
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.03866949017031186,
+        "expert_ascending_rank": 14.778656126482213,
+        "raw_far_higher_accuracy": 0.5223012543190066,
+        "direction_accuracy": 0.4776987456809934
+      },
+      "early": {
+        "rho": 0.057639518487121844,
+        "expert_ascending_rank": 17.86875,
+        "raw_far_higher_accuracy": 0.5234264376994084,
+        "direction_accuracy": 0.4765735623005917
+      },
+      "middle": {
+        "rho": 0.01969475792198076,
+        "expert_ascending_rank": 13.739285714285714,
+        "raw_far_higher_accuracy": 0.5126295261145865,
+        "direction_accuracy": 0.48737047388541344
+      },
+      "late": {
+        "rho": 0.03781433684028951,
+        "expert_ascending_rank": 12.442857142857141,
+        "raw_far_higher_accuracy": 0.5312346278105432,
+        "direction_accuracy": 0.4687653721894568
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.011434370616067627,
+        "expert_ascending_rank": 16.45225861095426,
+        "raw_far_higher_accuracy": 0.5013133078369582,
+        "direction_accuracy": 0.4986866921630419
+      },
+      "early": {
+        "rho": -0.0601738462291614,
+        "expert_ascending_rank": 19.560714285714287,
+        "raw_far_higher_accuracy": 0.4736180164889044,
+        "direction_accuracy": 0.5263819835110957
+      },
+      "middle": {
+        "rho": 0.040301599018466805,
+        "expert_ascending_rank": 15.069642857142858,
+        "raw_far_higher_accuracy": 0.518710741499268,
+        "direction_accuracy": 0.4812892585007321
+      },
+      "late": {
+        "rho": -0.013680827444614204,
+        "expert_ascending_rank": 14.490178571428572,
+        "raw_far_higher_accuracy": 0.5130864516206259,
+        "direction_accuracy": 0.4869135483793742
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.031213091875882025,
+        "expert_ascending_rank": 18.023010775456427,
+        "raw_far_higher_accuracy": 0.4876046480397152,
+        "direction_accuracy": 0.5123953519602849
+      },
+      "early": {
+        "rho": -0.07374484782629234,
+        "expert_ascending_rank": 20.356249999999996,
+        "raw_far_higher_accuracy": 0.4662002261051873,
+        "direction_accuracy": 0.5337997738948126
+      },
+      "middle": {
+        "rho": 0.012590920728999377,
+        "expert_ascending_rank": 16.485714285714288,
+        "raw_far_higher_accuracy": 0.5051158389133255,
+        "direction_accuracy": 0.49488416108667455
+      },
+      "late": {
+        "rho": -0.030519646466200125,
+        "expert_ascending_rank": 17.053571428571427,
+        "raw_far_higher_accuracy": 0.49307914757677773,
+        "direction_accuracy": 0.5069208524232222
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.069306939345365,
+        "expert_ascending_rank": 19.756223531902883,
+        "raw_far_higher_accuracy": 0.461779491911844,
+        "direction_accuracy": 0.5382205080881558
+      },
+      "early": {
+        "rho": -0.12489656261278814,
+        "expert_ascending_rank": 19.673214285714288,
+        "raw_far_higher_accuracy": 0.4368887527841986,
+        "direction_accuracy": 0.5631112472158013
+      },
+      "middle": {
+        "rho": -0.06571867877867055,
+        "expert_ascending_rank": 20.185714285714287,
+        "raw_far_higher_accuracy": 0.46938937605274206,
+        "direction_accuracy": 0.5306106239472579
+      },
+      "late": {
+        "rho": -0.014807169920286523,
+        "expert_ascending_rank": 19.41741071428571,
+        "raw_far_higher_accuracy": 0.48047993356603075,
+        "direction_accuracy": 0.5195200664339693
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.028464059255910078,
+        "expert_ascending_rank": 14.84059853190288,
+        "raw_far_higher_accuracy": 0.5203139086756154,
+        "direction_accuracy": 0.47968609132438467
+      },
+      "early": {
+        "rho": 0.12923366756647764,
+        "expert_ascending_rank": 16.049107142857142,
+        "raw_far_higher_accuracy": 0.5548611049854064,
+        "direction_accuracy": 0.4451388950145937
+      },
+      "middle": {
+        "rho": -0.07010147569723409,
+        "expert_ascending_rank": 14.630357142857141,
+        "raw_far_higher_accuracy": 0.47416726310208024,
+        "direction_accuracy": 0.5258327368979198
+      },
+      "late": {
+        "rho": 0.022227396051531942,
+        "expert_ascending_rank": 13.641071428571427,
+        "raw_far_higher_accuracy": 0.5310655234687489,
+        "direction_accuracy": 0.46893447653125114
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.058596010172874025,
+        "expert_ascending_rank": 16.523961274233013,
+        "raw_far_higher_accuracy": 0.48042832987427386,
+        "direction_accuracy": 0.5195716701257261
+      },
+      "early": {
+        "rho": -0.11170247520157224,
+        "expert_ascending_rank": 17.791964285714283,
+        "raw_far_higher_accuracy": 0.4487627718077659,
+        "direction_accuracy": 0.5512372281922342
+      },
+      "middle": {
+        "rho": -0.050369944682775794,
+        "expert_ascending_rank": 16.475892857142853,
+        "raw_far_higher_accuracy": 0.4828533374536604,
+        "direction_accuracy": 0.5171466625463396
+      },
+      "late": {
+        "rho": -0.003937331936583125,
+        "expert_ascending_rank": 14.963392857142859,
+        "raw_far_higher_accuracy": 0.5147330656553124,
+        "direction_accuracy": 0.4852669343446876
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.07344986352925813,
+        "expert_ascending_rank": 18.551150479954828,
+        "raw_far_higher_accuracy": 0.46586825071588966,
+        "direction_accuracy": 0.5341317492841102
+      },
+      "early": {
+        "rho": -0.11911312786310709,
+        "expert_ascending_rank": 19.55625,
+        "raw_far_higher_accuracy": 0.44376204446462547,
+        "direction_accuracy": 0.5562379555353744
+      },
+      "middle": {
+        "rho": -0.06112807760080789,
+        "expert_ascending_rank": 17.522321428571427,
+        "raw_far_higher_accuracy": 0.47621120264916383,
+        "direction_accuracy": 0.5237887973508362
+      },
+      "late": {
+        "rho": -0.033751569810972104,
+        "expert_ascending_rank": 18.39910714285714,
+        "raw_far_higher_accuracy": 0.4808249446779569,
+        "direction_accuracy": 0.5191750553220432
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.06009160915498849,
+        "expert_ascending_rank": 19.932026397515525,
+        "raw_far_higher_accuracy": 0.4679713988970143,
+        "direction_accuracy": 0.5320286011029858
+      },
+      "early": {
+        "rho": -0.10256255156056412,
+        "expert_ascending_rank": 19.415178571428573,
+        "raw_far_higher_accuracy": 0.44811254223796865,
+        "direction_accuracy": 0.5518874577620313
+      },
+      "middle": {
+        "rho": -0.03880675849885408,
+        "expert_ascending_rank": 19.244642857142857,
+        "raw_far_higher_accuracy": 0.48480503804104363,
+        "direction_accuracy": 0.5151949619589564
+      },
+      "late": {
+        "rho": -0.035344175838559144,
+        "expert_ascending_rank": 21.16696428571429,
+        "raw_far_higher_accuracy": 0.4729149184917333,
+        "direction_accuracy": 0.5270850815082668
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.05234180662355762,
+        "expert_ascending_rank": 14.719315829098434,
+        "raw_far_higher_accuracy": 0.5284451895867355,
+        "direction_accuracy": 0.47155481041326447
+      },
+      "early": {
+        "rho": 0.0709480615245571,
+        "expert_ascending_rank": 17.72232142857143,
+        "raw_far_higher_accuracy": 0.5285825054482783,
+        "direction_accuracy": 0.47141749455172166
+      },
+      "middle": {
+        "rho": 0.07972547244114878,
+        "expert_ascending_rank": 12.658928571428572,
+        "raw_far_higher_accuracy": 0.5363918772915992,
+        "direction_accuracy": 0.46360812270840074
+      },
+      "late": {
+        "rho": 0.0055058606753050285,
+        "expert_ascending_rank": 13.5,
+        "raw_far_higher_accuracy": 0.5206991510318036,
+        "direction_accuracy": 0.47930084896819636
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.07598537776766841,
+        "expert_ascending_rank": 17.58270633352155,
+        "raw_far_higher_accuracy": 0.4688990783229595,
+        "direction_accuracy": 0.5311009216770405
+      },
+      "early": {
+        "rho": -0.17009671928943396,
+        "expert_ascending_rank": 20.375,
+        "raw_far_higher_accuracy": 0.42151511884348036,
+        "direction_accuracy": 0.5784848811565197
+      },
+      "middle": {
+        "rho": -0.007099196946154971,
+        "expert_ascending_rank": 15.59375,
+        "raw_far_higher_accuracy": 0.5021210583802598,
+        "direction_accuracy": 0.4978789416197401
+      },
+      "late": {
+        "rho": -0.046354474915183526,
+        "expert_ascending_rank": 16.55357142857143,
+        "raw_far_higher_accuracy": 0.4856097910708018,
+        "direction_accuracy": 0.5143902089291982
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.0825146474013452,
+        "expert_ascending_rank": 19.206741718426496,
+        "raw_far_higher_accuracy": 0.4597517354772197,
+        "direction_accuracy": 0.5402482645227803
+      },
+      "early": {
+        "rho": -0.1418170842905426,
+        "expert_ascending_rank": 20.541964285714286,
+        "raw_far_higher_accuracy": 0.43114747990735947,
+        "direction_accuracy": 0.5688525200926406
+      },
+      "middle": {
+        "rho": -0.04431681060376471,
+        "expert_ascending_rank": 17.85982142857143,
+        "raw_far_higher_accuracy": 0.4823194694189433,
+        "direction_accuracy": 0.5176805305810568
+      },
+      "late": {
+        "rho": -0.059089229711101574,
+        "expert_ascending_rank": 19.10089285714286,
+        "raw_far_higher_accuracy": 0.4671948589611736,
+        "direction_accuracy": 0.5328051410388263
+      }
+    }
+  },
+  {
+    "method": "negative_0.5",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.5,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.06413210036590661,
+        "expert_ascending_rank": 19.98422736683606,
+        "raw_far_higher_accuracy": 0.46317290909709447,
+        "direction_accuracy": 0.5368270909029055
+      },
+      "early": {
+        "rho": -0.09834260408708939,
+        "expert_ascending_rank": 19.714285714285715,
+        "raw_far_higher_accuracy": 0.44871430929493694,
+        "direction_accuracy": 0.5512856907050631
+      },
+      "middle": {
+        "rho": -0.05323308319711845,
+        "expert_ascending_rank": 19.176785714285717,
+        "raw_far_higher_accuracy": 0.4748561448943124,
+        "direction_accuracy": 0.5251438551056876
+      },
+      "late": {
+        "rho": -0.03879761670365923,
+        "expert_ascending_rank": 21.085714285714282,
+        "raw_far_higher_accuracy": 0.4669171359279565,
+        "direction_accuracy": 0.5330828640720433
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.0010264625448012966,
+        "expert_ascending_rank": 15.554278420854507,
+        "raw_far_higher_accuracy": 0.5052061859023712,
+        "direction_accuracy": 0.4947938140976288
+      },
+      "early": {
+        "rho": -0.04996595096897026,
+        "expert_ascending_rank": 19.459821428571427,
+        "raw_far_higher_accuracy": 0.4800742010809677,
+        "direction_accuracy": 0.5199257989190323
+      },
+      "middle": {
+        "rho": 0.03359189151893215,
+        "expert_ascending_rank": 14.233928571428573,
+        "raw_far_higher_accuracy": 0.5161669406651634,
+        "direction_accuracy": 0.48383305933483667
+      },
+      "late": {
+        "rho": 0.015878803799814874,
+        "expert_ascending_rank": 12.65267857142857,
+        "raw_far_higher_accuracy": 0.5210282429787712,
+        "direction_accuracy": 0.47897175702122885
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.034673428084835,
+        "expert_ascending_rank": 18.024887069452284,
+        "raw_far_higher_accuracy": 0.48749304830595913,
+        "direction_accuracy": 0.5125069516940408
+      },
+      "early": {
+        "rho": -0.07603926232408922,
+        "expert_ascending_rank": 20.307142857142857,
+        "raw_far_higher_accuracy": 0.46497973013065697,
+        "direction_accuracy": 0.535020269869343
+      },
+      "middle": {
+        "rho": 0.0033767787548230413,
+        "expert_ascending_rank": 16.948214285714286,
+        "raw_far_higher_accuracy": 0.5017613585073226,
+        "direction_accuracy": 0.4982386414926774
+      },
+      "late": {
+        "rho": -0.028780109838429813,
+        "expert_ascending_rank": 16.64107142857143,
+        "raw_far_higher_accuracy": 0.49756297942968475,
+        "direction_accuracy": 0.5024370205703153
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.04078013079157699,
+        "expert_ascending_rank": 19.132716920760394,
+        "raw_far_higher_accuracy": 0.47863867648855213,
+        "direction_accuracy": 0.5213613235114479
+      },
+      "early": {
+        "rho": -0.09535234145208218,
+        "expert_ascending_rank": 20.199107142857144,
+        "raw_far_higher_accuracy": 0.4541733912744649,
+        "direction_accuracy": 0.5458266087255351
+      },
+      "middle": {
+        "rho": -0.029957586863076126,
+        "expert_ascending_rank": 18.8,
+        "raw_far_higher_accuracy": 0.4856572936512681,
+        "direction_accuracy": 0.5143427063487319
+      },
+      "late": {
+        "rho": 0.0065045461087059235,
+        "expert_ascending_rank": 18.339285714285715,
+        "raw_far_higher_accuracy": 0.4979192012262086,
+        "direction_accuracy": 0.5020807987737914
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.08371780860587737,
+        "expert_ascending_rank": 20.868552371541504,
+        "raw_far_higher_accuracy": 0.45215413973122986,
+        "direction_accuracy": 0.5478458602687701
+      },
+      "early": {
+        "rho": -0.1180173344901148,
+        "expert_ascending_rank": 20.420535714285716,
+        "raw_far_higher_accuracy": 0.43710095104111524,
+        "direction_accuracy": 0.5628990489588849
+      },
+      "middle": {
+        "rho": -0.08726723644003057,
+        "expert_ascending_rank": 21.482142857142854,
+        "raw_far_higher_accuracy": 0.45628906690771587,
+        "direction_accuracy": 0.5437109330922842
+      },
+      "late": {
+        "rho": -0.04502480251470068,
+        "expert_ascending_rank": 20.803571428571427,
+        "raw_far_higher_accuracy": 0.46379712011539836,
+        "direction_accuracy": 0.5362028798846016
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.011515943474203408,
+        "expert_ascending_rank": 15.377746800301145,
+        "raw_far_higher_accuracy": 0.5038535479181016,
+        "direction_accuracy": 0.49614645208189845
+      },
+      "early": {
+        "rho": 0.009969955374429915,
+        "expert_ascending_rank": 16.81339285714286,
+        "raw_far_higher_accuracy": 0.5048094971185317,
+        "direction_accuracy": 0.4951905028814684
+      },
+      "middle": {
+        "rho": -0.05030596234137867,
+        "expert_ascending_rank": 15.541071428571431,
+        "raw_far_higher_accuracy": 0.4817659094447822,
+        "direction_accuracy": 0.5182340905552179
+      },
+      "late": {
+        "rho": 0.008033041544776376,
+        "expert_ascending_rank": 13.521428571428572,
+        "raw_far_higher_accuracy": 0.5268251706474454,
+        "direction_accuracy": 0.47317482935255456
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.06674244048632805,
+        "expert_ascending_rank": 18.56981519386411,
+        "raw_far_higher_accuracy": 0.4715392639810507,
+        "direction_accuracy": 0.5284607360189493
+      },
+      "early": {
+        "rho": -0.10488003560128045,
+        "expert_ascending_rank": 19.497767857142854,
+        "raw_far_higher_accuracy": 0.449836248536696,
+        "direction_accuracy": 0.550163751463304
+      },
+      "middle": {
+        "rho": -0.0531340375937723,
+        "expert_ascending_rank": 17.866071428571427,
+        "raw_far_higher_accuracy": 0.48022877630314714,
+        "direction_accuracy": 0.5197712236968529
+      },
+      "late": {
+        "rho": -0.035942047225658316,
+        "expert_ascending_rank": 18.165178571428573,
+        "raw_far_higher_accuracy": 0.48801459610061915,
+        "direction_accuracy": 0.5119854038993809
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.04293888912566361,
+        "expert_ascending_rank": 19.247377893845286,
+        "raw_far_higher_accuracy": 0.4756461208446098,
+        "direction_accuracy": 0.5243538791553902
+      },
+      "early": {
+        "rho": -0.08123925706646298,
+        "expert_ascending_rank": 19.275892857142857,
+        "raw_far_higher_accuracy": 0.46117521321256855,
+        "direction_accuracy": 0.5388247867874315
+      },
+      "middle": {
+        "rho": -0.014978049262659174,
+        "expert_ascending_rank": 18.594642857142862,
+        "raw_far_higher_accuracy": 0.49257196741204384,
+        "direction_accuracy": 0.5074280325879561
+      },
+      "late": {
+        "rho": -0.029518298796791447,
+        "expert_ascending_rank": 19.91964285714286,
+        "raw_far_higher_accuracy": 0.4745070645789683,
+        "direction_accuracy": 0.5254929354210318
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.08193319344588348,
+        "expert_ascending_rank": 20.28603896103896,
+        "raw_far_higher_accuracy": 0.4547825878594421,
+        "direction_accuracy": 0.545217412140558
+      },
+      "early": {
+        "rho": -0.14962410555503564,
+        "expert_ascending_rank": 20.78035714285714,
+        "raw_far_higher_accuracy": 0.42139472951933576,
+        "direction_accuracy": 0.5786052704806641
+      },
+      "middle": {
+        "rho": -0.06366288733113865,
+        "expert_ascending_rank": 19.90357142857143,
+        "raw_far_higher_accuracy": 0.47157030086547885,
+        "direction_accuracy": 0.5284296991345212
+      },
+      "late": {
+        "rho": -0.02744527415421357,
+        "expert_ascending_rank": 20.2,
+        "raw_far_higher_accuracy": 0.4741920152426169,
+        "direction_accuracy": 0.5258079847573831
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": 0.004343637991396411,
+        "expert_ascending_rank": 15.669504046677961,
+        "raw_far_higher_accuracy": 0.5067481249101253,
+        "direction_accuracy": 0.49325187508987456
+      },
+      "early": {
+        "rho": -0.031034756069529146,
+        "expert_ascending_rank": 18.46160714285714,
+        "raw_far_higher_accuracy": 0.48296024170882285,
+        "direction_accuracy": 0.5170397582911771
+      },
+      "middle": {
+        "rho": 0.04196219681054242,
+        "expert_ascending_rank": 14.345535714285717,
+        "raw_far_higher_accuracy": 0.5209912039388833,
+        "direction_accuracy": 0.4790087960611166
+      },
+      "late": {
+        "rho": 0.004807203638306272,
+        "expert_ascending_rank": 13.934821428571428,
+        "raw_far_higher_accuracy": 0.5181501659565941,
+        "direction_accuracy": 0.48184983404340587
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.07803285548478918,
+        "expert_ascending_rank": 18.758066299642387,
+        "raw_far_higher_accuracy": 0.4636032199457555,
+        "direction_accuracy": 0.5363967800542444
+      },
+      "early": {
+        "rho": -0.13215012070647122,
+        "expert_ascending_rank": 20.169642857142858,
+        "raw_far_higher_accuracy": 0.4339179794437909,
+        "direction_accuracy": 0.5660820205562092
+      },
+      "middle": {
+        "rho": -0.07175301423581969,
+        "expert_ascending_rank": 18.29642857142857,
+        "raw_far_higher_accuracy": 0.4733183964297738,
+        "direction_accuracy": 0.5266816035702262
+      },
+      "late": {
+        "rho": -0.027196631493506505,
+        "expert_ascending_rank": 17.675,
+        "raw_far_higher_accuracy": 0.48544455998390035,
+        "direction_accuracy": 0.5145554400160997
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.057909463297563045,
+        "expert_ascending_rank": 19.36301759834368,
+        "raw_far_higher_accuracy": 0.46881269425202426,
+        "direction_accuracy": 0.5311873057479757
+      },
+      "early": {
+        "rho": -0.0995529745989305,
+        "expert_ascending_rank": 19.875892857142855,
+        "raw_far_higher_accuracy": 0.451623273965638,
+        "direction_accuracy": 0.5483767260343619
+      },
+      "middle": {
+        "rho": -0.04936205335287627,
+        "expert_ascending_rank": 19.16339285714286,
+        "raw_far_higher_accuracy": 0.47817477103390793,
+        "direction_accuracy": 0.5218252289660921
+      },
+      "late": {
+        "rho": -0.02193227064566868,
+        "expert_ascending_rank": 19.06964285714286,
+        "raw_far_higher_accuracy": 0.4778785494285261,
+        "direction_accuracy": 0.522121450571474
+      }
+    }
+  },
+  {
+    "method": "negative_1",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 1.0,
+    "direction": "negative",
+    "stages": {
+      "all": {
+        "rho": -0.08033531850411332,
+        "expert_ascending_rank": 20.1879623094297,
+        "raw_far_higher_accuracy": 0.45236617192870626,
+        "direction_accuracy": 0.5476338280712938
+      },
+      "early": {
+        "rho": -0.13995175365890108,
+        "expert_ascending_rank": 20.230357142857144,
+        "raw_far_higher_accuracy": 0.42471287769061516,
+        "direction_accuracy": 0.5752871223093846
+      },
+      "middle": {
+        "rho": -0.05375378616749148,
+        "expert_ascending_rank": 19.814285714285713,
+        "raw_far_higher_accuracy": 0.46834560220434707,
+        "direction_accuracy": 0.531654397795653
+      },
+      "late": {
+        "rho": -0.042847295168067234,
+        "expert_ascending_rank": 20.538392857142856,
+        "raw_far_higher_accuracy": 0.46640709498252225,
+        "direction_accuracy": 0.5335929050174777
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.050910978316854594,
+        "expert_ascending_rank": 14.970661584792017,
+        "raw_far_higher_accuracy": 0.5279275382317694,
+        "direction_accuracy": 0.5279275382317694
+      },
+      "early": {
+        "rho": 0.12647959064846281,
+        "expert_ascending_rank": 17.860714285714288,
+        "raw_far_higher_accuracy": 0.5520116850756633,
+        "direction_accuracy": 0.5520116850756633
+      },
+      "middle": {
+        "rho": -0.0018358436117621156,
+        "expert_ascending_rank": 13.887500000000003,
+        "raw_far_higher_accuracy": 0.5038443783006106,
+        "direction_accuracy": 0.5038443783006106
+      },
+      "late": {
+        "rho": 0.023549954719252586,
+        "expert_ascending_rank": 12.89732142857143,
+        "raw_far_higher_accuracy": 0.526675936893483,
+        "direction_accuracy": 0.526675936893483
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.054442199832484404,
+        "expert_ascending_rank": 14.66781008846226,
+        "raw_far_higher_accuracy": 0.5312107217615554,
+        "direction_accuracy": 0.5312107217615554
+      },
+      "early": {
+        "rho": 0.09557055951834442,
+        "expert_ascending_rank": 18.025892857142857,
+        "raw_far_higher_accuracy": 0.5455857228022781,
+        "direction_accuracy": 0.5455857228022781
+      },
+      "middle": {
+        "rho": 0.03975440516633792,
+        "expert_ascending_rank": 12.908928571428572,
+        "raw_far_higher_accuracy": 0.5191067437775772,
+        "direction_accuracy": 0.5191067437775772
+      },
+      "late": {
+        "rho": 0.024862679045700706,
+        "expert_ascending_rank": 12.779464285714287,
+        "raw_far_higher_accuracy": 0.5283207184391588,
+        "direction_accuracy": 0.5283207184391588
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05432560281859737,
+        "expert_ascending_rank": 14.938921042725394,
+        "raw_far_higher_accuracy": 0.5300556725666341,
+        "direction_accuracy": 0.5300556725666341
+      },
+      "early": {
+        "rho": 0.12766828713341333,
+        "expert_ascending_rank": 17.527678571428574,
+        "raw_far_higher_accuracy": 0.5592605463723064,
+        "direction_accuracy": 0.5592605463723064
+      },
+      "middle": {
+        "rho": 0.03103270602467611,
+        "expert_ascending_rank": 13.45625,
+        "raw_far_higher_accuracy": 0.5145618988941751,
+        "direction_accuracy": 0.5145618988941751
+      },
+      "late": {
+        "rho": 0.00024322495515174126,
+        "expert_ascending_rank": 13.542857142857141,
+        "raw_far_higher_accuracy": 0.5152720287741676,
+        "direction_accuracy": 0.5152720287741676
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.053832155095652014,
+        "expert_ascending_rank": 14.893485319028798,
+        "raw_far_higher_accuracy": 0.5313228033188987,
+        "direction_accuracy": 0.5313228033188987
+      },
+      "early": {
+        "rho": 0.11830009253631782,
+        "expert_ascending_rank": 17.277678571428574,
+        "raw_far_higher_accuracy": 0.5589006516352614,
+        "direction_accuracy": 0.5589006516352614
+      },
+      "middle": {
+        "rho": 0.037086768515636095,
+        "expert_ascending_rank": 13.805357142857144,
+        "raw_far_higher_accuracy": 0.5161963120143025,
+        "direction_accuracy": 0.5161963120143025
+      },
+      "late": {
+        "rho": 0.0024288418520249807,
+        "expert_ascending_rank": 13.3,
+        "raw_far_higher_accuracy": 0.5177439963195888,
+        "direction_accuracy": 0.5177439963195888
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.036310314067529506,
+        "expert_ascending_rank": 14.598685417843026,
+        "raw_far_higher_accuracy": 0.5259455164911985,
+        "direction_accuracy": 0.5259455164911985
+      },
+      "early": {
+        "rho": 0.14461779327603483,
+        "expert_ascending_rank": 15.068303571428569,
+        "raw_far_higher_accuracy": 0.5663547343983315,
+        "direction_accuracy": 0.5663547343983315
+      },
+      "middle": {
+        "rho": -0.05445410488749406,
+        "expert_ascending_rank": 14.7375,
+        "raw_far_higher_accuracy": 0.47850896539386534,
+        "direction_accuracy": 0.47850896539386534
+      },
+      "late": {
+        "rho": 0.015709819372224265,
+        "expert_ascending_rank": 13.791964285714286,
+        "raw_far_higher_accuracy": 0.5323490784727107,
+        "direction_accuracy": 0.5323490784727107
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.02033275292279606,
+        "expert_ascending_rank": 15.126184594391116,
+        "raw_far_higher_accuracy": 0.5153655620087666,
+        "direction_accuracy": 0.5153655620087666
+      },
+      "early": {
+        "rho": 0.10957196450464371,
+        "expert_ascending_rank": 15.974107142857145,
+        "raw_far_higher_accuracy": 0.5463856463909323,
+        "direction_accuracy": 0.5463856463909323
+      },
+      "middle": {
+        "rho": -0.0658823352579825,
+        "expert_ascending_rank": 14.557142857142859,
+        "raw_far_higher_accuracy": 0.47469829811915,
+        "direction_accuracy": 0.47469829811915
+      },
+      "late": {
+        "rho": 0.016861503067867472,
+        "expert_ascending_rank": 14.55625,
+        "raw_far_higher_accuracy": 0.5255418465490285,
+        "direction_accuracy": 0.5255418465490285
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.024628415262224156,
+        "expert_ascending_rank": 14.550799924712967,
+        "raw_far_higher_accuracy": 0.5178642277427385,
+        "direction_accuracy": 0.5178642277427385
+      },
+      "early": {
+        "rho": 0.11890909795923688,
+        "expert_ascending_rank": 14.692857142857145,
+        "raw_far_higher_accuracy": 0.5521186979208105,
+        "direction_accuracy": 0.5521186979208105
+      },
+      "middle": {
+        "rho": -0.06460671341486282,
+        "expert_ascending_rank": 14.234821428571431,
+        "raw_far_higher_accuracy": 0.4734311956536129,
+        "direction_accuracy": 0.4734311956536129
+      },
+      "late": {
+        "rho": 0.02005175434927204,
+        "expert_ascending_rank": 14.437500000000004,
+        "raw_far_higher_accuracy": 0.5289292227586759,
+        "direction_accuracy": 0.5289292227586759
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.019043062734543845,
+        "expert_ascending_rank": 14.877228025597592,
+        "raw_far_higher_accuracy": 0.5133045956959331,
+        "direction_accuracy": 0.5133045956959331
+      },
+      "early": {
+        "rho": 0.09926159574356659,
+        "expert_ascending_rank": 15.783035714285713,
+        "raw_far_higher_accuracy": 0.5421747916316296,
+        "direction_accuracy": 0.5421747916316296
+      },
+      "middle": {
+        "rho": -0.04265918454828138,
+        "expert_ascending_rank": 13.666071428571431,
+        "raw_far_higher_accuracy": 0.483358367883919,
+        "direction_accuracy": 0.483358367883919
+      },
+      "late": {
+        "rho": 0.0005588911335303512,
+        "expert_ascending_rank": 14.916964285714286,
+        "raw_far_higher_accuracy": 0.5148300404716762,
+        "direction_accuracy": 0.5148300404716762
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.06561595709002162,
+        "expert_ascending_rank": 14.295827451533972,
+        "raw_far_higher_accuracy": 0.5342355221831013,
+        "direction_accuracy": 0.5342355221831013
+      },
+      "early": {
+        "rho": 0.08640966693385868,
+        "expert_ascending_rank": 17.591071428571432,
+        "raw_far_higher_accuracy": 0.5391552960876187,
+        "direction_accuracy": 0.5391552960876187
+      },
+      "middle": {
+        "rho": 0.08477419021315503,
+        "expert_ascending_rank": 12.015178571428573,
+        "raw_far_higher_accuracy": 0.5368870809134714,
+        "direction_accuracy": 0.5368870809134714
+      },
+      "late": {
+        "rho": 0.02494157043301339,
+        "expert_ascending_rank": 12.97232142857143,
+        "raw_far_higher_accuracy": 0.5268609696587875,
+        "direction_accuracy": 0.5268609696587875
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.03114359931954356,
+        "expert_ascending_rank": 15.442811264822135,
+        "raw_far_higher_accuracy": 0.5211981409471449,
+        "direction_accuracy": 0.5211981409471449
+      },
+      "early": {
+        "rho": 0.09494339308634864,
+        "expert_ascending_rank": 17.4125,
+        "raw_far_higher_accuracy": 0.5453324347963295,
+        "direction_accuracy": 0.5453324347963295
+      },
+      "middle": {
+        "rho": 0.02601197100260568,
+        "expert_ascending_rank": 14.072321428571428,
+        "raw_far_higher_accuracy": 0.5161237467110003,
+        "direction_accuracy": 0.5161237467110003
+      },
+      "late": {
+        "rho": -0.030981821073375097,
+        "expert_ascending_rank": 14.620535714285712,
+        "raw_far_higher_accuracy": 0.5009735333212506,
+        "direction_accuracy": 0.5009735333212506
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.0524585777870747,
+        "expert_ascending_rank": 15.103734942593638,
+        "raw_far_higher_accuracy": 0.52809967405132,
+        "direction_accuracy": 0.52809967405132
+      },
+      "early": {
+        "rho": 0.12812868617677006,
+        "expert_ascending_rank": 16.99107142857143,
+        "raw_far_higher_accuracy": 0.5586555725509978,
+        "direction_accuracy": 0.5586555725509978
+      },
+      "middle": {
+        "rho": 0.05437420992453731,
+        "expert_ascending_rank": 13.468750000000004,
+        "raw_far_higher_accuracy": 0.5271726833179934,
+        "direction_accuracy": 0.5271726833179934
+      },
+      "late": {
+        "rho": -0.028590088917855194,
+        "expert_ascending_rank": 14.589285714285714,
+        "raw_far_higher_accuracy": 0.49715288588924034,
+        "direction_accuracy": 0.49715288588924034
+      }
+    }
+  },
+  {
+    "method": "positive_0.01",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.01,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.06520333997824172,
+        "expert_ascending_rank": 15.795699228307928,
+        "raw_far_higher_accuracy": 0.5333586488302348,
+        "direction_accuracy": 0.5333586488302348
+      },
+      "early": {
+        "rho": 0.11688259550817377,
+        "expert_ascending_rank": 17.777678571428574,
+        "raw_far_higher_accuracy": 0.5563506186775183,
+        "direction_accuracy": 0.5563506186775183
+      },
+      "middle": {
+        "rho": 0.08418534025574967,
+        "expert_ascending_rank": 13.686607142857142,
+        "raw_far_higher_accuracy": 0.5373185784945342,
+        "direction_accuracy": 0.5373185784945342
+      },
+      "late": {
+        "rho": -0.008298821014502454,
+        "expert_ascending_rank": 15.699107142857141,
+        "raw_far_higher_accuracy": 0.5052401113734528,
+        "direction_accuracy": 0.5052401113734528
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.037504173762030794,
+        "expert_ascending_rank": 15.30744400527009,
+        "raw_far_higher_accuracy": 0.5217218622334221,
+        "direction_accuracy": 0.5217218622334221
+      },
+      "early": {
+        "rho": 0.0998661633096121,
+        "expert_ascending_rank": 18.49910714285714,
+        "raw_far_higher_accuracy": 0.540641230803148,
+        "direction_accuracy": 0.540641230803148
+      },
+      "middle": {
+        "rho": 0.00893916061215132,
+        "expert_ascending_rank": 14.126785714285713,
+        "raw_far_higher_accuracy": 0.50796506727999,
+        "direction_accuracy": 0.50796506727999
+      },
+      "late": {
+        "rho": -0.0002993100649350631,
+        "expert_ascending_rank": 13.04553571428571,
+        "raw_far_higher_accuracy": 0.5155027327172551,
+        "direction_accuracy": 0.5155027327172551
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05740382911399072,
+        "expert_ascending_rank": 14.786974167137213,
+        "raw_far_higher_accuracy": 0.5326313678548716,
+        "direction_accuracy": 0.5326313678548716
+      },
+      "early": {
+        "rho": 0.10199427779151622,
+        "expert_ascending_rank": 17.899107142857144,
+        "raw_far_higher_accuracy": 0.5480319269416954,
+        "direction_accuracy": 0.5480319269416954
+      },
+      "middle": {
+        "rho": 0.028635594522134773,
+        "expert_ascending_rank": 13.275892857142855,
+        "raw_far_higher_accuracy": 0.5160383648444604,
+        "direction_accuracy": 0.5160383648444604
+      },
+      "late": {
+        "rho": 0.039600931464062454,
+        "expert_ascending_rank": 12.859821428571427,
+        "raw_far_higher_accuracy": 0.5336053528403832,
+        "direction_accuracy": 0.5336053528403832
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05994690510024712,
+        "expert_ascending_rank": 14.512856437041219,
+        "raw_far_higher_accuracy": 0.5349237647742037,
+        "direction_accuracy": 0.5349237647742037
+      },
+      "early": {
+        "rho": 0.12904027809831337,
+        "expert_ascending_rank": 17.15625,
+        "raw_far_higher_accuracy": 0.5633781657018162,
+        "direction_accuracy": 0.5633781657018162
+      },
+      "middle": {
+        "rho": 0.020831991537716785,
+        "expert_ascending_rank": 13.0875,
+        "raw_far_higher_accuracy": 0.5115364650243419,
+        "direction_accuracy": 0.5115364650243419
+      },
+      "late": {
+        "rho": 0.028049057736146122,
+        "expert_ascending_rank": 12.958928571428569,
+        "raw_far_higher_accuracy": 0.5293947483048245,
+        "direction_accuracy": 0.5293947483048245
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.04415725967457643,
+        "expert_ascending_rank": 14.771186829474871,
+        "raw_far_higher_accuracy": 0.5269645352180881,
+        "direction_accuracy": 0.5269645352180881
+      },
+      "early": {
+        "rho": 0.10060558819011671,
+        "expert_ascending_rank": 16.698214285714286,
+        "raw_far_higher_accuracy": 0.5510689846094723,
+        "direction_accuracy": 0.5510689846094723
+      },
+      "middle": {
+        "rho": 0.01081711737646811,
+        "expert_ascending_rank": 14.447767857142859,
+        "raw_far_higher_accuracy": 0.507429644629053,
+        "direction_accuracy": 0.507429644629053
+      },
+      "late": {
+        "rho": 0.0189656008362437,
+        "expert_ascending_rank": 12.904464285714287,
+        "raw_far_higher_accuracy": 0.5217719918837027,
+        "direction_accuracy": 0.5217719918837027
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.02677186182189676,
+        "expert_ascending_rank": 14.915383258046301,
+        "raw_far_higher_accuracy": 0.5223507717171503,
+        "direction_accuracy": 0.5223507717171503
+      },
+      "early": {
+        "rho": 0.12529266813132617,
+        "expert_ascending_rank": 15.629464285714288,
+        "raw_far_higher_accuracy": 0.5591336746609842,
+        "direction_accuracy": 0.5591336746609842
+      },
+      "middle": {
+        "rho": -0.0644666226441009,
+        "expert_ascending_rank": 15.213392857142855,
+        "raw_far_higher_accuracy": 0.47486642872911417,
+        "direction_accuracy": 0.47486642872911417
+      },
+      "late": {
+        "rho": 0.015628761650170776,
+        "expert_ascending_rank": 13.707142857142856,
+        "raw_far_higher_accuracy": 0.5319872014823581,
+        "direction_accuracy": 0.5319872014823581
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.03370762666686522,
+        "expert_ascending_rank": 14.55361260116695,
+        "raw_far_higher_accuracy": 0.5223623984116496,
+        "direction_accuracy": 0.5223623984116496
+      },
+      "early": {
+        "rho": 0.12141618049286149,
+        "expert_ascending_rank": 14.936607142857142,
+        "raw_far_higher_accuracy": 0.557205380860592,
+        "direction_accuracy": 0.557205380860592
+      },
+      "middle": {
+        "rho": -0.05824749687608736,
+        "expert_ascending_rank": 14.332142857142859,
+        "raw_far_higher_accuracy": 0.47662514052236915,
+        "direction_accuracy": 0.47662514052236915
+      },
+      "late": {
+        "rho": 0.03668898684669875,
+        "expert_ascending_rank": 14.146428571428572,
+        "raw_far_higher_accuracy": 0.5333486582186971,
+        "direction_accuracy": 0.5333486582186971
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.027024704960285955,
+        "expert_ascending_rank": 14.159234424995294,
+        "raw_far_higher_accuracy": 0.5213355035073952,
+        "direction_accuracy": 0.5213355035073952
+      },
+      "early": {
+        "rho": 0.10469825837655189,
+        "expert_ascending_rank": 14.65625,
+        "raw_far_higher_accuracy": 0.5513905576661383,
+        "direction_accuracy": 0.5513905576661383
+      },
+      "middle": {
+        "rho": -0.06852755754296566,
+        "expert_ascending_rank": 13.941071428571428,
+        "raw_far_higher_accuracy": 0.4723068436605303,
+        "direction_accuracy": 0.4723068436605303
+      },
+      "late": {
+        "rho": 0.04456723064153968,
+        "expert_ascending_rank": 13.577678571428573,
+        "raw_far_higher_accuracy": 0.5407488400414906,
+        "direction_accuracy": 0.5407488400414906
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.03584277951955308,
+        "expert_ascending_rank": 14.132222849614156,
+        "raw_far_higher_accuracy": 0.5238265754309779,
+        "direction_accuracy": 0.5238265754309779
+      },
+      "early": {
+        "rho": 0.09573013123576853,
+        "expert_ascending_rank": 15.03482142857143,
+        "raw_far_higher_accuracy": 0.545699377267358,
+        "direction_accuracy": 0.545699377267358
+      },
+      "middle": {
+        "rho": -0.053613973905174195,
+        "expert_ascending_rank": 14.476785714285715,
+        "raw_far_higher_accuracy": 0.4792474072590037,
+        "direction_accuracy": 0.4792474072590037
+      },
+      "late": {
+        "rho": 0.06513391532526211,
+        "expert_ascending_rank": 12.623214285714285,
+        "raw_far_higher_accuracy": 0.5468426111736356,
+        "direction_accuracy": 0.5468426111736356
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.06393426001114995,
+        "expert_ascending_rank": 14.246865000941085,
+        "raw_far_higher_accuracy": 0.5348925584279317,
+        "direction_accuracy": 0.5348925584279317
+      },
+      "early": {
+        "rho": 0.09298133579125083,
+        "expert_ascending_rank": 17.126785714285713,
+        "raw_far_higher_accuracy": 0.5440556168815873,
+        "direction_accuracy": 0.5440556168815873
+      },
+      "middle": {
+        "rho": 0.07977838074168926,
+        "expert_ascending_rank": 12.215178571428572,
+        "raw_far_higher_accuracy": 0.5369593062894039,
+        "direction_accuracy": 0.5369593062894039
+      },
+      "late": {
+        "rho": 0.01731959232963954,
+        "expert_ascending_rank": 13.125,
+        "raw_far_higher_accuracy": 0.5232198827469865,
+        "direction_accuracy": 0.5232198827469865
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.041934630839932194,
+        "expert_ascending_rank": 14.946955580651231,
+        "raw_far_higher_accuracy": 0.5244646197847992,
+        "direction_accuracy": 0.5244646197847992
+      },
+      "early": {
+        "rho": 0.10538309866227139,
+        "expert_ascending_rank": 16.753125,
+        "raw_far_higher_accuracy": 0.549899968000451,
+        "direction_accuracy": 0.549899968000451
+      },
+      "middle": {
+        "rho": 0.05170955802677636,
+        "expert_ascending_rank": 13.469642857142858,
+        "raw_far_higher_accuracy": 0.5266454624046993,
+        "direction_accuracy": 0.5266454624046993
+      },
+      "late": {
+        "rho": -0.03500305688845252,
+        "expert_ascending_rank": 14.411607142857141,
+        "raw_far_higher_accuracy": 0.4955008998168339,
+        "direction_accuracy": 0.4955008998168339
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.04459178938221729,
+        "expert_ascending_rank": 14.869102319781666,
+        "raw_far_higher_accuracy": 0.5272082727515457,
+        "direction_accuracy": 0.5272082727515457
+      },
+      "early": {
+        "rho": 0.10364570018360761,
+        "expert_ascending_rank": 17.04955357142857,
+        "raw_far_higher_accuracy": 0.5538059673370272,
+        "direction_accuracy": 0.5538059673370272
+      },
+      "middle": {
+        "rho": 0.046254397804118996,
+        "expert_ascending_rank": 13.308035714285714,
+        "raw_far_higher_accuracy": 0.5233954182085772,
+        "direction_accuracy": 0.5233954182085772
+      },
+      "late": {
+        "rho": -0.017974100506783296,
+        "expert_ascending_rank": 13.97232142857143,
+        "raw_far_higher_accuracy": 0.5036633397543123,
+        "direction_accuracy": 0.5036633397543123
+      }
+    }
+  },
+  {
+    "method": "positive_0.1",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.1,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.06679444417710413,
+        "expert_ascending_rank": 14.580158338038771,
+        "raw_far_higher_accuracy": 0.535634783819615,
+        "direction_accuracy": 0.535634783819615
+      },
+      "early": {
+        "rho": 0.09155277944488711,
+        "expert_ascending_rank": 16.9625,
+        "raw_far_higher_accuracy": 0.5479461112575036,
+        "direction_accuracy": 0.5479461112575036
+      },
+      "middle": {
+        "rho": 0.06713486614308857,
+        "expert_ascending_rank": 13.136607142857141,
+        "raw_far_higher_accuracy": 0.5305418402196113,
+        "direction_accuracy": 0.5305418402196113
+      },
+      "late": {
+        "rho": 0.04247683175937065,
+        "expert_ascending_rank": 13.34732142857143,
+        "raw_far_higher_accuracy": 0.5288350062010271,
+        "direction_accuracy": 0.5288350062010271
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.051605244349628876,
+        "expert_ascending_rank": 14.501863354037265,
+        "raw_far_higher_accuracy": 0.5306786919875193,
+        "direction_accuracy": 0.5306786919875193
+      },
+      "early": {
+        "rho": 0.10388824342803844,
+        "expert_ascending_rank": 17.742857142857144,
+        "raw_far_higher_accuracy": 0.548394364316421,
+        "direction_accuracy": 0.548394364316421
+      },
+      "middle": {
+        "rho": 0.012014580757354303,
+        "expert_ascending_rank": 13.023214285714285,
+        "raw_far_higher_accuracy": 0.5090318688688257,
+        "direction_accuracy": 0.5090318688688257
+      },
+      "late": {
+        "rho": 0.03561530614549192,
+        "expert_ascending_rank": 12.471428571428572,
+        "raw_far_higher_accuracy": 0.5334882372208829,
+        "direction_accuracy": 0.5334882372208829
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.0352657409850093,
+        "expert_ascending_rank": 14.282349896480332,
+        "raw_far_higher_accuracy": 0.5254923834436763,
+        "direction_accuracy": 0.5254923834436763
+      },
+      "early": {
+        "rho": 0.07698249336120348,
+        "expert_ascending_rank": 17.037499999999998,
+        "raw_far_higher_accuracy": 0.5409475761492395,
+        "direction_accuracy": 0.5409475761492395
+      },
+      "middle": {
+        "rho": 0.025267191525563604,
+        "expert_ascending_rank": 12.435714285714287,
+        "raw_far_higher_accuracy": 0.5134998766112624,
+        "direction_accuracy": 0.5134998766112624
+      },
+      "late": {
+        "rho": 0.0008599808395664571,
+        "expert_ascending_rank": 13.105357142857144,
+        "raw_far_higher_accuracy": 0.5212274531198405,
+        "direction_accuracy": 0.5212274531198405
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.04756935197331212,
+        "expert_ascending_rank": 14.207931018257105,
+        "raw_far_higher_accuracy": 0.5276015691788969,
+        "direction_accuracy": 0.5276015691788969
+      },
+      "early": {
+        "rho": 0.0540280714134609,
+        "expert_ascending_rank": 16.901785714285715,
+        "raw_far_higher_accuracy": 0.5287488846580236,
+        "direction_accuracy": 0.5287488846580236
+      },
+      "middle": {
+        "rho": 0.06524774940911464,
+        "expert_ascending_rank": 12.754464285714285,
+        "raw_far_higher_accuracy": 0.5279854621862853,
+        "direction_accuracy": 0.5279854621862853
+      },
+      "late": {
+        "rho": 0.023357114792957594,
+        "expert_ascending_rank": 12.691071428571428,
+        "raw_far_higher_accuracy": 0.5261022811398354,
+        "direction_accuracy": 0.5261022811398354
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05356241601599256,
+        "expert_ascending_rank": 13.9687205910032,
+        "raw_far_higher_accuracy": 0.5321876360248099,
+        "direction_accuracy": 0.5321876360248099
+      },
+      "early": {
+        "rho": 0.08018097760862723,
+        "expert_ascending_rank": 16.176785714285717,
+        "raw_far_higher_accuracy": 0.5442497108832838,
+        "direction_accuracy": 0.5442497108832838
+      },
+      "middle": {
+        "rho": 0.06277118404728518,
+        "expert_ascending_rank": 13.090178571428572,
+        "raw_far_higher_accuracy": 0.5277620819992092,
+        "direction_accuracy": 0.5277620819992092
+      },
+      "late": {
+        "rho": 0.013842294363602344,
+        "expert_ascending_rank": 12.430357142857144,
+        "raw_far_higher_accuracy": 0.5226123250484436,
+        "direction_accuracy": 0.5226123250484436
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.026982338980122623,
+        "expert_ascending_rank": 14.41550148221344,
+        "raw_far_higher_accuracy": 0.5222290794127662,
+        "direction_accuracy": 0.5222290794127662
+      },
+      "early": {
+        "rho": 0.11489085661169643,
+        "expert_ascending_rank": 15.45044642857143,
+        "raw_far_higher_accuracy": 0.5531755778717455,
+        "direction_accuracy": 0.5531755778717455
+      },
+      "middle": {
+        "rho": -0.03909307840546343,
+        "expert_ascending_rank": 13.558035714285714,
+        "raw_far_higher_accuracy": 0.486427448628813,
+        "direction_accuracy": 0.486427448628813
+      },
+      "late": {
+        "rho": 0.0018685584194046965,
+        "expert_ascending_rank": 14.006249999999998,
+        "raw_far_higher_accuracy": 0.5262638023162778,
+        "direction_accuracy": 0.5262638023162778
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.057372180544652374,
+        "expert_ascending_rank": 13.876951581027669,
+        "raw_far_higher_accuracy": 0.534332854345594,
+        "direction_accuracy": 0.534332854345594
+      },
+      "early": {
+        "rho": 0.1336917168623833,
+        "expert_ascending_rank": 15.041071428571431,
+        "raw_far_higher_accuracy": 0.5616952469737264,
+        "direction_accuracy": 0.5616952469737264
+      },
+      "middle": {
+        "rho": -0.017527155921981303,
+        "expert_ascending_rank": 13.520535714285714,
+        "raw_far_higher_accuracy": 0.49586951472529295,
+        "direction_accuracy": 0.49586951472529295
+      },
+      "late": {
+        "rho": 0.054926781323437715,
+        "expert_ascending_rank": 12.814285714285713,
+        "raw_far_higher_accuracy": 0.5454121665349566,
+        "direction_accuracy": 0.5454121665349566
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.04697655946246051,
+        "expert_ascending_rank": 13.478947275550533,
+        "raw_far_higher_accuracy": 0.5298021175048283,
+        "direction_accuracy": 0.5298021175048283
+      },
+      "early": {
+        "rho": 0.09568825003802656,
+        "expert_ascending_rank": 14.809374999999998,
+        "raw_far_higher_accuracy": 0.5449744237068624,
+        "direction_accuracy": 0.5449744237068624
+      },
+      "middle": {
+        "rho": -0.025997876192209935,
+        "expert_ascending_rank": 14.083928571428572,
+        "raw_far_higher_accuracy": 0.49097070383681957,
+        "direction_accuracy": 0.49097070383681957
+      },
+      "late": {
+        "rho": 0.07093954930046911,
+        "expert_ascending_rank": 11.29642857142857,
+        "raw_far_higher_accuracy": 0.5537600257487438,
+        "direction_accuracy": 0.5537600257487438
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05540902592856543,
+        "expert_ascending_rank": 13.588951628082063,
+        "raw_far_higher_accuracy": 0.5337233418809422,
+        "direction_accuracy": 0.5337233418809422
+      },
+      "early": {
+        "rho": 0.10244702461379288,
+        "expert_ascending_rank": 14.932142857142855,
+        "raw_far_higher_accuracy": 0.5555783319355158,
+        "direction_accuracy": 0.5555783319355158
+      },
+      "middle": {
+        "rho": 0.009739663434305657,
+        "expert_ascending_rank": 13.705357142857144,
+        "raw_far_higher_accuracy": 0.5052821957289845,
+        "direction_accuracy": 0.5052821957289845
+      },
+      "late": {
+        "rho": 0.05254306605657268,
+        "expert_ascending_rank": 11.894642857142857,
+        "raw_far_higher_accuracy": 0.539541426578366,
+        "direction_accuracy": 0.539541426578366
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.07196496494130213,
+        "expert_ascending_rank": 14.329069028797292,
+        "raw_far_higher_accuracy": 0.5378124335975443,
+        "direction_accuracy": 0.5378124335975443
+      },
+      "early": {
+        "rho": 0.10182963956824331,
+        "expert_ascending_rank": 16.94375,
+        "raw_far_higher_accuracy": 0.5488828981215759,
+        "direction_accuracy": 0.5488828981215759
+      },
+      "middle": {
+        "rho": 0.07381482770392875,
+        "expert_ascending_rank": 12.840178571428572,
+        "raw_far_higher_accuracy": 0.5334123241200093,
+        "direction_accuracy": 0.5334123241200093
+      },
+      "late": {
+        "rho": 0.039435090130187964,
+        "expert_ascending_rank": 12.926785714285714,
+        "raw_far_higher_accuracy": 0.5311377870323722,
+        "direction_accuracy": 0.5311377870323722
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05194724835459948,
+        "expert_ascending_rank": 14.532407538114061,
+        "raw_far_higher_accuracy": 0.5308140967854175,
+        "direction_accuracy": 0.5308140967854175
+      },
+      "early": {
+        "rho": 0.09596971120469797,
+        "expert_ascending_rank": 17.01607142857143,
+        "raw_far_higher_accuracy": 0.5517439009969278,
+        "direction_accuracy": 0.5517439009969278
+      },
+      "middle": {
+        "rho": 0.057217487778499845,
+        "expert_ascending_rank": 13.016964285714286,
+        "raw_far_higher_accuracy": 0.525069817554525,
+        "direction_accuracy": 0.525069817554525
+      },
+      "late": {
+        "rho": 0.0018378043862598268,
+        "expert_ascending_rank": 13.280357142857142,
+        "raw_far_higher_accuracy": 0.5154547797857212,
+        "direction_accuracy": 0.5154547797857212
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.07574941174602591,
+        "expert_ascending_rank": 13.519406996988517,
+        "raw_far_higher_accuracy": 0.5415200947841181,
+        "direction_accuracy": 0.5415200947841181
+      },
+      "early": {
+        "rho": 0.09340557216227748,
+        "expert_ascending_rank": 16.104017857142857,
+        "raw_far_higher_accuracy": 0.5501048914189156,
+        "direction_accuracy": 0.5501048914189156
+      },
+      "middle": {
+        "rho": 0.0728763785420572,
+        "expert_ascending_rank": 12.724107142857143,
+        "raw_far_higher_accuracy": 0.5327043006987298,
+        "direction_accuracy": 0.5327043006987298
+      },
+      "late": {
+        "rho": 0.06027928225469337,
+        "expert_ascending_rank": 11.446428571428573,
+        "raw_far_higher_accuracy": 0.5416070486636329,
+        "direction_accuracy": 0.5416070486636329
+      }
+    }
+  },
+  {
+    "method": "positive_0.5",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 0.5,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.0605077421438872,
+        "expert_ascending_rank": 13.921380340673817,
+        "raw_far_higher_accuracy": 0.5347353328430742,
+        "direction_accuracy": 0.5347353328430742
+      },
+      "early": {
+        "rho": 0.09976888627511167,
+        "expert_ascending_rank": 15.25625,
+        "raw_far_higher_accuracy": 0.5531066844928282,
+        "direction_accuracy": 0.5531066844928282
+      },
+      "middle": {
+        "rho": 0.03691047329277148,
+        "expert_ascending_rank": 14.041964285714283,
+        "raw_far_higher_accuracy": 0.5154247833617884,
+        "direction_accuracy": 0.5154247833617884
+      },
+      "late": {
+        "rho": 0.04233016200976393,
+        "expert_ascending_rank": 12.272321428571427,
+        "raw_far_higher_accuracy": 0.5345328139980505,
+        "direction_accuracy": 0.5345328139980505
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 1042,
+    "step": 1000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.043341250933701544,
+        "expert_ascending_rank": 15.009136787125916,
+        "raw_far_higher_accuracy": 0.5262953747098141,
+        "direction_accuracy": 0.5262953747098141
+      },
+      "early": {
+        "rho": 0.08866464649230404,
+        "expert_ascending_rank": 17.939285714285717,
+        "raw_far_higher_accuracy": 0.5393115065750196,
+        "direction_accuracy": 0.5393115065750196
+      },
+      "middle": {
+        "rho": 0.013137256993803515,
+        "expert_ascending_rank": 13.916964285714286,
+        "raw_far_higher_accuracy": 0.5111512770204079,
+        "direction_accuracy": 0.5111512770204079
+      },
+      "late": {
+        "rho": 0.024824436687082087,
+        "expert_ascending_rank": 12.925892857142856,
+        "raw_far_higher_accuracy": 0.5274958476713992,
+        "direction_accuracy": 0.5274958476713992
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 1042,
+    "step": 3000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.052872996187289446,
+        "expert_ascending_rank": 13.666790184453228,
+        "raw_far_higher_accuracy": 0.5319170580021781,
+        "direction_accuracy": 0.5319170580021781
+      },
+      "early": {
+        "rho": 0.05613820101281032,
+        "expert_ascending_rank": 16.975,
+        "raw_far_higher_accuracy": 0.5316094062969998,
+        "direction_accuracy": 0.5316094062969998
+      },
+      "middle": {
+        "rho": 0.0564214478642616,
+        "expert_ascending_rank": 12.184821428571428,
+        "raw_far_higher_accuracy": 0.5253533876074752,
+        "direction_accuracy": 0.5253533876074752
+      },
+      "late": {
+        "rho": 0.04706946186252489,
+        "expert_ascending_rank": 11.549107142857142,
+        "raw_far_higher_accuracy": 0.539268442784378,
+        "direction_accuracy": 0.539268442784378
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 1042,
+    "step": 5000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.06072073528412151,
+        "expert_ascending_rank": 13.412996423865987,
+        "raw_far_higher_accuracy": 0.5347008390654507,
+        "direction_accuracy": 0.5347008390654507
+      },
+      "early": {
+        "rho": 0.07041620595805677,
+        "expert_ascending_rank": 16.254464285714285,
+        "raw_far_higher_accuracy": 0.5389307078784393,
+        "direction_accuracy": 0.5389307078784393
+      },
+      "middle": {
+        "rho": 0.06714498446629776,
+        "expert_ascending_rank": 12.625892857142855,
+        "raw_far_higher_accuracy": 0.528786876414602,
+        "direction_accuracy": 0.528786876414602
+      },
+      "late": {
+        "rho": 0.04296456280977262,
+        "expert_ascending_rank": 11.090178571428572,
+        "raw_far_higher_accuracy": 0.5355925372241795,
+        "direction_accuracy": 0.5355925372241795
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 1042,
+    "step": 10000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.06186410612876747,
+        "expert_ascending_rank": 13.994260540184452,
+        "raw_far_higher_accuracy": 0.5368053771023853,
+        "direction_accuracy": 0.5368053771023853
+      },
+      "early": {
+        "rho": 0.1136551637700535,
+        "expert_ascending_rank": 14.454464285714286,
+        "raw_far_higher_accuracy": 0.5616496509145248,
+        "direction_accuracy": 0.5616496509145248
+      },
+      "middle": {
+        "rho": -0.023930925065273702,
+        "expert_ascending_rank": 15.598214285714283,
+        "raw_far_higher_accuracy": 0.49004268098274456,
+        "direction_accuracy": 0.49004268098274456
+      },
+      "late": {
+        "rho": 0.09349732697327984,
+        "expert_ascending_rank": 11.825,
+        "raw_far_higher_accuracy": 0.5569870223536338,
+        "direction_accuracy": 0.5569870223536338
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 2042,
+    "step": 1000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.04319022799772939,
+        "expert_ascending_rank": 13.673243694711086,
+        "raw_far_higher_accuracy": 0.529963086768935,
+        "direction_accuracy": 0.529963086768935
+      },
+      "early": {
+        "rho": 0.13091328981037773,
+        "expert_ascending_rank": 13.816071428571428,
+        "raw_far_higher_accuracy": 0.5626216921472811,
+        "direction_accuracy": 0.5626216921472811
+      },
+      "middle": {
+        "rho": -0.04756542281163335,
+        "expert_ascending_rank": 14.120535714285714,
+        "raw_far_higher_accuracy": 0.48344240144858636,
+        "direction_accuracy": 0.48344240144858636
+      },
+      "late": {
+        "rho": 0.04288170707671608,
+        "expert_ascending_rank": 12.89375,
+        "raw_far_higher_accuracy": 0.5431004339622978,
+        "direction_accuracy": 0.5431004339622978
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 2042,
+    "step": 3000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.056236544048894756,
+        "expert_ascending_rank": 13.247342603049125,
+        "raw_far_higher_accuracy": 0.5351875720261925,
+        "direction_accuracy": 0.5351875720261925
+      },
+      "early": {
+        "rho": 0.10159423134074877,
+        "expert_ascending_rank": 14.595535714285713,
+        "raw_far_higher_accuracy": 0.5488710890785026,
+        "direction_accuracy": 0.5488710890785026
+      },
+      "middle": {
+        "rho": -0.008647166252864779,
+        "expert_ascending_rank": 13.56875,
+        "raw_far_higher_accuracy": 0.5019696885612042,
+        "direction_accuracy": 0.5019696885612042
+      },
+      "late": {
+        "rho": 0.07594434260831726,
+        "expert_ascending_rank": 11.32232142857143,
+        "raw_far_higher_accuracy": 0.5552677127172074,
+        "direction_accuracy": 0.5552677127172074
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 2042,
+    "step": 5000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.05738445084819692,
+        "expert_ascending_rank": 13.484101496329753,
+        "raw_far_higher_accuracy": 0.5338074456250578,
+        "direction_accuracy": 0.5338074456250578
+      },
+      "early": {
+        "rho": 0.08763102342653155,
+        "expert_ascending_rank": 14.616964285714285,
+        "raw_far_higher_accuracy": 0.5428136474527918,
+        "direction_accuracy": 0.5428136474527918
+      },
+      "middle": {
+        "rho": 0.023984594259394625,
+        "expert_ascending_rank": 14.233928571428574,
+        "raw_far_higher_accuracy": 0.5117526181988036,
+        "direction_accuracy": 0.5117526181988036
+      },
+      "late": {
+        "rho": 0.06041228991596639,
+        "expert_ascending_rank": 11.3875,
+        "raw_far_higher_accuracy": 0.5472801597179998,
+        "direction_accuracy": 0.5472801597179998
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 2042,
+    "step": 10000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.07498963918263624,
+        "expert_ascending_rank": 13.333176877470356,
+        "raw_far_higher_accuracy": 0.5439286469387191,
+        "direction_accuracy": 0.5439286469387191
+      },
+      "early": {
+        "rho": 0.1514048382159811,
+        "expert_ascending_rank": 13.2375,
+        "raw_far_higher_accuracy": 0.5772467766842486,
+        "direction_accuracy": 0.5772467766842486
+      },
+      "middle": {
+        "rho": -0.007840938397483075,
+        "expert_ascending_rank": 14.498214285714287,
+        "raw_far_higher_accuracy": 0.5016292000160021,
+        "direction_accuracy": 0.5016292000160021
+      },
+      "late": {
+        "rho": 0.0764649623185511,
+        "expert_ascending_rank": 12.192857142857143,
+        "raw_far_higher_accuracy": 0.5501923823405719,
+        "direction_accuracy": 0.5501923823405719
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 3042,
+    "step": 1000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.0704913423851585,
+        "expert_ascending_rank": 13.898604837191794,
+        "raw_far_higher_accuracy": 0.5377385173372196,
+        "direction_accuracy": 0.5377385173372196
+      },
+      "early": {
+        "rho": 0.08202672066701208,
+        "expert_ascending_rank": 17.07857142857143,
+        "raw_far_higher_accuracy": 0.5407191879940795,
+        "direction_accuracy": 0.5407191879940795
+      },
+      "middle": {
+        "rho": 0.08993096102368171,
+        "expert_ascending_rank": 12.10892857142857,
+        "raw_far_higher_accuracy": 0.5407518303918761,
+        "direction_accuracy": 0.5407518303918761
+      },
+      "late": {
+        "rho": 0.0408825443341417,
+        "expert_ascending_rank": 12.177678571428572,
+        "raw_far_higher_accuracy": 0.5325949151215094,
+        "direction_accuracy": 0.5325949151215094
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 3042,
+    "step": 3000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.07989669596828511,
+        "expert_ascending_rank": 13.233129823075476,
+        "raw_far_higher_accuracy": 0.5438108372147209,
+        "direction_accuracy": 0.5438108372147209
+      },
+      "early": {
+        "rho": 0.09554989950708463,
+        "expert_ascending_rank": 16.016964285714284,
+        "raw_far_higher_accuracy": 0.5504665503411458,
+        "direction_accuracy": 0.5504665503411458
+      },
+      "middle": {
+        "rho": 0.07822149978814316,
+        "expert_ascending_rank": 12.183928571428572,
+        "raw_far_higher_accuracy": 0.536353297973157,
+        "direction_accuracy": 0.536353297973157
+      },
+      "late": {
+        "rho": 0.06628817415719415,
+        "expert_ascending_rank": 11.220535714285713,
+        "raw_far_higher_accuracy": 0.5448497178841205,
+        "direction_accuracy": 0.5448497178841205
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 3042,
+    "step": 5000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.09246078519703341,
+        "expert_ascending_rank": 12.937934076792772,
+        "raw_far_higher_accuracy": 0.5476673148744297,
+        "direction_accuracy": 0.5476673148744297
+      },
+      "early": {
+        "rho": 0.10634362107576978,
+        "expert_ascending_rank": 15.211607142857144,
+        "raw_far_higher_accuracy": 0.5534364584412135,
+        "direction_accuracy": 0.5534364584412135
+      },
+      "middle": {
+        "rho": 0.09038059826203208,
+        "expert_ascending_rank": 12.690178571428572,
+        "raw_far_higher_accuracy": 0.5413036412557787,
+        "direction_accuracy": 0.5413036412557787
+      },
+      "late": {
+        "rho": 0.08019727548672827,
+        "expert_ascending_rank": 10.623214285714287,
+        "raw_far_higher_accuracy": 0.5481791988524993,
+        "direction_accuracy": 0.5481791988524993
+      }
+    }
+  },
+  {
+    "method": "positive_1",
+    "seed": 3042,
+    "step": 10000,
+    "weight": 1.0,
+    "direction": "positive",
+    "stages": {
+      "all": {
+        "rho": 0.10469463494922089,
+        "expert_ascending_rank": 12.708072181441748,
+        "raw_far_higher_accuracy": 0.5573841082914941,
+        "direction_accuracy": 0.5573841082914941
+      },
+      "early": {
+        "rho": 0.12791154769310858,
+        "expert_ascending_rank": 14.026785714285714,
+        "raw_far_higher_accuracy": 0.568001345543366,
+        "direction_accuracy": 0.568001345543366
+      },
+      "middle": {
+        "rho": 0.020612705309396486,
+        "expert_ascending_rank": 13.31607142857143,
+        "raw_far_higher_accuracy": 0.5140450269370225,
+        "direction_accuracy": 0.5140450269370225
+      },
+      "late": {
+        "rho": 0.16165868347192675,
+        "expert_ascending_rank": 10.663392857142858,
+        "raw_far_higher_accuracy": 0.5882204539762828,
+        "direction_accuracy": 0.5882204539762828
+      }
+    }
+  }
+]

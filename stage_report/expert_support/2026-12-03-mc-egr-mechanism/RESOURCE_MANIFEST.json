@@ -1,0 +1,26 @@
+{
+  "completed_training_runs": 21,
+  "training_gpu_hours": 0.11487008450132433,
+  "training_gpu_hour_definition": "sum of active per-run elapsed training and checkpoint diagnostic time on one dedicated GPU",
+  "training_environment_interactions": 0,
+  "oracle_new_rollouts": 0,
+  "reused_oracle_branches": 3072,
+  "offline_analysis": {
+    "seconds": 16.667900562286377,
+    "fixed_normalization_mc_return_sd": 3.6057920455932617,
+    "scored": 109,
+    "new_continuations": 0
+  },
+  "source_sync": {
+    "archive_payload_bytes": 296172012,
+    "archive_rsync_sent": 296453708,
+    "archive_rsync_received": 61576,
+    "archive_sync_approx_seconds": 185,
+    "render_sync_sent": 27950292,
+    "render_sync_received": 7767,
+    "encoder_payload_bytes": 46830571,
+    "small_source_probe_transfers_unmetered": true
+  },
+  "formal_closed_loop_episodes": 0,
+  "parity_probe_seconds": 36.43229103088379
+}

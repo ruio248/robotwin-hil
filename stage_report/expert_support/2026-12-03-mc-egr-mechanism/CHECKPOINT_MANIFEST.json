@@ -1,0 +1,1092 @@
+[
+  {
+    "kind": "historical",
+    "seed": 2042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_5000.pt",
+    "sha256": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66",
+    "method": "historical_5k",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 1000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_1000.pt",
+    "sha256": "b7cfe0273fa03fc5a01c968e9e5518abb76d2c74152f1a7154b09ca53fe81f0f",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 3000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_3000.pt",
+    "sha256": "a0bd25905e8bbbad0cd1250975a9370ac4b660053de38c43b08cd61c9d5b7b7e",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_5000.pt",
+    "sha256": "9b7b268e1c24a2d7b11c1a37a88a1bbfd3ae464fe80523645f49fec1b553d1fe",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 10000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_10000.pt",
+    "sha256": "2c1b8374f3265ebf2a32f4a6810af85154b7ce0ab315c928f18f14dfd815d0c4",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 1000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_1000.pt",
+    "sha256": "c6ee96870362a5f3b3e43c68f10234308b804dafa80dba4ecad95cfe867952d1",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 3000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_3000.pt",
+    "sha256": "41b1e1480a030f701648306d5fd230f81961f2fc8f8ed4fd9c22f116bb407681",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_5000.pt",
+    "sha256": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 10000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_10000.pt",
+    "sha256": "cc11e07cd40dc29ca4542f323754d301c71e13cf4c97edfe676b2c1758b5f407",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 1000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_1000.pt",
+    "sha256": "96abac1183635432adf3ad2088a4f19b38cfbda465ae946aee4f3cbd2df0d351",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 3000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_3000.pt",
+    "sha256": "30d23f6c867b01533fcb021b8a7c84c14d017ee19019d2d2ddfb8e2e1ba1da55",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_5000.pt",
+    "sha256": "4e0ebcc6bc256f68000a7dbad89e73e3d83a93d29cffa4a56c2e3a0bff837300",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 10000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_10000.pt",
+    "sha256": "94fb8727e04ed43597b23e726534c5355171e76980cc690ebe34fe0286d0919f",
+    "method": "matched_mc",
+    "direction": "none",
+    "weight": 0.0
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 1000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_1000.pt",
+    "sha256": "cf3164fc1262023633e95a1fccf2edd71a3ed6e3f401067cc4045024d4251619",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 3000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_3000.pt",
+    "sha256": "e7efdeb24df64c83112c14ab72bda5c6032597a4117e91916607a9a5c286c0b6",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 5000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_5000.pt",
+    "sha256": "349b8c427f28765e1b510aa1ac560385e2f6bb1776113e59a3defd312cba3d04",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_10000.pt",
+    "sha256": "05f4a8fa77af7f6972eb75e3e97da906c8dbe2e23534eb9de751bf8fb1493329",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 1000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_1000.pt",
+    "sha256": "fee6c076ae3e5da08c023ea22993cbccf11368d83432136485189c2ba93e8894",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 3000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_3000.pt",
+    "sha256": "ffc5f08a138772aca1a182db7df7749cc9e0e2c113fdd900f36867812cf07650",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 5000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_5000.pt",
+    "sha256": "d4c478784e5db03489d9989445891af1f80ab6dd1aea5f75fda439da15a89488",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_10000.pt",
+    "sha256": "5d9ff51e2b50ab00190d28c66b656d32917b77004a8c08f1c0664f8ca0ee145c",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 1000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_1000.pt",
+    "sha256": "4789eb5b96a739cb65d387b91921c87dfe5a8e8fb301dd6d54ffd5a034afce8c",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 3000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_3000.pt",
+    "sha256": "50fafec22c655176a340e5dc74deb44181ac3f25c71048c337b980f84034e15e",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 5000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_5000.pt",
+    "sha256": "47c703e01f77b17eff368c4822a71014874737e1bacaa587965294d0e381d895",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_10000.pt",
+    "sha256": "65ef35640495788744d07ba7028976512caa126fd9c46a96396cc3e8bcb15513",
+    "method": "negative_0.1",
+    "direction": "negative",
+    "weight": 0.1
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/1042/checkpoint_1000.pt",
+    "sha256": "26332889e2ee43b0643b2708f6a114ad6b5cdf1a66496ad8a0019b350e0d40e1",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/1042/checkpoint_3000.pt",
+    "sha256": "c8daccf86dfe394ac38c96d0e526ed1dca13feda92e1b71753693c8bbc6f2694",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/1042/checkpoint_5000.pt",
+    "sha256": "9ec47b458da78f51fa284b08d19d1fa5af02babe72b773f2a64d92b091b006ef",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/1042/checkpoint_10000.pt",
+    "sha256": "e9b9cf0038e52f0b50c7f0a4998ec89be5690c9f7e5e471b98d5a002c8cd28a6",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/2042/checkpoint_1000.pt",
+    "sha256": "eebcc739da663f09e0bdfb7e76fe43ac83026b18f521c7c364baf95159f9364c",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/2042/checkpoint_3000.pt",
+    "sha256": "1d15dcf13de778acb5b069318e03eb6c2817baadbdff54749ceeb8759524c3d5",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/2042/checkpoint_5000.pt",
+    "sha256": "4f0d24ff74be6b1e5ff4d198d204f5d3ba60c67ef620a9851f90f4a57a1074fc",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/2042/checkpoint_10000.pt",
+    "sha256": "f5014c161bfd499483904e181e4205fc19bfa190d6398fda36c6a7723966c70d",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/3042/checkpoint_1000.pt",
+    "sha256": "6e542989525575ba96ef9c47249d8271010cf87147566be22782d63056d8dcc4",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/3042/checkpoint_3000.pt",
+    "sha256": "f0a0ad8007320ce8e5f8501eeb0082faa3e1b5d07d67012661237f23ee8ff8aa",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/3042/checkpoint_5000.pt",
+    "sha256": "67d047db2e47fb80eb38c243fbc8ace28a3a451d7b13942299cc4784746ef29a",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.01/3042/checkpoint_10000.pt",
+    "sha256": "8477273e8bbce0a6df04a9f8295a4bf0c2fb276deaaf1e25fc8b0d6aaeac2221",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/1042/checkpoint_1000.pt",
+    "sha256": "ba30c3599c5227b060c55de3a0a6faf4a287f3fb2b990dc0c78a11db3591e3de",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/1042/checkpoint_3000.pt",
+    "sha256": "b255aa231e9b3ed97576f0a3e6ad3e9db34f2f0e56eac14cb34b5b1a02ecd719",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/1042/checkpoint_5000.pt",
+    "sha256": "ba330108b35471cf27e9e8c2b81046fc608f4a73eebb0fc5dabf49b539991395",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/1042/checkpoint_10000.pt",
+    "sha256": "eed18f56426c9f630d39e9ad5cc27f2adf5856d88eb30f1a75d9b9cffefa12f9",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/2042/checkpoint_1000.pt",
+    "sha256": "77e9a5758ab90c27c008c14a51cd4790a64bc4e3ddf3aefcac70e9f9dd35b20a",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/2042/checkpoint_3000.pt",
+    "sha256": "6fe90654452a6ffd8be4bf37d67ff8379e757e9518828951de6d81fd17666d76",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/2042/checkpoint_5000.pt",
+    "sha256": "106bfe3d4fac48cd053a13b368fc3b4287fe3ad94eface4e11a790c0a61e36e4",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/2042/checkpoint_10000.pt",
+    "sha256": "f2d3172841a32a0ca34bc77fd61a06ce4e2574a4fde469b35edaa56addd16aea",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/3042/checkpoint_1000.pt",
+    "sha256": "a765e95162a31b32928bbc6eee7832c2f63e85661630aad53d76df0670e78b59",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/3042/checkpoint_3000.pt",
+    "sha256": "e5a386a515e5f1959afdf8bc5241617a73025cd8aabdb9cd1a5f763a05cd917c",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/3042/checkpoint_5000.pt",
+    "sha256": "822b65f17423d1efebf2af8314eabe9dcbd5c5b6d8abf32e34cf6a7783869b8a",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_0.5/3042/checkpoint_10000.pt",
+    "sha256": "dea6f64ebb7e9b88fed7b0ca3520fdfc57920fbbabf4c8339eaa3b4adeca1275",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/1042/checkpoint_1000.pt",
+    "sha256": "b07ffcd6e7dc76e0951a1896c15875aaf7b7316d289fcff2967f21caa0711fd1",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/1042/checkpoint_3000.pt",
+    "sha256": "0e023217e1c224755dc964c28c76ab34dd3daa0d2dff9a24ca5353730bb34a42",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/1042/checkpoint_5000.pt",
+    "sha256": "3e331b510484eb84a91951f35ad68ff9ed8cedc69b48db04fe66d2e5b3d7b67e",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/1042/checkpoint_10000.pt",
+    "sha256": "23ba40b565de28771ef5359e2051512b76d811e7aacb72afffb1aff06c3a754d",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/2042/checkpoint_1000.pt",
+    "sha256": "f5a650ce87977196c9380030617a0eac9ff4f65724dca5ee6b4ea1067cc682d3",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/2042/checkpoint_3000.pt",
+    "sha256": "780bc717cae14eb6bd76e2c1847cad713b4eb0e36342e37fcf211c44857609f2",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/2042/checkpoint_5000.pt",
+    "sha256": "b6b6757ea6508269ff5a116e91ef070491e5746e3edbb1c74753a8d35781715f",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/2042/checkpoint_10000.pt",
+    "sha256": "52d0297a36b4797abeae3e644eacc944bb6833492811e05afb9dc91beed9824b",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/3042/checkpoint_1000.pt",
+    "sha256": "383a0c5fa864cc48eabf791a7be208e078eeb748dc311567490a46bf4590716d",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/3042/checkpoint_3000.pt",
+    "sha256": "c25f35582632b23265c21727b766e7bc394a0987e4ebb152c99566e17a52320b",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/3042/checkpoint_5000.pt",
+    "sha256": "ebc167a27ca215d6c9066b9b04b486628d98216b258a4ee7e7d5d03d119bc0b6",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "negative_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/negative_1/3042/checkpoint_10000.pt",
+    "sha256": "00453e6a1a0a78ac4db97b841ff9f5ef5319e34915779d0acd20aa22777e9f65",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "negative"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/1042/checkpoint_1000.pt",
+    "sha256": "95a8f1c8c349861695f92f1271f0a044c9b8d1901512d04e586f8033b5737a56",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/1042/checkpoint_3000.pt",
+    "sha256": "6e71e22a9a1876ef7ccfd0b7b22ff53d6be9dd1153d0ce0d85efbf57b73557b0",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/1042/checkpoint_5000.pt",
+    "sha256": "407f4935205940a5037510d0bc9134a24232c0147daf940a87af62bc91011557",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/1042/checkpoint_10000.pt",
+    "sha256": "271ae82896ef38e5b2b435d4dd4f1460129cb4bb2ac5c7c65b28fd22659b91b4",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/2042/checkpoint_1000.pt",
+    "sha256": "3986f1507998381d2aa8514cbf5346805ff71c195e2fd52939baf0183a588ece",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/2042/checkpoint_3000.pt",
+    "sha256": "12c09f75f200b4c04248ca16f4aeb8b0bdbee369d5aeb7a73091b5d7264a05b6",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/2042/checkpoint_5000.pt",
+    "sha256": "1155a998c86955b442ece782f3c857d2ccbdf28e875d795c854dba3c0e57d3d9",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/2042/checkpoint_10000.pt",
+    "sha256": "fc5439fd41e33e6e6c4e905006d96099e80f02ba4c448535dcadf87e6d5ca475",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/3042/checkpoint_1000.pt",
+    "sha256": "ac4f17019a7bdb7ba0f3d01b49926c9b2b43726bf3604a43ec3ad3a272f57a16",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/3042/checkpoint_3000.pt",
+    "sha256": "ef6cd512af77f86636aa0db7ee618f17a682765906365e331c6828355240657b",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/3042/checkpoint_5000.pt",
+    "sha256": "e3f9f860d6ff4750b726ebe2028772c8517352133b1e11b348758b0ce4ad1683",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.01",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.01/3042/checkpoint_10000.pt",
+    "sha256": "747e13609f102cbde298bac2a84293e100d8d9f3ebd5a301a900ac536040f168",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 0.01,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/1042/checkpoint_1000.pt",
+    "sha256": "9cb50cdb53ac0ddf49c825c206b4ec0d0f660c1aa7c0c082c56a74b3f152f766",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/1042/checkpoint_3000.pt",
+    "sha256": "919e135e37fd6e868964aa864bb67d4aa8546fb35061cd822d92eb2fc5e7c442",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/1042/checkpoint_5000.pt",
+    "sha256": "d8683308256d8901f9ca5c4d8a2b7048c40936c7458611039f492709a8dde2e0",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/1042/checkpoint_10000.pt",
+    "sha256": "25227678f6423b7487de8c3c71f1ab3e16e0ecb8f5ce37701c07d7c5a0384869",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/2042/checkpoint_1000.pt",
+    "sha256": "61886cbd4f0f91b9dfd44fee92c77c43a1872e177295e27604026f711f43e836",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/2042/checkpoint_3000.pt",
+    "sha256": "6c840a3245d554847f13a326de6663d974241b939ecd88bb59872de986e57f76",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/2042/checkpoint_5000.pt",
+    "sha256": "172c4053bd051ade6dc4a983ffac8629ffbbd6019d8f70c1dab6c11d692fd421",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/2042/checkpoint_10000.pt",
+    "sha256": "4e74d30e7a5b568d71de821a609b92fccd7c458743a1ed58f24e2fac6907d32d",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/3042/checkpoint_1000.pt",
+    "sha256": "e53100515cd3621057d043ca9987e57d114cf0153ca302bb91c9296e3cd28b96",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/3042/checkpoint_3000.pt",
+    "sha256": "753de68a557ad7d36b140830fe53ea4f582c2d849acf377224beecf94842bb9b",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/3042/checkpoint_5000.pt",
+    "sha256": "4a6199e2f30c089b1f0efc8233019babc207e1dcee573349634b6788203aa518",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.1/3042/checkpoint_10000.pt",
+    "sha256": "c36dabe631ddc8a2b16602b990c7c24c4e185c8c7d0cc6f2d71aebfb62484727",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 0.1,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/1042/checkpoint_1000.pt",
+    "sha256": "edd2935ffa6ce68e8a1c6284c52dd9724e26275be8b051d32aefc71bc76a8c34",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/1042/checkpoint_3000.pt",
+    "sha256": "6292ab5450a1bfdd1364a8e0c53667ab8d2982f17b557db04512101c1f91ac84",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/1042/checkpoint_5000.pt",
+    "sha256": "e766ff9c7067e4289a719757ef7401d7eae20da73b4c90b8b147020115fafa94",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/1042/checkpoint_10000.pt",
+    "sha256": "1a53f932d4a258bcd0bc15456eb8a051ebf4f5ac5a97b614e2f5758edfaf81f7",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/2042/checkpoint_1000.pt",
+    "sha256": "6b539bee9280d2e899eb5f9797d80f285a38c225ffbdf0c860cd8294b6b2f6cc",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/2042/checkpoint_3000.pt",
+    "sha256": "e3d67d8ce9776e23f2d2b856ac76dcc02385e9a5e8131cfea6a317db893a7cf1",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/2042/checkpoint_5000.pt",
+    "sha256": "e4c8748747d42faf8575bc5d0da83393483ea81b23b39555a69f241e1ba0f21e",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/2042/checkpoint_10000.pt",
+    "sha256": "764d367c8fb26c5a46aaccd874303356c7e1333156adc67bd50f4f0f40d2a4d5",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/3042/checkpoint_1000.pt",
+    "sha256": "b24b330781f1a19c4a91006b1efff4e34030f60e2b74574fec2b1a7c0be45d92",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/3042/checkpoint_3000.pt",
+    "sha256": "6ea733c919745e01cf2d11db3c0aa1953cd28c8736be2bfcc0b63dcbc9067ab3",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/3042/checkpoint_5000.pt",
+    "sha256": "d388b521a1a41de89bd81e59ffd2978b8a47dcfe7531ad2978eb8193116f889e",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_0.5",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_0.5/3042/checkpoint_10000.pt",
+    "sha256": "ccb93779e016ed6be053f8489b7b98e009309b3e3cc6d9582df59e870b0d4ee0",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 0.5,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/1042/checkpoint_1000.pt",
+    "sha256": "6c669513d6ae553a9e2d7b58a2811520289f745a489d9e58b96ec8410820484e",
+    "step": 1000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/1042/checkpoint_3000.pt",
+    "sha256": "a3b222f080ae3359af9c0963f6905e099ce9b9c03c074dff6db7e49f767131ee",
+    "step": 3000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/1042/checkpoint_5000.pt",
+    "sha256": "55b707ffef3785f3a6a8ba82d51e04b7791018cd434980d4073f225e72eb0866",
+    "step": 5000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/1042/checkpoint_10000.pt",
+    "sha256": "d503e5ba700d784029abf3ef10ce517bf7638621ff4a98a18e45fcd2b413c930",
+    "step": 10000,
+    "seed": 1042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/2042/checkpoint_1000.pt",
+    "sha256": "8cd313518a586f9c8f18929a37ef47e8df4a2f7b3288285f5bf56e6725a55c93",
+    "step": 1000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/2042/checkpoint_3000.pt",
+    "sha256": "6ae0653da09f864995e88a275131422ba13d637030b2f05c578e26076ac16b03",
+    "step": 3000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/2042/checkpoint_5000.pt",
+    "sha256": "b095089d048d0388c7bc0c032692de95fea20927c9257afc286283ee6c36ea5c",
+    "step": 5000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/2042/checkpoint_10000.pt",
+    "sha256": "aec14f12f3b4caaf9424e1682012d9276c7b1ff89c313f2b4efe00ea4920dc86",
+    "step": 10000,
+    "seed": 2042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/3042/checkpoint_1000.pt",
+    "sha256": "247311066d3cfe965007651e06369e910691e012f131a9f0621c4211fd131efa",
+    "step": 1000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/3042/checkpoint_3000.pt",
+    "sha256": "ac425e7e579c56f5cd944a8c072c35025aec3ef4079fd51f82429c00c324b5c6",
+    "step": 3000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/3042/checkpoint_5000.pt",
+    "sha256": "85d6044004ca59784ee30de9881080bf4fc53c0401920d78666ac7225da3d668",
+    "step": 5000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "positive"
+  },
+  {
+    "method": "positive_1",
+    "kind": "new",
+    "path": "/ssd_data/mc_egr_mechanism_20261203/training/positive_1/3042/checkpoint_10000.pt",
+    "sha256": "8c60b88d1f08ca041c8ab32c3f4fb33d40c8dd5be416bb6153a58bd3ad1b863a",
+    "step": 10000,
+    "seed": 3042,
+    "weight": 1.0,
+    "direction": "positive"
+  }
+]
