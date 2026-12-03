@@ -1,0 +1,304 @@
+{
+  "episodes": 18,
+  "seeds": [
+    720000,
+    720001,
+    720002
+  ],
+  "separate_from_formal": true,
+  "ranks": {
+    "native": {
+      "1": 142
+    },
+    "random": {
+      "13": 4,
+      "17": 3,
+      "31": 2,
+      "4": 7,
+      "15": 4,
+      "2": 4,
+      "14": 3,
+      "29": 3,
+      "24": 8,
+      "30": 5,
+      "8": 1,
+      "20": 5,
+      "28": 2,
+      "5": 6,
+      "26": 4,
+      "16": 2,
+      "21": 6,
+      "3": 5,
+      "32": 2,
+      "25": 2,
+      "9": 3,
+      "19": 2,
+      "6": 5,
+      "1": 5,
+      "10": 2,
+      "11": 2,
+      "18": 4,
+      "12": 5,
+      "22": 4,
+      "23": 2,
+      "27": 3
+    },
+    "max": {
+      "1": 148
+    },
+    "min": {
+      "32": 141
+    },
+    "top4": {
+      "2": 19,
+      "4": 27,
+      "3": 31,
+      "1": 27
+    },
+    "top8": {
+      "4": 12,
+      "8": 20,
+      "6": 21,
+      "5": 19,
+      "2": 17,
+      "1": 21,
+      "7": 19,
+      "3": 17
+    }
+  },
+  "selection_simulation": {
+    "top4": [
+      4054,
+      4084,
+      4137,
+      4109
+    ],
+    "top8": [
+      2032,
+      2022,
+      2083,
+      2001,
+      2115,
+      2022,
+      2065,
+      2044
+    ],
+    "random": [
+      521,
+      512,
+      486,
+      525,
+      490,
+      548,
+      506,
+      521,
+      511,
+      530,
+      484,
+      497,
+      524,
+      528,
+      522,
+      541,
+      499,
+      508,
+      506,
+      488,
+      540,
+      506,
+      521,
+      516,
+      511,
+      495,
+      483,
+      533,
+      476,
+      512,
+      495,
+      549
+    ]
+  },
+  "trials": [
+    {
+      "mode": "native",
+      "seed": 720000,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Arrange the two the shoe with thick rubber sole, tips left, inside the orange cardboard shoe-box.",
+      "trajectory_sha256": "ca4a661e75eb8dd2500fe111a342d536056bfb674ad3baaf460262a8da93de14",
+      "max_candidate_action_range": 0.0
+    },
+    {
+      "mode": "random",
+      "seed": 720000,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Arrange the two the shoe with thick rubber sole, tips left, inside the orange cardboard shoe-box.",
+      "trajectory_sha256": "0f87b8a83aaefb4e3597660f1ee25182a7403649f93ce02d211adbdf2440cf10",
+      "max_candidate_action_range": 0.1454657018184662
+    },
+    {
+      "mode": "max",
+      "seed": 720000,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Arrange the two the shoe with thick rubber sole, tips left, inside the orange cardboard shoe-box.",
+      "trajectory_sha256": "7c5a8491e6f3e3e943a19ac26c30edddc9b474069e834646a66769d50165e383",
+      "max_candidate_action_range": 0.640826940536499
+    },
+    {
+      "mode": "min",
+      "seed": 720000,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Arrange the two the shoe with thick rubber sole, tips left, inside the orange cardboard shoe-box.",
+      "trajectory_sha256": "447f6f72ed53badd5a0eb52626086c2a38f1b93303ccbaa0d6d93489d73a17a9",
+      "max_candidate_action_range": 0.30557796359062195
+    },
+    {
+      "mode": "top4",
+      "seed": 720000,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Arrange the two the shoe with thick rubber sole, tips left, inside the orange cardboard shoe-box.",
+      "trajectory_sha256": "28a27baed1065c330a85b4e943f3922415b78d3608a4cf6dfe28a305302e7ac7",
+      "max_candidate_action_range": 0.1499336063861847
+    },
+    {
+      "mode": "top8",
+      "seed": 720000,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Arrange the two the shoe with thick rubber sole, tips left, inside the orange cardboard shoe-box.",
+      "trajectory_sha256": "fc06ce3e3f715154b9fd04e76367b8fc5806a7970484e3964f9ac29dbf8a711c",
+      "max_candidate_action_range": 0.1627703309059143
+    },
+    {
+      "mode": "native",
+      "seed": 720001,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Grasp two the synthetic leather white shoe, tips aligned left, and place them in the medium-sized box with Nike swoosh.",
+      "trajectory_sha256": "0a37071437b49affdc52c645d9833e719229a5fe0259fd4a53682d6e2a423d18",
+      "max_candidate_action_range": 0.0
+    },
+    {
+      "mode": "random",
+      "seed": 720001,
+      "official_success": true,
+      "steps": 338,
+      "decisions": 34,
+      "instruction": "Grasp two the synthetic leather white shoe, tips aligned left, and place them in the medium-sized box with Nike swoosh.",
+      "trajectory_sha256": "3ea4d60ef36b94bec0b4ad0ae59dfce64afe549dd79b47545a5e3618a08976c7",
+      "max_candidate_action_range": 0.2669614553451538
+    },
+    {
+      "mode": "max",
+      "seed": 720001,
+      "official_success": true,
+      "steps": 275,
+      "decisions": 28,
+      "instruction": "Grasp two the synthetic leather white shoe, tips aligned left, and place them in the medium-sized box with Nike swoosh.",
+      "trajectory_sha256": "f4bd5785fd5745ad6c1c54553911a859144b8f442235f8425051371eacd03a7c",
+      "max_candidate_action_range": 0.3430224657058716
+    },
+    {
+      "mode": "min",
+      "seed": 720001,
+      "official_success": true,
+      "steps": 208,
+      "decisions": 21,
+      "instruction": "Grasp two the synthetic leather white shoe, tips aligned left, and place them in the medium-sized box with Nike swoosh.",
+      "trajectory_sha256": "81ae87534f0ec3fce3cc697a4f64389a0ea339874c5d317d6b892ec1b8f47d1c",
+      "max_candidate_action_range": 0.24398589134216309
+    },
+    {
+      "mode": "top4",
+      "seed": 720001,
+      "official_success": true,
+      "steps": 201,
+      "decisions": 21,
+      "instruction": "Grasp two the synthetic leather white shoe, tips aligned left, and place them in the medium-sized box with Nike swoosh.",
+      "trajectory_sha256": "f3a2fa997fef062c3a8c0be7acad04743030d637705969a958461f7d77fbc56c",
+      "max_candidate_action_range": 0.25348031520843506
+    },
+    {
+      "mode": "top8",
+      "seed": 720001,
+      "official_success": true,
+      "steps": 260,
+      "decisions": 26,
+      "instruction": "Grasp two the synthetic leather white shoe, tips aligned left, and place them in the medium-sized box with Nike swoosh.",
+      "trajectory_sha256": "aa8aa1ce980b8ded3739e0baf50e65b95e35dd5908f7a3c892fdf5252d4ec218",
+      "max_candidate_action_range": 0.39200565218925476
+    },
+    {
+      "mode": "native",
+      "seed": 720002,
+      "official_success": true,
+      "steps": 214,
+      "decisions": 22,
+      "instruction": "Grab two the medium-sized rounded white shoe, tip left, place them in the smooth bright orange box.",
+      "trajectory_sha256": "13f6a36f9d9d72f73f8f17f12189c3e821ed37053415bf30919f259a470982f8",
+      "max_candidate_action_range": 0.0
+    },
+    {
+      "mode": "random",
+      "seed": 720002,
+      "official_success": true,
+      "steps": 204,
+      "decisions": 21,
+      "instruction": "Grab two the medium-sized rounded white shoe, tip left, place them in the smooth bright orange box.",
+      "trajectory_sha256": "168af11f98ae5b06c04fb66924f02e27c5bd6e14fae8db02c78e3fbc307b6799",
+      "max_candidate_action_range": 0.21470922231674194
+    },
+    {
+      "mode": "max",
+      "seed": 720002,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Grab two the medium-sized rounded white shoe, tip left, place them in the smooth bright orange box.",
+      "trajectory_sha256": "d909b259c608a35e893cacdddbdd195c88feb869b3b3cadbc5741b006e897f16",
+      "max_candidate_action_range": 0.1581602692604065
+    },
+    {
+      "mode": "min",
+      "seed": 720002,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Grab two the medium-sized rounded white shoe, tip left, place them in the smooth bright orange box.",
+      "trajectory_sha256": "8f6817b7a13f32b5a35a123cc4bde42c10459d4ffee561a6836a74261d686fce",
+      "max_candidate_action_range": 0.16481631994247437
+    },
+    {
+      "mode": "top4",
+      "seed": 720002,
+      "official_success": true,
+      "steps": 230,
+      "decisions": 23,
+      "instruction": "Grab two the medium-sized rounded white shoe, tip left, place them in the smooth bright orange box.",
+      "trajectory_sha256": "f8dca1a27eb4e222952c7a6345d24197ff60e7ca8a58bb390180abc21649bf12",
+      "max_candidate_action_range": 0.29246097803115845
+    },
+    {
+      "mode": "top8",
+      "seed": 720002,
+      "official_success": false,
+      "steps": 600,
+      "decisions": 60,
+      "instruction": "Grab two the medium-sized rounded white shoe, tip left, place them in the smooth bright orange box.",
+      "trajectory_sha256": "ff48ac24cb4a0c05f8c514d443aa4ad9e4a6575d5ec865625779759f620de6a6",
+      "max_candidate_action_range": 0.14821350574493408
+    }
+  ],
+  "initial_observations_and_pools_match": true
+}
