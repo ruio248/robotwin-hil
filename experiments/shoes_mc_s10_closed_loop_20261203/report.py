@@ -53,7 +53,9 @@ def compare(a, b):
     delta, low, high = paired_bootstrap_difference(a, b)
     return dict(estimate=delta, ci95=[low, high])
 
-def audit(batch_indices=range(10)):
+def audit(batch_indices=range(10), arms=None, diagnostics=False):
+    if arms is None:
+        arms = {mode: (OUT / mode, mode, Q_HASH) for mode in MODES}
     _, d_path, _ = assets()
     ck = torch.load(d_path, map_location='cpu', weights_only=False)
     disc = mlp(1550).eval()
@@ -63,12 +65,12 @@ def audit(batch_indices=range(10)):
     scenes = read(REPORT / 'scenes.json')['episodes']
     assert digest(REPORT / 'scenes.json') == read(REPORT / 'protocol.json')['scene_sha256']
     keys, pools, noises = {}, {}, {}
-    cohorts = {mode: [] for mode in MODES}
+    cohorts = {label: [] for label in arms}
     groups = batches(scenes)
     for i in batch_indices:
         group = groups[i]
-        for mode in MODES:
-            root = OUT / mode / f'batch_{i:02d}'
+        for label, (output, mode, checkpoint_sha) in arms.items():
+            root = output / f'batch_{i:02d}'
             assert complete_batch(root, group)
             for expected, ep in zip(group, read(root / 'trace/manifest.json')['episodes']):
                 seed = int(ep['scene_seed'])
@@ -78,7 +80,7 @@ def audit(batch_indices=range(10)):
                 if mode == 'random':
                     validate_random_pool(root, ep)
                 elif mode in ('max', 'min'):
-                    validate_q_pool(root, ep, mode, Q_HASH)
+                    validate_q_pool(root, ep, mode, checkpoint_sha)
                 with np.load(root / 'reached' / f'{seed}.npz') as z:
                     feat, state = z['features'], z['state']
                     assert feat.shape == (count + 1, 1536) and state.shape == (count + 1, 14)
@@ -90,6 +92,8 @@ def audit(batch_indices=range(10)):
                     assert keys.setdefault(seed, init) == init
                     motion = low_motion_fraction(z['joint'])
                     gps = geometry(z['pose'], z['grippers_open'])
+                spreads = []
+                first_live_pool_error = None
                 for j, query in enumerate(ep['queries']):
                     assert j == query['query_index'] and query['policy_steps_before_query'] == 10*j
                     assert query['executed_actions'] == min(10, steps - 10*j)
@@ -97,6 +101,10 @@ def audit(batch_indices=range(10)):
                         with np.load(root / 'pools' / f'scene_{seed}_query_{j:03d}.npz') as pool:
                             noise = tuple(pool['noise_sha256'].tolist())
                             assert len(noise) == 8 and noises.setdefault((seed, j), noise) == noise
+                            if diagnostics and 'scores' in pool:
+                                spreads.append(float(np.ptp(pool['scores'])))
+                            if diagnostics and j == 0 and 'first_live_pool_max_abs_error' in pool:
+                                first_live_pool_error = float(pool['first_live_pool_max_abs_error'])
                             if j == 0:
                                 assert pools.setdefault(seed, str(pool['candidate_sha256'])) == str(pool['candidate_sha256'])
                             if mode == 'random':
@@ -107,9 +115,12 @@ def audit(batch_indices=range(10)):
                     rewards = disc(inputs).flatten().sigmoid().numpy().astype(float)
                 assert np.isfinite(rewards).all() and len(rewards) == count
                 ret = float(rewards @ (.9 ** np.arange(count)))
-                cohorts[mode].append(dict(scene_seed=seed, success=ep['success'], rollout_steps=steps,
+                cohorts[label].append(dict(scene_seed=seed, success=ep['success'], rollout_steps=steps,
                     queries=count, rewards=rewards.tolist(), discounted_return=ret, geometry=gps,
                     low_motion_fraction=motion, failure=failure(gps, ep['success'])))
+                if diagnostics:
+                    cohorts[label][-1].update(candidate_q_spreads=spreads,
+                                              first_live_pool_max_abs_error=first_live_pool_error)
     assert len(keys) == len(pools) == len(batch_indices) * 10
     return cohorts
 

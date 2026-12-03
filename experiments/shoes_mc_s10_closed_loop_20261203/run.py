@@ -16,6 +16,32 @@ def ready(folder, group):
     return complete_batch(folder, group) and all(
         (folder / 'reached' / f"{row['scene_seed']}.npz").is_file() for row in group)
 
+def evaluate_batch(mode, index, group, folder, source, port=PORT, entry=HERE/'evaluate.py',
+                   protocol=REPORT/'protocol.json', setting='shoes_mc_s10_620000'):
+    if folder.exists():
+        retry = 0
+        while folder.with_name(f'{folder.name}_incomplete_{retry}').exists():
+            retry += 1
+        folder.rename(folder.with_name(f'{folder.name}_incomplete_{retry}'))
+    folder.mkdir(parents=True)
+    write(folder / 'scenes.json', dict(source, episodes=group))
+    argv = [str(SIM), '-u', str(entry), '--mode', mode,
+            '--folder', str(folder), '--task_name', TASK, '--env_cfg_type', 'aloha_agilex',
+            '--policy_name', 'Pi_05_RobotTwin', '--host', '127.0.0.1', '--port', str(port),
+            '--protocol', 'ws', '--root_dir', str(EVAL), '--device_id', '0',
+            '--task_config', 'demo_clean', '--seed', '0', '--test_num', str(len(group)),
+            '--eval_batch', 'false', '--expert_check', 'false', '--instruction_type', 'seen',
+            '--frequency', '50', '--additional_info', f'ckpt_setting={setting}_{mode}_{index},action_type=joint',
+            '--trace_dir', str(folder / 'trace'), '--scene_manifest', str(folder / 'scenes.json')]
+    write(folder / 'command.json', dict(argv=argv, cwd=str(EVAL), protocol_sha256=digest(protocol)))
+    env = dict(os.environ, MUJOCO_GL='egl', CUDA_VISIBLE_DEVICES='0', XLA_PYTHON_CLIENT_PREALLOCATE='false',
+               PYTHONPATH=':'.join(map(str, (EVAL, EVAL / 'XPolicyLab', AUDIT / 'robotwin_hil/overlay/scripts'))))
+    print(f'Start {mode} batch {index:02d}', flush=True)
+    with (folder / 'eval.log').open('w') as log:
+        subprocess.run(argv, cwd=EVAL, env=env, stdout=log, stderr=subprocess.STDOUT, check=True)
+    if not ready(folder, group):
+        raise RuntimeError(f'Incomplete batch {folder}')
+
 def run():
     q, d, spec = assets()
     scenes = REPORT / 'scenes.json'
@@ -38,29 +64,7 @@ def run():
     server = server_module.start_server(TASK, dict(spec, port=PORT), OUT)
     try:
         for mode, index, group, folder in todo:
-            if folder.exists():
-                retry = 0
-                while folder.with_name(f'{folder.name}_incomplete_{retry}').exists():
-                    retry += 1
-                folder.rename(folder.with_name(f'{folder.name}_incomplete_{retry}'))
-            folder.mkdir(parents=True)
-            write(folder / 'scenes.json', dict(source, episodes=group))
-            argv = [str(SIM), '-u', str(HERE / 'evaluate.py'), '--mode', mode,
-                    '--folder', str(folder), '--task_name', TASK, '--env_cfg_type', 'aloha_agilex',
-                    '--policy_name', 'Pi_05_RobotTwin', '--host', '127.0.0.1', '--port', str(PORT),
-                    '--protocol', 'ws', '--root_dir', str(EVAL), '--device_id', '0',
-                    '--task_config', 'demo_clean', '--seed', '0', '--test_num', str(len(group)),
-                    '--eval_batch', 'false', '--expert_check', 'false', '--instruction_type', 'seen',
-                    '--frequency', '50', '--additional_info', f'ckpt_setting=shoes_mc_s10_620000_{mode}_{index},action_type=joint',
-                    '--trace_dir', str(folder / 'trace'), '--scene_manifest', str(folder / 'scenes.json')]
-            write(folder / 'command.json', dict(argv=argv, cwd=str(EVAL), protocol_sha256=digest(REPORT / 'protocol.json')))
-            env = dict(os.environ, MUJOCO_GL='egl', CUDA_VISIBLE_DEVICES='0', XLA_PYTHON_CLIENT_PREALLOCATE='false',
-                       PYTHONPATH=':'.join(map(str, (EVAL, EVAL / 'XPolicyLab', AUDIT / 'robotwin_hil/overlay/scripts'))))
-            print(f'Start {mode} batch {index:02d}', flush=True)
-            with (folder / 'eval.log').open('w') as log:
-                subprocess.run(argv, cwd=EVAL, env=env, stdout=log, stderr=subprocess.STDOUT, check=True)
-            if not ready(folder, group):
-                raise RuntimeError(f'Incomplete batch {folder}')
+            evaluate_batch(mode, index, group, folder, source)
             if mode == 'min':
                 from report import audit
                 checked = audit([index])

@@ -36,19 +36,25 @@ def score(model, features, joint, chunks, steps, limit):
     assert scores.shape == (32,) and np.isfinite(scores).all()
     return scores
 
+def load_historical_model(path):
+    ck = torch.load(path, map_location='cpu', weights_only=False)
+    assert (ck['method'], ck['seed'], ck['step']) == ('mc', 2042, 5000)
+    assert (len(ck['train_ids']), len(ck['validation_ids'])) == (90, 10)
+    model = Q(ck['normalization']).cuda().eval()
+    model.load_state_dict(ck['model'])
+    return model, Q_HASH
+
+
 class Recorder:
-    def __init__(self, folder, mode, ev):
+    def __init__(self, folder, mode, ev, model_loader=load_historical_model, initial_pool=None):
         self.folder, self.mode, self.ev = folder, mode, ev
         self.seeds = {row['scene_seed'] for row in read(folder / 'scenes.json')['episodes']}
         path, _, spec = assets()
         self.encoder = load_encoder(spec['encoder'], 'imagenet', 'cuda')
         self.model = None
         if mode in ('max', 'min'):
-            ck = torch.load(path, map_location='cpu', weights_only=False)
-            assert (ck['method'], ck['seed'], ck['step']) == ('mc', 2042, 5000)
-            assert (len(ck['train_ids']), len(ck['validation_ids'])) == (90, 10)
-            self.model = Q(ck['normalization']).cuda().eval()
-            self.model.load_state_dict(ck['model'])
+            self.model, self.checkpoint_hash = model_loader(path)
+        self.initial_pool = initial_pool
 
     def begin(self, seed):
         self.seed = seed
@@ -119,18 +125,24 @@ class Recorder:
             self.ev.normalize_action_chunk(a), source, 'joint') for a in actions])
         assert chunks.shape == (32, 10, 14) and np.isfinite(chunks).all()
         extra = {}
+        if index == 0 and self.initial_pool is not None:
+            original = self.initial_pool(self.seed, self.initial_hash, noise)
+            extra['first_live_pool_max_abs_error'] = float(np.max(np.abs(original - chunks)))
+            extra['first_live_pool_sha256'] = hashlib.sha256(chunks.tobytes()).hexdigest()
+            chunks = original
+            actions = chunks.tolist()
         if self.model is None:
             pick = random_selection_index(self.seed, index)
         else:
             scores = score(self.model, feat, joint, chunks, self.env.take_action_cnt, self.env.step_lim)
             pick = select_index(scores, self.mode)
-            extra = dict(scores=scores, checkpoint_sha256=Q_HASH)
+            extra.update(scores=scores, checkpoint_sha256=self.checkpoint_hash)
         save(self.folder / 'pools' / f'scene_{self.seed}_query_{index:03d}.npz',
              scene_seed=self.seed, query_index=index, actions=chunks, selected=pick,
              candidate_sha256=hashlib.sha256(chunks.tobytes()).hexdigest(), noise_sha256=noise, **extra)
         return actions[pick]
 
-def main():
+def main(model_loader=load_historical_model, initial_pool=None):
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument('--folder', type=Path, required=True)
     parser.add_argument('--mode', choices=MODES, required=True)
@@ -139,7 +151,7 @@ def main():
     import eval_fixed100 as ev
     from client_server.ws.model_client import WsModelClient
     torch.set_num_threads(3)
-    recorder = Recorder(args.folder, args.mode, ev)
+    recorder = Recorder(args.folder, args.mode, ev, model_loader, initial_pool)
     create = ev.class_decorator
     ev.class_decorator = lambda task: recorder.attach(create(task))
     call = WsModelClient.call
