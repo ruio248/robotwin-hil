@@ -21,3 +21,5 @@ cd /ssd_data/mc_egr_shuffled_20261203/source
 分析阶段读取有序的 32×8 续跑标签。固定学习到的 Q 候选排序，分半取列 0–3 和 4–7。Bottom-K gain 沿用“被选候选平均失败率减去池平均”的符号。归一化 Q 极差的分母为固定训练 MC 回报标准差。拟合与几何诊断中，原始专家–候选和候选–候选准确率均使用同一个冻结正距离差 margin，分数相同的 pair 得 0.5。校准分箱和所有梯度诊断在各方法间共享相同参照。
 
 [逐候选分数](scores/)按模型、seed、step 分层，含逐 anchor 和逐专家轨迹数据。[固定 Oracle 标签](ORACLE_LABELS.json)保留每种候选的八次折扣回报和失败标记。[配对分析](PAIRED.json)保留每个 seed、每个场景、每个剔除项和两半续跑的差值。缺失相关性在 JSON 中用 null 表示，表内显示 NaN。原始输出驻留 JG；分支追踪程序、所有报告、排列、分数及训练日志。
+
+checkpoint 清单按实验角色列出 85 项，对应 84 份不同 SHA-256 的权重。历史 MC Q S10 与 matched MC-only 的中途保存点在 seed 2042、step 5000 指向同一份权重。主比较使用 matched MC-only 的 10k 权重。

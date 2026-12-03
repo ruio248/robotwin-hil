@@ -1,0 +1,17 @@
+{
+  "host": "JG",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "new_training_runs": 12,
+  "new_checkpoints": 48,
+  "training_gpu_hours": 0.06377673078076138,
+  "training_gpu_hours_definition": "sum of 12 logged job durations for training and checkpoint diagnostics, one GPU",
+  "analysis_seconds": 11.881814956665039,
+  "scored_checkpoints": 85,
+  "new_actor_calls": 0,
+  "new_environment_rollouts": 0,
+  "new_oracle_anchors": 0,
+  "reused_continuations": 3072,
+  "training_episodes": 90,
+  "validation_episodes": 10,
+  "shuffle_bytes": 221934
+}
