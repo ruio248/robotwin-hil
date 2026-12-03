@@ -23,11 +23,11 @@ def score_items(model, items):
         state = torch.as_tensor(item['state'], dtype=torch.float32).reshape(1, -1).expand(32, -1)
         time = torch.full((32, 1), float(item['time']))
         mc, failure = model(features, state, torch.as_tensor(actions), time)
-        risks = dict(mc=-mc, failure=failure,
-                     fusion=equal_rank_risk(mc, failure))
-        if not all(torch.isfinite(value).all() for value in risks.values()):
+        scores = dict(mc=mc, failure=failure,
+                      fusion=equal_rank_risk(mc, failure))
+        if not all(torch.isfinite(value).all() for value in scores.values()):
             raise ValueError('Dual-head Oracle produced nonfinite scores')
-        result.append({key: value.numpy().astype(float) for key, value in risks.items()})
+        result.append({key: value.numpy().astype(float) for key, value in scores.items()})
     return result
 
 
@@ -70,7 +70,7 @@ def evaluate(args):
                          query_index=item['anchor']['query_index'], split=args.stage,
                          metrics={key: score_anchor(value, item['returns'], item['failures'])
                                   for key, value in score.items()},
-                         score_risk={key: value.tolist() for key, value in score.items()},
+                         scores={key: value.tolist() for key, value in score.items()},
                          oracle_qd=item['returns'].mean(1).tolist(),
                          oracle_qf=item['failures'].mean(1).tolist()))
     result = dict(stage=args.stage, kind=saved['kind'], seed=saved['seed'], step=saved['step'],

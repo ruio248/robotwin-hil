@@ -16,7 +16,7 @@ def mc_egr_loss(model, mc_batch, geometry_batch, delta, lambda_g):
                       mc_batch['remaining_time'][:, None])
     mc_loss = F.mse_loss(predicted, mc_batch['mc_return'])
     if lambda_g:
-        scores = score_candidate_sets(model, geometry_batch['features'],
+        scores = -score_candidate_sets(model, geometry_batch['features'],
                                       geometry_batch['state'], geometry_batch['actions'],
                                       geometry_batch['remaining_time'])
         geometry_loss = reverse_geometry_loss(scores, geometry_batch['distances'], delta)

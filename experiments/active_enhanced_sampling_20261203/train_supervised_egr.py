@@ -27,6 +27,17 @@ GEOMETRY_OBSERVATIONS = 32
 LAMBDA_GEOMETRY = 0.1
 
 
+class RiskView(nn.Module):
+    def __init__(self, model, negate):
+        super().__init__()
+        self.model = model
+        self.negate = negate
+
+    def forward(self, features, state, actions, remaining_time):
+        scores = self.model(features, state, actions, remaining_time)
+        return -scores if self.negate else scores
+
+
 def sha256(path):
     h = hashlib.sha256()
     with Path(path).open('rb') as stream:
@@ -161,8 +172,8 @@ def run(args):
                        batch_geometry_loss=float(losses['geometry'].detach()),
                        train=supervised_metrics(model, training, args.kind),
                        validation=supervised_metrics(model, validation, args.kind),
-                       geometry_train=geometry_diagnostics(model, geometry, delta),
-                       geometry_validation=geometry_diagnostics(model, geometry_validation, delta),
+                       geometry_train=geometry_diagnostics(RiskView(model, args.kind == 'mc_egr'), geometry, delta),
+                       geometry_validation=geometry_diagnostics(RiskView(model, args.kind == 'mc_egr'), geometry_validation, delta),
                        elapsed_seconds=elapsed)
             curve.append(row)
             payload = dict(kind=args.kind, task='place_dual_shoes', seed=args.seed,

@@ -52,7 +52,7 @@ class JointTrainingTest(unittest.TestCase):
         self.assertGreater(float(joint['total']), float(mc_only['total']))
         joint['total'].backward()
         self.assertIsNotNone(q.scale.grad)
-        self.assertLess(float(q.scale.grad), 0.0)
+        self.assertGreater(float(q.scale.grad), 0.0)
 
 
 if __name__ == '__main__':
