@@ -78,14 +78,21 @@ def report():
         for j,k in enumerate(metrics):
             ax.plot(range(8),[meas(m,SPLITS[i],k)*factor for m in METHODS],marker=('o','s','^')[j%3],label=labels[j])
         ax.set_xticks(range(8),SHORT,rotation=30,ha='right');ax.set_ylabel(ylabel);ax.legend();ax.axhline(0,lw=.6,color='gray')
-    panels('01_fsg','Failure selection gain over the random candidate',lambda ax,i:bar(ax,[100*meas(m,SPLITS[i],'top1_gain') for m in METHODS],'FSG (pp)'))
+    def across_seeds(ax,i,k,factor,ylabel):
+        bar(ax,[factor*meas(m,SPLITS[i],k) for m in METHODS],ylabel)
+        for j,m in enumerate(METHODS):
+            items=[r['metrics'][k] for r in seedd if r['method']==m and r['split']==SPLITS[i]]
+            off=np.linspace(-.12,.12,len(items)) if len(items)>1 else np.zeros(1)
+            ax.scatter(j+off,[factor*v for v in items],s=16,facecolor='white',edgecolor='#222831',linewidth=.8,zorder=3)
+    panels('01_fsg','Failure selection gain over random · dots are training seeds',lambda ax,i:across_seeds(ax,i,'top1_gain',100,'FSG (pp)'))
     panels('02_correlations','Within-anchor raw Q ranking',lambda ax,i:multi(ax,MAIN[:2],['Q-D','Q-F'],i,'Spearman ρ'))
     panels('03_topk','Top-K failure selection',lambda ax,i:multi(ax,['top1_gain','top4_gain','top8_gain'],['K=1','K=4','K=8'],i,'Gain (pp)',100))
+    heat_limit=max(1.,max(100*abs(v['top1_gain']) for a,b in comparisons() if a in ('negative_0.1','positive_0.1') for sp in SPLITS for v in pairs[a+'__'+b][sp]['per_anchor'].values()))
     def heat(ax,i):
         sp=SPLITS[i];pairs4=[(a,b) for a,b in comparisons() if a.startswith('negative_') or a.startswith('positive_')]
         scenes=list(next(iter(pairs.values()))[sp]['per_anchor'])
         matrix=[[100*pairs[a+'__'+b][sp]['per_anchor'][sid]['top1_gain'] for sid in scenes] for a,b in pairs4]
-        im=ax.imshow(matrix,aspect='auto',cmap='RdBu_r',vmin=-100,vmax=100);ax.set_xticks(range(len(scenes)),scenes,rotation=45,ha='right')
+        im=ax.imshow(matrix,aspect='auto',cmap='RdBu_r',vmin=-heat_limit,vmax=heat_limit);ax.set_xticks(range(len(scenes)),scenes,rotation=45,ha='right')
         ax.set_yticks(range(len(matrix)),[SHORT[METHODS.index(a)]+' − '+SHORT[METHODS.index(b)] for a,b in pairs4]);ax.figure.colorbar(im,ax=ax,label='Δ FSG (pp)')
     panels('04_anchor','Paired FSG differences by scene',heat)
     panels('05_halves','Same learned actions in two continuation halves',lambda ax,i:multi(ax,['half1_top1_gain','half2_top1_gain'],['First four','Last four'],i,'FSG (pp)',100))
@@ -101,7 +108,7 @@ def report():
         ax.set(xlabel='Training step',ylabel='Gradient cosine' if gradient else 'MC return RMSE');ax.legend(fontsize=7,ncol=2)
     panels('08_rmse','MC fitting across checkpoints',lambda ax,i:curve(ax,i),['Train','Validation'])
     panels('09_gradient','Assigned geometry versus MC gradient',lambda ax,i:curve(ax,i,True),['Negative direction','Positive direction'])
-    panels('10_spread','Within-state Q range normalized by fixed train-return SD',lambda ax,i:bar(ax,[meas(m,SPLITS[i],'spread_fixed_scale') for m in METHODS],'Q range / target SD'))
+    panels('10_spread','Within-state Q range normalized by fixed train-return SD',lambda ax,i:across_seeds(ax,i,'spread_fixed_scale',1,'Q range / target SD'))
     runs=[data(p) for p in ROOT.glob('*/training/*/*/complete.json')];assert len(runs)==12
     logdir=REPORT/'logs';logdir.mkdir(exist_ok=True)
     for p in (ROOT/'logs').glob('*.log'):shutil.copyfile(p,logdir/p.name)
