@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import sys
+import time
 from pathlib import Path
 
 import numpy as np
@@ -140,6 +141,7 @@ def score_items(model, items, kind):
 
 
 def evaluate(args):
+    started = time.perf_counter()
     manifest = json.loads(args.manifest.read_text())
     oracle = manifest['oracle']
     plan_path = Path(oracle['anchor_plan'])
@@ -192,7 +194,8 @@ def evaluate(args):
                   checkpoint=str(args.checkpoint), checkpoint_sha256=sha256(args.checkpoint),
                   anchor_plan_sha256=oracle['anchor_plan_sha256'],
                   anchor_count=len(rows), candidate_count=32, continuation_count=8,
-                  summary=macro([row['metrics'] for row in rows]), anchors=rows)
+                  summary=macro([row['metrics'] for row in rows]), anchors=rows,
+                  elapsed_seconds=time.perf_counter() - started)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output.with_suffix(args.output.suffix + '.tmp')
     temporary.write_text(json.dumps(result, indent=2) + '\n')

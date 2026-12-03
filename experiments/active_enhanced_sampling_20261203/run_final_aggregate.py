@@ -8,6 +8,8 @@ from pathlib import Path
 from .aggregate_oracle import run as aggregate
 from .render_tables import run as render_tables
 from .render_figures import run as render_figures
+from .checkpoint_manifest import run as checkpoint_manifest
+from .resource_manifest import run as resource_manifest
 
 
 def wait_for_phase7(pid):
@@ -37,3 +39,5 @@ if __name__ == '__main__':
     aggregate(args)
     render_tables(args)
     render_figures(args)
+    checkpoint_manifest(args)
+    resource_manifest(args)
