@@ -21,7 +21,8 @@ def estimate(rows):
                 lifted_both=sum(r['geometry']['lift_count']==2 for r in rows),
                 terminal_placed_mean=mean([r['geometry']['terminal_placed'] for r in rows]),
                 failure_modes=dict(Counter(r['failure'] for r in rows if not r['success'])),
-                initial_live_vs_shared_pool_max_abs=max((r['first_live_pool_max_abs_error'] for r in rows if r['first_live_pool_max_abs_error'] is not None),default=None))
+                initial_observation_matches=sum(r['initial_observation_match'] for r in rows),
+                initial_pool_matches=sum(r['initial_candidate_pool_match'] is True for r in rows) if any(r['initial_candidate_pool_match'] is not None for r in rows) else None)
 
 def summarize(rows):
     ids=[r['scene_seed'] for r in rows['native']]

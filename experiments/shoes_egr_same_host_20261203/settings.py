@@ -76,6 +76,6 @@ def preflight():
           seed=2042,step=10000,weight=.1,direction='negative',horizon=10,candidates=32,gamma=.9,
           scoring='raw discounted failure propensity; max and min at every decision',
           actor=str(spec['checkpoint']),discriminator_sha256=digest(d),smoke_scene=seed,fixed_feature_q_max_abs_error=error,
-          initial_candidates='Use the 32 original Ubuntu SFT candidates at identical initial RGB and joint state. Also regenerate the live first pool, verify noise hashes and record the maximum difference. All later decisions sample from their actual live state.',
+          initial_candidates='Generate all 32 candidates on each live observation including the first. Share the same deterministic per-scene, per-query candidate noise. Record initial observation and pool hash agreement.',
           arms=list(ARM_SPECS),bootstrap={'unit':'scene','seed':42,'replicates':10000},
           training_environment_interactions=0,additional_eval_episodes=200))

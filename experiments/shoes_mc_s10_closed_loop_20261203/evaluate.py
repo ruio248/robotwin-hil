@@ -46,7 +46,7 @@ def load_historical_model(path):
 
 
 class Recorder:
-    def __init__(self, folder, mode, ev, model_loader=load_historical_model, initial_pool=None):
+    def __init__(self, folder, mode, ev, model_loader=load_historical_model):
         self.folder, self.mode, self.ev = folder, mode, ev
         self.seeds = {row['scene_seed'] for row in read(folder / 'scenes.json')['episodes']}
         path, _, spec = assets()
@@ -54,7 +54,6 @@ class Recorder:
         self.model = None
         if mode in ('max', 'min'):
             self.model, self.checkpoint_hash = model_loader(path)
-        self.initial_pool = initial_pool
 
     def begin(self, seed):
         self.seed = seed
@@ -125,12 +124,6 @@ class Recorder:
             self.ev.normalize_action_chunk(a), source, 'joint') for a in actions])
         assert chunks.shape == (32, 10, 14) and np.isfinite(chunks).all()
         extra = {}
-        if index == 0 and self.initial_pool is not None:
-            original = self.initial_pool(self.seed, self.initial_hash, noise)
-            extra['first_live_pool_max_abs_error'] = float(np.max(np.abs(original - chunks)))
-            extra['first_live_pool_sha256'] = hashlib.sha256(chunks.tobytes()).hexdigest()
-            chunks = original
-            actions = chunks.tolist()
         if self.model is None:
             pick = random_selection_index(self.seed, index)
         else:
@@ -142,7 +135,7 @@ class Recorder:
              candidate_sha256=hashlib.sha256(chunks.tobytes()).hexdigest(), noise_sha256=noise, **extra)
         return actions[pick]
 
-def main(model_loader=load_historical_model, initial_pool=None):
+def main(model_loader=load_historical_model):
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument('--folder', type=Path, required=True)
     parser.add_argument('--mode', choices=MODES, required=True)
@@ -151,7 +144,7 @@ def main(model_loader=load_historical_model, initial_pool=None):
     import eval_fixed100 as ev
     from client_server.ws.model_client import WsModelClient
     torch.set_num_threads(3)
-    recorder = Recorder(args.folder, args.mode, ev, model_loader, initial_pool)
+    recorder = Recorder(args.folder, args.mode, ev, model_loader)
     create = ev.class_decorator
     ev.class_decorator = lambda task: recorder.attach(create(task))
     call = WsModelClient.call

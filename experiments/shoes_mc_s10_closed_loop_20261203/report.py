@@ -89,11 +89,13 @@ def audit(batch_indices=range(10), arms=None, diagnostics=False):
                     assert int(z['shoe_id']) == expected['shoe_id']
                     assert bool(z['success']) == bool(ep['success']) and (ep['success'] or steps == 600)
                     init = str(z['initial_observation'])
-                    assert keys.setdefault(seed, init) == init
+                    initial_observation_match = keys.setdefault(seed, init) == init
+                    if not diagnostics or label in MODES:
+                        assert initial_observation_match
                     motion = low_motion_fraction(z['joint'])
                     gps = geometry(z['pose'], z['grippers_open'])
                 spreads = []
-                first_live_pool_error = None
+                initial_candidate_pool_match = None
                 for j, query in enumerate(ep['queries']):
                     assert j == query['query_index'] and query['policy_steps_before_query'] == 10*j
                     assert query['executed_actions'] == min(10, steps - 10*j)
@@ -103,10 +105,11 @@ def audit(batch_indices=range(10), arms=None, diagnostics=False):
                             assert len(noise) == 8 and noises.setdefault((seed, j), noise) == noise
                             if diagnostics and 'scores' in pool:
                                 spreads.append(float(np.ptp(pool['scores'])))
-                            if diagnostics and j == 0 and 'first_live_pool_max_abs_error' in pool:
-                                first_live_pool_error = float(pool['first_live_pool_max_abs_error'])
                             if j == 0:
-                                assert pools.setdefault(seed, str(pool['candidate_sha256'])) == str(pool['candidate_sha256'])
+                                pool_hash = str(pool['candidate_sha256'])
+                                initial_candidate_pool_match = pools.setdefault(seed, pool_hash) == pool_hash
+                                if not diagnostics or label in MODES:
+                                    assert initial_candidate_pool_match
                             if mode == 'random':
                                 assert int(pool['selected']) == random_selection_index(seed, j)
                 with torch.inference_mode():
@@ -120,7 +123,8 @@ def audit(batch_indices=range(10), arms=None, diagnostics=False):
                     low_motion_fraction=motion, failure=failure(gps, ep['success'])))
                 if diagnostics:
                     cohorts[label][-1].update(candidate_q_spreads=spreads,
-                                              first_live_pool_max_abs_error=first_live_pool_error)
+                                              initial_observation_match=initial_observation_match,
+                                              initial_candidate_pool_match=initial_candidate_pool_match)
     assert len(keys) == len(pools) == len(batch_indices) * 10
     return cohorts
 
