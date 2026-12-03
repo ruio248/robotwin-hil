@@ -56,15 +56,20 @@ def audit_episode(cohort,mode,seed):
 
 def smoke_check(modes):
     ranks={m:Counter() for m in modes}
+    provenance=[]
     for seed in SMOKE_SEEDS:
         eps=[audit_episode('smoke',m,seed) for m in modes]
         assert len({e['decisions'][0]['observation_sha256'] for e in eps})==1
         assert len({e['decisions'][0]['pool_sha256'] for e in eps if e['mode']!='native'})==1
-        for e in eps:ranks[e['mode']].update(d['rank'] for d in e['decisions'])
+        for e in eps:
+            ranks[e['mode']].update(d['rank'] for d in e['decisions'])
+            provenance.append(dict(mode=e['mode'],seed=seed,official_success=e['success'],steps=e['steps'],
+                decisions=len(e['decisions']),instruction=e['instruction'],trajectory_sha256=e['trajectory_sha256'],
+                max_candidate_action_range=max(r['candidate_max_action_range'] for r in e['decisions'])))
     for m,k in [('top4',4),('top8',8)]:
         assert set(ranks[m])==set(range(1,k+1))
     write(REPORT/'SMOKE.json',dict(episodes=len(SMOKE_SEEDS)*len(modes),seeds=SMOKE_SEEDS,separate_from_formal=True,
-        ranks={m:dict(r) for m,r in ranks.items()},selection_simulation=check(),initial_observations_and_pools_match=True))
+        ranks={m:dict(r) for m,r in ranks.items()},selection_simulation=check(),trials=provenance,initial_observations_and_pools_match=True))
 
 def batch(cohort,mode,seeds):
     todo=[s for s in seeds if not (ROOT/cohort/mode/str(s)/'episode.json').is_file()]

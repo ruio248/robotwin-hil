@@ -7,7 +7,7 @@ from collections import Counter,defaultdict
 from pathlib import Path
 import numpy as np
 from metrics import describe, paired, wilson, STAGES, PAIRS
-from run import audit_episode
+from run import audit_episode, smoke_check
 from settings import *
 
 LABEL={'native':'Native SFT','random':'Random-32','max':'EGR− Max','min':'EGR− Min','top4':'EGR− Top-4','top8':'EGR− Top-8'}
@@ -38,6 +38,7 @@ def report():
     complete=read(ROOT/'evaluation_complete.json')
     modes=complete['modes']
     if 'random' not in modes:raise ValueError('The historical gate observed for this run requires JG local controls.')
+    smoke_check(modes)
     scenes=read(REPORT/'SCENE_MANIFEST.json')['episodes'];seeds=[r['scene_seed'] for r in scenes]
     assert len(seeds)==len(set(seeds))==100 and complete['episodes']==100*len(modes)
     cohorts={};stats={};trend={};stages={};rank_tables={};init_obs={};initial_pools={};shared_noise={}
