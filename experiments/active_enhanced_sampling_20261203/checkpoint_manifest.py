@@ -38,6 +38,13 @@ def run(args):
         add_checkpoint(rows, 'shoes_matched_mc_only_10k', control['seed'],
                        control['checkpoint'], control['checkpoint_sha256'],
                        report / 'MC_MATCHED_CONTROL_AUDIT.json')
+    phase6_source = report / 'phase6/PHASE6_COMPLETE.json'
+    phase6 = json.loads(phase6_source.read_text())
+    if len(phase6['fixed10k_failure_q']) != 3:
+        raise ValueError('Failure Q fixed-10k controls incomplete')
+    for control in phase6['fixed10k_failure_q']:
+        add_checkpoint(rows, 'shoes_failure_q_fixed10k', control['seed'],
+                       control['checkpoint'], control['checkpoint_sha256'], phase6_source)
     sources = (('phase2', 'phase2/training/*.json'),
                ('phase4', 'phase4/training/*.json'),
                ('phase5', 'phase5/training/*.json'),

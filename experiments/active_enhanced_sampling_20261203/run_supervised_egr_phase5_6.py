@@ -8,6 +8,8 @@ import sys
 import time
 from pathlib import Path
 
+import torch
+
 
 SEEDS = (1042, 2042, 3042)
 
@@ -149,6 +151,16 @@ def run(args):
                   seeds=list(SEEDS), training_steps=10000,
                   matched_mc_only=control_records, mc_egr=joint_records)
     atomic_json(args.report_root / 'phase5/PHASE5_COMPLETE.json', phase5)
+    failure_controls = []
+    for seed in SEEDS:
+        checkpoint = args.output_root / 'q' / str(seed) / 'checkpoint_10000.pt'
+        saved = torch.load(checkpoint, map_location='cpu', weights_only=False)
+        if (saved['kind'] != 'q' or saved['seed'] != seed or saved['step'] != 10000
+                or saved['source_hash'] != sha256(args.asset_manifest)):
+            raise ValueError(f'Failure Q fixed-10k control changed: {seed}')
+        failure_controls.append(oracle_pair(
+            args, 'phase6', 'q', seed, 10000, checkpoint,
+            'Phase 2 executed-label Failure Q fixed 10000-step matched control'))
     failure_records = [train_and_score(args, 'phase6', 'failure_egr', seed, cache_manifest)
                        for seed in SEEDS]
     atomic_json(args.report_root / 'phase6/PHASE6_COMPLETE.json',
@@ -156,6 +168,7 @@ def run(args):
                      phase5_complete_sha256=sha256(args.report_root / 'phase5/PHASE5_COMPLETE.json'),
                      cache_manifest_sha256=sha256(cache_manifest),
                      seeds=list(SEEDS), training_steps=10000,
+                     fixed10k_failure_q=failure_controls,
                      failure_egr=failure_records))
 
 

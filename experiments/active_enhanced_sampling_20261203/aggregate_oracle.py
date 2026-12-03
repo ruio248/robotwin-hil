@@ -14,6 +14,7 @@ METRICS = ('qd_spearman', 'qf_spearman', 'failure_selection_gain',
            'max_minus_min_failure', 'learned_q_range', 'action_r2')
 SPECS = (
     ('failure_q', 'phase2', 'q', None),
+    ('failure_q_fixed10k', 'phase6', 'q', None),
     ('failure_v', 'phase2', 'v', None),
     ('egr_only', 'phase4', 'egr', None),
     ('mc_only_matched', 'phase5', 'mc_control', None),
@@ -111,7 +112,7 @@ def run(args):
     models = {name: summarize_method(report, phase, kind, head)
               for name, phase, kind, head in SPECS}
     comparisons = {}
-    for name, control in (('failure_egr', 'failure_q'),
+    for name, control in (('failure_egr', 'failure_q_fixed10k'),
                           ('mc_egr', 'mc_only_matched'),
                           ('full_fusion', 'dual_no_egr_fusion')):
         comparisons[f'{name}_minus_{control}'] = {

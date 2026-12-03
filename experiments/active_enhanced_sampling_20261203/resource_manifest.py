@@ -36,8 +36,8 @@ def oracle_wall_seconds(report):
         if elapsed is None or elapsed < 0:
             raise ValueError(f'Missing Oracle timing: {path}')
         rows.append(dict(path=str(path), seconds=elapsed, device='cpu'))
-    if len(rows) != 48:
-        raise ValueError(f'Expected 48 new Oracle stage evaluations, got {len(rows)}')
+    if len(rows) != 54:
+        raise ValueError(f'Expected 54 new Oracle stage evaluations, got {len(rows)}')
     return dict(total_seconds=sum(row['seconds'] for row in rows), records=rows)
 
 

@@ -9,6 +9,7 @@ METHODS = (
     ('Historical MC Q S10 (step 5000)', 'historical'),
     ('Matched MC only (step 10000)', 'mc_only_matched'),
     ('Failure Q', 'failure_q'),
+    ('Failure Q fixed 10k control', 'failure_q_fixed10k'),
     ('Failure V', 'failure_v'),
     ('EGR only', 'egr_only'),
     ('MC Q + EGR', 'mc_egr'),

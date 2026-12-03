@@ -30,7 +30,7 @@ def cup_success(phase1, output):
 
 
 def oracle_ranking(aggregate, output):
-    methods = (('Matched MC', 'mc_only_matched'), ('Failure Q', 'failure_q'),
+    methods = (('Matched MC', 'mc_only_matched'), ('Failure Q 10k', 'failure_q_fixed10k'),
                ('EGR only', 'egr_only'), ('MC + EGR', 'mc_egr'),
                ('Failure + EGR', 'failure_egr'), ('Dual fusion', 'dual_no_egr_fusion'),
                ('Full fusion', 'full_fusion'))
