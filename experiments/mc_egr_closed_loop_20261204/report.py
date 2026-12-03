@@ -1,6 +1,7 @@
 """Audit the complete 600-episode local comparison and export measured reports."""
 import gzip
 import json
+import re
 import shutil
 from collections import Counter,defaultdict
 from pathlib import Path
@@ -104,6 +105,19 @@ def report():
         smoke_environment_steps=sum(e['steps'] for e in smoke),formal_gpu_episode_hours=wall([e for rows in cohorts.values() for e in rows]),
         smoke_gpu_episode_hours=wall(smoke),gpu_hours_definition='one JG GPU multiplied by measured serial per-episode wall time, setup through artifact write; actor serving and simulator overlap',
         formal_actor_seconds=sum(s['actor_seconds'] for s in stats.values()),formal_scoring_seconds=sum(s['score_seconds'] for s in stats.values()))
+    ledger=[]
+    for log in sorted((ROOT/'logs').glob('*.log')):
+        match=re.fullmatch(r'(formal|smoke)_([a-z0-9]+)_(\d+)_(\d+)\.log',log.name)
+        if match is None:continue
+        start=int(match[4])/1e9
+        body=log.read_text(errors='replace')
+        stop=log.stat().st_mtime
+        ledger.append(dict(log=log.name,sha256=digest(log),cohort=match[1],mode=match[2],start_unix=start,
+            end_unix=stop,wall_s=max(0.,stop-start),committed_episodes=body.count('COMMITTED ')))
+    resources['worker_wall_ledger']=ledger
+    resources['formal_gpu_worker_hours']=sum(x['wall_s'] for x in ledger if x['cohort']=='formal')/3600
+    resources['smoke_gpu_worker_hours_including_debug']=sum(x['wall_s'] for x in ledger if x['cohort']=='smoke')/3600
+    resources['worker_hours_definition']='serial one-GPU worker wall time from per-worker dispatch timestamp to final log write, including worker startup and failed/retried attempts'
     write(REPORT/'RESOURCE_MANIFEST.json',resources)
     from figures import figures
     figures(stats,cohorts,pairs,trend,stages,oracle,REPORT)
