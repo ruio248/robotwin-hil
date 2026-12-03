@@ -39,10 +39,14 @@ class CupBatchTest(unittest.TestCase):
             root = Path(folder)
             (root / 'trace').mkdir()
             (root / 'trace' / 'manifest.json').write_text('{"status":"error"}')
+            (root / 'pools').mkdir()
+            (root / 'pools' / 'old.npz').write_bytes(b'old candidates')
             archived = archive_incomplete_trace(root)
             self.assertEqual(archived.name, 'trace_failed_00')
             self.assertFalse((root / 'trace').exists())
             self.assertTrue((archived / 'manifest.json').is_file())
+            self.assertFalse((root / 'pools').exists())
+            self.assertEqual((root / 'pools_failed_00/old.npz').read_bytes(), b'old candidates')
 
     def test_evaluator_paths_are_absolute_across_runtime_cwd(self):
         with tempfile.TemporaryDirectory() as folder:

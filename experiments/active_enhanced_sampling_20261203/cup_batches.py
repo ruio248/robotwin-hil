@@ -81,13 +81,18 @@ def make_eval_command(folder, batch_manifest, port, count, mode='native',
 def archive_incomplete_trace(folder):
     folder = Path(folder)
     trace = folder / 'trace'
-    if not trace.exists():
+    pools = folder / 'pools'
+    if not trace.exists() and not pools.exists():
         return None
     index = 0
-    while (folder / f'trace_failed_{index:02d}').exists():
+    while ((folder / f'trace_failed_{index:02d}').exists()
+           or (folder / f'pools_failed_{index:02d}').exists()):
         index += 1
     archived = folder / f'trace_failed_{index:02d}'
-    trace.rename(archived)
+    if trace.exists():
+        trace.rename(archived)
+    if pools.exists():
+        pools.rename(folder / f'pools_failed_{index:02d}')
     return archived
 
 
