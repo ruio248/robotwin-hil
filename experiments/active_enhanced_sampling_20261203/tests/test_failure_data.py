@@ -1,4 +1,5 @@
 import json
+import hashlib
 import sys
 import tempfile
 import unittest
@@ -28,8 +29,10 @@ class FailureDataTest(unittest.TestCase):
             write_episode(success, 101, True, [0, 10, 20])
             write_episode(failure, 102, False, [0, 10, 20, 30])
             source = {'shoes': {'d100_source': {
-                '101': {'path': str(success), 'split': 'train', 'success': True},
-                '102': {'path': str(failure), 'split': 'validation', 'success': False},
+                '101': {'path': str(success), 'sha256': hashlib.sha256(success.read_bytes()).hexdigest(),
+                        'split': 'train', 'success': True},
+                '102': {'path': str(failure), 'sha256': hashlib.sha256(failure.read_bytes()).hexdigest(),
+                        'split': 'validation', 'success': False},
             }}}
             manifest = tmp_path / 'manifest.json'
             manifest.write_text(json.dumps(source))
@@ -44,6 +47,10 @@ class FailureDataTest(unittest.TestCase):
             self.assertEqual(validation['failure'].tolist(), [1, 1, 1])
             self.assertEqual(validation['episode_ids'].tolist(), [102, 102, 102])
             self.assertTrue(np.allclose(train['remaining_time'], [1.0, 1-10/600]))
+            with failure.open('ab') as stream:
+                stream.write(b'changed')
+            with self.assertRaisesRegex(ValueError, 'source changed'):
+                load_failure_rows(manifest, 'validation')
 
 
 if __name__ == '__main__':

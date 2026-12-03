@@ -1,6 +1,7 @@
 """Executed-chunk Failure Q inputs from the frozen shoes D100 archive."""
 
 import json
+import hashlib
 from pathlib import Path
 
 import numpy as np
@@ -16,6 +17,12 @@ def load_failure_rows(manifest_path, split):
         raise ValueError(f'No {split} episodes')
     fields = {key: [] for key in ('features', 'state', 'actions', 'remaining_time', 'failure', 'episode_ids')}
     for seed, source in sorted(entries):
+        digest = hashlib.sha256()
+        with Path(source['path']).open('rb') as stream:
+            for block in iter(lambda: stream.read(8 * 1024 * 1024), b''):
+                digest.update(block)
+        if digest.hexdigest() != source['sha256']:
+            raise ValueError(f'D100 source changed: {seed}')
         with np.load(source['path']) as episode:
             assert int(episode['scene_seed']) == seed
             success = bool(episode['success'])
