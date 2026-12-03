@@ -51,14 +51,22 @@ def gradient_diagnostic(model, mc, geo, delta, direction, weight):
                 weighted_geometry_grad_norm=(weight*m).item(), total_grad_norm=(g+weight*h).norm().item(),
                 cosine=float((g@h)/(n*m)) if n*m>0 else None,diagnostic_mc_mse=a.item(),diagnostic_geometry_loss=b.item())
 
-def train(direction,weight,seed,aligned=False):
+def train(direction,weight,seed,aligned=False,*, distance_permutation=None, output_root=None):
+    # A shuffled-label run has its own output tree and uses the original validation labels.
+    shuffled = distance_permutation is not None
+    if shuffled and (output_root is None or aligned or weight != .1):
+        raise ValueError('A shuffled run requires an isolated output root, original H10 data and λ=.1')
+    run_root = ROOT if output_root is None else output_root
+    model_root = MODELS if output_root is None else run_root/'training'
     config=data(REPORT/'CONFIG_MANIFEST.json')
-    assert seed in SEEDS and ([direction,weight] in config['phase1_and_2_grid'] or aligned and weight==.1)
-    path=MODELS/tag(direction,weight,aligned)/str(seed)
+    assert seed in SEEDS and ([direction,weight] in config['phase1_and_2_grid'] or aligned and weight==.1 or shuffled and direction in ('negative','positive'))
+    path=model_root/tag(direction,weight,aligned)/str(seed)
     path.mkdir(exist_ok=True,parents=True)
     if (path/'complete.json').exists():
         old=data(path/'complete.json')
         assert sha(path/'checkpoint_10000.pt')==old['sha256']
+        if shuffled:
+            assert old['permutation_sha256']==sha(distance_permutation)
         return
     torch.set_num_threads(4)
     random.seed(seed)
@@ -67,6 +75,9 @@ def train(direction,weight,seed,aligned=False):
     torch.cuda.manual_seed_all(seed)
     train_mc,train_g=tensors('train',aligned)
     val_mc,val_g=tensors('validation',aligned)
+    if shuffled:
+        permutation=torch.as_tensor(np.load(distance_permutation),dtype=torch.int64,device='cuda')
+        train_g['distances']=torch.gather(train_g['distances'],1,permutation)
     # The historical trainer instantiates the frozen D once per split before Q initialization.
     for _ in range(2):
         mlp(1550)
@@ -75,6 +86,8 @@ def train(direction,weight,seed,aligned=False):
     optimizer=torch.optim.AdamW(model.parameters(),lr=1e-4,weight_decay=1e-4)
     delta=data(REPORT/'TIME_ALIGNMENT.json')['aligned_margin'] if aligned else config['delta']
     lock=dict(config_sha=sha(REPORT/'CONFIG_MANIFEST.json'),seed=seed,direction=direction,weight=weight,aligned=aligned,delta=delta)
+    if shuffled:
+        lock['permutation_sha256']=sha(distance_permutation)
     view=RiskView(model,direction=='negative')
     fixed=config['fixed_diagnostic_batches']['train']
     fixed_mc=subset(train_mc,fixed['executed'])
@@ -101,9 +114,9 @@ def train(direction,weight,seed,aligned=False):
         torch.nn.utils.clip_grad_norm_(model.parameters(),1.,error_if_nonfinite=True)
         optimizer.step()
         if step==1 or step%250==0:
-            save(ROOT/'progress.json',dict(phase=3 if aligned else 1 if direction=='positive' and weight==.1 else 2,
+            save(run_root/'progress.json',dict(phase=3 if aligned else 1 if direction=='positive' and weight==.1 else 2,
                  configuration=tag(direction,weight,aligned),seed=seed,step=step,total_steps=10000,
-                 completed_training_runs=len(list(MODELS.glob('*/*/complete.json'))),updated_unix=time.time()))
+                 completed_training_runs=len(list(model_root.glob('*/*/complete.json'))),updated_unix=time.time()))
         if step in STEPS:
             row=dict(step=step,train=supervised_metrics(model,train_mc,'mc_egr'),
                      validation=supervised_metrics(model,val_mc,'mc_egr'),
