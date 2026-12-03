@@ -4,18 +4,20 @@ import argparse
 import json
 from pathlib import Path
 
+from .cup_batches import batches, complete_batch
 from .render_tables import training_costs
 from .run_supervised_egr_phase5_6 import atomic_json
 
 
 def cup_batch_wall_hours(phase1, mode):
+    scenes = json.loads((phase1.parent / 'CUP_SCENES_PROPOSED.json').read_text())['episodes']
+    groups = batches(scenes)
     rows = []
     for index in range(10):
         folder = phase1 / 'formal' / mode / f'batch_{index:02d}'
         start = folder / 'command.json'
         end = folder / 'trace/manifest.json'
-        manifest = json.loads(end.read_text())
-        if manifest['status'] != 'complete' or len(manifest['episodes']) != 10:
+        if not complete_batch(folder, groups[index]):
             raise ValueError(f'Cup batch incomplete: {folder}')
         duration = end.stat().st_mtime - start.stat().st_mtime
         if duration <= 0:
