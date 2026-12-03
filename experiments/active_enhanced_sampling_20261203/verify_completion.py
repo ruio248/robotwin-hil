@@ -101,6 +101,14 @@ def verify(args):
         path = report / relative
         if not path.is_file() or not path.stat().st_size:
             raise ValueError(f'Missing final deliverable: {path}')
+    report_text = (report / 'REPORT.md').read_text()
+    headings = ('## Methods and frozen assets', '## Cup closed-loop results',
+                '## Shoes Oracle results', '## Answers to the nine research questions',
+                '## Costs', '## Limitations', '## Reproducibility')
+    if (any(heading not in report_text for heading in headings)
+            or any(f'\n{index}. ' not in report_text for index in range(1, 10))
+            or any(marker in report_text for marker in ('TODO', 'TBD', 'PENDING'))):
+        raise ValueError('Final report is missing required analysis or contains placeholders')
     checks['report_and_figures'] = 'verified'
     atomic_json(report / 'COMPLETION_AUDIT.json',
                 dict(status='all_local_deliverables_verified', checks=checks,
