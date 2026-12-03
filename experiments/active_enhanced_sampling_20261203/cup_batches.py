@@ -47,15 +47,26 @@ def complete_batch(root, scenes):
         return False
 
 
-def make_eval_command(folder, batch_manifest, port, count, mode='native'):
+def make_eval_command(folder, batch_manifest, port, count, mode='native',
+                      checkpoint=None, selected=None):
     folder = Path(folder).resolve()
     batch_manifest = Path(batch_manifest).resolve()
-    if mode not in ('native', 'random'):
+    if mode not in ('native', 'random', 'max', 'min'):
         raise ValueError(f'Unsupported cup mode: {mode}')
-    entry = ([str(RUNTIME / 'scripts/eval_fixed100.py')] if mode == 'native'
-             else [str(Path(__file__).with_name('cup_random_eval.py')),
-                   '--evaluator', str(RUNTIME / 'scripts/eval_fixed100.py'),
-                   '--pools', str(folder / 'pools')])
+    if mode == 'native':
+        entry = [str(RUNTIME / 'scripts/eval_fixed100.py')]
+    elif mode == 'random':
+        entry = [str(Path(__file__).with_name('cup_random_eval.py')),
+                 '--evaluator', str(RUNTIME / 'scripts/eval_fixed100.py'),
+                 '--pools', str(folder / 'pools')]
+    else:
+        if checkpoint is None or selected is None:
+            raise ValueError('MC Q cup evaluation requires a checkpoint and selection lock')
+        entry = [str(Path(__file__).with_name('cup_q_eval.py')),
+                 '--evaluator', str(RUNTIME / 'scripts/eval_fixed100.py'),
+                 '--pools', str(folder / 'pools'),
+                 '--mode', mode, '--checkpoint', str(Path(checkpoint).resolve()),
+                 '--selected', str(Path(selected).resolve())]
     return [str(SIM_PY), '-u', *entry,
             '--task_name', 'place_empty_cup', '--env_cfg_type', 'aloha_agilex',
             '--policy_name', 'Pi_05', '--host', '127.0.0.1', '--port', str(port),
@@ -94,13 +105,13 @@ def run(args):
     pending = [(index, group) for index, group in enumerate(groups)
                if not complete_batch(args.output / f'batch_{index:02d}', group)]
     if not pending:
-        print('all 100 Native cup episodes already verified', flush=True)
+        print(f'all 100 {args.mode} cup episodes already verified', flush=True)
         return
     if port_open(args.port):
         raise RuntimeError(f'Actor port {args.port} already in use')
     server = None
     try:
-        if args.mode == 'random':
+        if args.mode in ('random', 'max', 'min'):
             os.environ['SUPPORT_FIXED_FLOW'] = '1'
         server = start_server('place_empty_cup', dict(SPECS['place_empty_cup'], port=args.port), args.output)
         if server is None:
@@ -112,7 +123,9 @@ def run(args):
             batch_manifest = folder / 'scenes.json'
             payload = dict(source, episodes=group)
             batch_manifest.write_text(json.dumps(payload, indent=2) + '\n')
-            argv = make_eval_command(folder, batch_manifest, args.port, len(group), mode=args.mode)
+            argv = make_eval_command(folder, batch_manifest, args.port, len(group),
+                                     mode=args.mode, checkpoint=args.checkpoint,
+                                     selected=args.selected)
             (folder / 'command.json').write_text(json.dumps(dict(
                 argv=argv, actor=str(ACTOR),
                 scene_manifest_sha256=hashlib.sha256(manifest_path.read_bytes()).hexdigest()), indent=2) + '\n')
@@ -135,6 +148,8 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--scenes', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--mode', choices=('native', 'random'), default='native')
+    parser.add_argument('--mode', choices=('native', 'random', 'max', 'min'), default='native')
+    parser.add_argument('--checkpoint', type=Path)
+    parser.add_argument('--selected', type=Path)
     parser.add_argument('--port', type=int, default=18947)
     run(parser.parse_args())

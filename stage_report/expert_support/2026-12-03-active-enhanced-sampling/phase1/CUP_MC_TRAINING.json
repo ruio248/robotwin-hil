@@ -1,0 +1,132 @@
+{
+  "status": "completed_user_authorized_cup_mc_training",
+  "exception_to_original_plan": "User authorized training a new cup MC Q S10 because no existing cup MC checkpoint was found.",
+  "task": "place_empty_cup",
+  "method": "MC Q",
+  "horizon": 10,
+  "stride": 10,
+  "source_policy": "frozen historical cup SFT",
+  "source_episodes": 20,
+  "training_episodes": 16,
+  "validation_episodes": 4,
+  "training_transitions": 395,
+  "validation_transitions": 128,
+  "source_files": 543,
+  "source_payload_sha256": "2ffadde8c164f9399503b3ee1635b785c45e27d6697ce54d521e3cc78ad2be3e",
+  "source_payload_hash_algorithm": "SHA-256 over ordered (8-byte big-endian relative-name length, UTF-8 relative path, raw file bytes) for each query and terminal file in trace manifest episode order",
+  "frozen_discriminator": "/hdd/robotwin-hil-worktrees/dagger-audit/outputs/occupancy_cup_paired_td_20261125/d.pt",
+  "reward": "min(softplus(-D(s_next)), 5)",
+  "gamma": 0.9,
+  "seed": 1042,
+  "updates": 10000,
+  "batch_size": 256,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "checkpoint_steps": [
+    1000,
+    3000,
+    5000,
+    10000
+  ],
+  "selected": {
+    "method": "mc",
+    "task": "place_empty_cup",
+    "seed": 1042,
+    "step": 10000,
+    "checkpoint": "outputs/active_enhanced_sampling_20261203/cup_mc/seed1042/q_10000.pt",
+    "checkpoint_sha256": "3c6a2b5b0e89d96c9bbef302320abc0f31164cbd1923ad7b2fd3b0da4ab45818",
+    "source_hashes": {
+      "rollout_manifest": "c45b13a76e0bc106ec063c384274f43aa79b220d8b992b5064f666cc0f3295e5",
+      "historical_training": "09bf87a1ea7469c99f6990039aad6960efa2cd62ad55742a236d223a078aaab3",
+      "discriminator": "e96721494302542f08fc9625151c2d5431a2235615ef5177d60ce1c5144d8d83",
+      "encoder": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "formal_scenes": "cf22378ba8cc3c51155161f1d7a630317ccc5d3adef7c42da72c61d8ba1d11d1"
+    },
+    "selection_rule": "minimum historical four-episode validation MC RMSE; earliest step on tie",
+    "validation": {
+      "mc_rmse": 15.426182746887207,
+      "episode_mean_rmse": 12.442156791687012,
+      "prediction_mean": 30.451391220092773,
+      "prediction_std": 12.963621139526367
+    }
+  },
+  "curve": [
+    {
+      "step": 1000,
+      "batch_mse": 224.23785400390625,
+      "train": {
+        "mc_rmse": 15.15345287322998,
+        "episode_mean_rmse": 8.101055145263672,
+        "prediction_mean": 20.201520919799805,
+        "prediction_std": 5.608591079711914
+      },
+      "validation": {
+        "mc_rmse": 20.147308349609375,
+        "episode_mean_rmse": 14.244571685791016,
+        "prediction_mean": 20.300199508666992,
+        "prediction_std": 4.102921962738037
+      },
+      "elapsed_seconds": 0.822864884044975
+    },
+    {
+      "step": 3000,
+      "batch_mse": 0.10931174457073212,
+      "train": {
+        "mc_rmse": 0.3871534466743469,
+        "episode_mean_rmse": 0.3613578677177429,
+        "prediction_mean": 30.181425094604492,
+        "prediction_std": 14.774877548217773
+      },
+      "validation": {
+        "mc_rmse": 15.567734718322754,
+        "episode_mean_rmse": 12.851831436157227,
+        "prediction_mean": 31.014806747436523,
+        "prediction_std": 13.216989517211914
+      },
+      "elapsed_seconds": 2.303078662022017
+    },
+    {
+      "step": 5000,
+      "batch_mse": 0.0250396765768528,
+      "train": {
+        "mc_rmse": 0.23442596197128296,
+        "episode_mean_rmse": 0.23440426588058472,
+        "prediction_mean": 30.31341552734375,
+        "prediction_std": 14.87718391418457
+      },
+      "validation": {
+        "mc_rmse": 15.528936386108398,
+        "episode_mean_rmse": 12.702104568481445,
+        "prediction_mean": 30.771568298339844,
+        "prediction_std": 13.120070457458496
+      },
+      "elapsed_seconds": 3.897380535956472
+    },
+    {
+      "step": 10000,
+      "batch_mse": 0.022331368178129196,
+      "train": {
+        "mc_rmse": 0.1457713395357132,
+        "episode_mean_rmse": 0.1499703824520111,
+        "prediction_mean": 30.368431091308594,
+        "prediction_std": 14.831780433654785
+      },
+      "validation": {
+        "mc_rmse": 15.426182746887207,
+        "episode_mean_rmse": 12.442156791687012,
+        "prediction_mean": 30.451391220092773,
+        "prediction_std": 12.963621139526367
+      },
+      "elapsed_seconds": 7.9209511580411345
+    }
+  ],
+  "limitations": [
+    "Only 16 training and four validation episodes.",
+    "The historical cup occupancy discriminator showed reward saturation and potential visual-source confounding.",
+    "Validation MC RMSE remains high despite very low training MC RMSE.",
+    "The new cup Q is not the previously retained shoes MC Q and was trained under an explicitly authorized protocol exception.",
+    "No formal 500000-series test episode was used for training or checkpoint selection."
+  ]
+}

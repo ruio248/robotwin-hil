@@ -140,3 +140,23 @@ def validate_random_pool(batch_root, episode):
                 or not np.allclose(actions[selected], executed, atol=1e-6, rtol=0)):
             raise ValueError(f'Random selected action does not match K32 pool: {seed}/{index}')
     return len(episode['queries'])
+
+
+def validate_q_pool(batch_root, episode, mode, checkpoint_sha256):
+    """Verify every MC Q extremum, model hash, and executed K32 action."""
+    if mode not in ('max', 'min') or len(checkpoint_sha256) < 1:
+        raise ValueError('Expected Max/Min mode and a frozen checkpoint hash')
+    count = validate_random_pool(batch_root, episode)
+    batch_root = Path(batch_root)
+    seed = int(episode['scene_seed'])
+    for query in episode['queries']:
+        index = int(query['query_index'])
+        with np.load(batch_root / 'pools' / f'scene_{seed}_query_{index:03d}.npz') as pool:
+            scores = np.asarray(pool['scores'])
+            selected = int(pool['selected'])
+            model_hash = str(pool['checkpoint_sha256'])
+        if (scores.shape != (32,) or not np.isfinite(scores).all()
+                or model_hash != checkpoint_sha256
+                or selected != (int(np.argmax(scores)) if mode == 'max' else int(np.argmin(scores)))):
+            raise ValueError(f'MC Q {mode} pool score or selection mismatch: {seed}/{index}')
+    return count

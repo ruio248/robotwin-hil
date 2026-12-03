@@ -22,6 +22,18 @@ class CupBatchTest(unittest.TestCase):
             argv = make_eval_command(root, root / 'scenes.json', 18947, 10, mode='random')
             self.assertTrue(any(str(part).endswith('cup_random_eval.py') for part in argv))
 
+    def test_mc_q_mode_binds_frozen_checkpoint_and_selection_lock(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            checkpoint = root / 'q_10000.pt'
+            selected = root / 'selected.json'
+            argv = make_eval_command(root, root / 'scenes.json', 18947, 10,
+                                     mode='max', checkpoint=checkpoint, selected=selected)
+            self.assertTrue(any(str(part).endswith('cup_q_eval.py') for part in argv))
+            self.assertEqual(argv[argv.index('--mode') + 1], 'max')
+            self.assertEqual(Path(argv[argv.index('--checkpoint') + 1]), checkpoint)
+            self.assertEqual(Path(argv[argv.index('--selected') + 1]), selected)
+
     def test_failed_attempt_is_preserved_before_retry(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

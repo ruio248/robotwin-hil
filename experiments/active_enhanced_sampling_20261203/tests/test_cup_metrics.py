@@ -7,7 +7,7 @@ import numpy as np
 
 from experiments.active_enhanced_sampling_20261203.cup_metrics import (
     attach_physics, load_mode, max_replay_query_error, paired_bootstrap_difference, summarize_success,
-    validate_random_pool)
+    validate_random_pool, validate_q_pool)
 
 
 class CupMetricsTest(unittest.TestCase):
@@ -37,6 +37,25 @@ class CupMetricsTest(unittest.TestCase):
             np.savez(root / 'trace/episodes/e0/query_0000.npz', absolute_joint_chunk=actions[7])
             with self.assertRaises(ValueError):
                 validate_random_pool(root, episode)
+
+    def test_q_pool_extremum_and_checkpoint_match_executed_trace(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'pools').mkdir()
+            (root / 'trace/episodes/e0').mkdir(parents=True)
+            actions = np.arange(32 * 10 * 14, dtype=np.float32).reshape(32, 10, 14)
+            scores = np.arange(32, dtype=np.float32)
+            np.savez(root / 'pools/scene_5_query_000.npz', actions=actions, scores=scores,
+                     selected=31, candidate_sha256=__import__('hashlib').sha256(actions.tobytes()).hexdigest(),
+                     checkpoint_sha256='fixed_q', scene_seed=5, query_index=0)
+            np.savez(root / 'trace/episodes/e0/query_0000.npz', absolute_joint_chunk=actions[31])
+            episode = dict(scene_seed=5, directory='episodes/e0',
+                           queries=[dict(query_index=0, file='query_0000.npz')])
+            self.assertEqual(validate_q_pool(root, episode, 'max', 'fixed_q'), 1)
+            with self.assertRaises(ValueError):
+                validate_q_pool(root, episode, 'min', 'fixed_q')
+            with self.assertRaises(ValueError):
+                validate_q_pool(root, episode, 'max', 'another_q')
 
     def test_physics_is_used_only_after_replay_validation(self):
         with tempfile.TemporaryDirectory() as folder:
