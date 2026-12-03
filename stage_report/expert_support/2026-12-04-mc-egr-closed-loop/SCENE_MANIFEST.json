@@ -1,0 +1,508 @@
+{
+  "task": "place_dual_shoes",
+  "task_config": "demo_clean",
+  "instruction_type": "seen",
+  "expert_check": false,
+  "episodes": [
+    {
+      "scene_seed": 620000,
+      "shoe_id": 2,
+      "instruction": "Move a pair of the shoe with textured brown sole into the orange cardboard shoe-box, left tips first."
+    },
+    {
+      "scene_seed": 620001,
+      "shoe_id": 1,
+      "instruction": "Arrange the two the white sneaker shoe, tips left, inside the smooth orange box for shoes."
+    },
+    {
+      "scene_seed": 620002,
+      "shoe_id": 6,
+      "instruction": "Place both items matching the comfortable white and red shoe in the smooth orange box for shoes, tip left when set."
+    },
+    {
+      "scene_seed": 620003,
+      "shoe_id": 1,
+      "instruction": "Position two the white shoe with rubber sole into the smooth bright orange box, shoe tips leftward."
+    },
+    {
+      "scene_seed": 620004,
+      "shoe_id": 5,
+      "instruction": "Use arms to lift two the dark shoe with grooves on sole, tips left, and set in the medium-sized box with Nike swoosh."
+    },
+    {
+      "scene_seed": 620005,
+      "shoe_id": 2,
+      "instruction": "Lift and put two the brown sole shoe in the orange Nike shoe-box with logo, tips left."
+    },
+    {
+      "scene_seed": 620006,
+      "shoe_id": 8,
+      "instruction": "Pick up two the lace-up red sports shoe together and place in the medium-sized box with Nike swoosh, tips left."
+    },
+    {
+      "scene_seed": 620008,
+      "shoe_id": 5,
+      "instruction": "Grasp two the shoe with thick rubber sole, tips aligned left, and place them in the rectangular orange shoe-box."
+    },
+    {
+      "scene_seed": 620009,
+      "shoe_id": 4,
+      "instruction": "Lift two the smooth green shoe with laces, ensure left tips, drop in the Nike-branded orange shoe-box."
+    },
+    {
+      "scene_seed": 620010,
+      "shoe_id": 2,
+      "instruction": "Move a pair of the white shoe into the bright orange shoe-box, left tips first."
+    },
+    {
+      "scene_seed": 620011,
+      "shoe_id": 7,
+      "instruction": "Hold two the rounded shoe with visible straps, tips left, and place in the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620012,
+      "shoe_id": 7,
+      "instruction": "Retrieve two the shoe with open straps, orienting tips left, and place in the shoe-box with Nike printed logo."
+    },
+    {
+      "scene_seed": 620013,
+      "shoe_id": 1,
+      "instruction": "Use both arms to place both items matching the shoe with curved sole into the rectangular orange shoe-box, tips left."
+    },
+    {
+      "scene_seed": 620014,
+      "shoe_id": 2,
+      "instruction": "Handle two the black-striped athletic shoe, tips directed left, and drop them into the medium-sized box with Nike swoosh."
+    },
+    {
+      "scene_seed": 620015,
+      "shoe_id": 4,
+      "instruction": "Set two the shoe with synthetic fabric body in the rectangular shoe-box with orange lid, tips pointing left."
+    },
+    {
+      "scene_seed": 620016,
+      "shoe_id": 1,
+      "instruction": "Place both items matching the rubber sole shoe in the orange shoe-box, tip left when set."
+    },
+    {
+      "scene_seed": 620018,
+      "shoe_id": 4,
+      "instruction": "Lay down two the green lace-up sneaker in the orange Nike shoe-box with logo, tips oriented left."
+    },
+    {
+      "scene_seed": 620019,
+      "shoe_id": 2,
+      "instruction": "Slide both the lace-up shoe into the medium orange box with smooth surface with tips pointing left."
+    },
+    {
+      "scene_seed": 620020,
+      "shoe_id": 2,
+      "instruction": "Place both items matching the lace-up black and white shoe into the orange cardboard shoe-box, ensure shoe tips face left."
+    },
+    {
+      "scene_seed": 620021,
+      "shoe_id": 4,
+      "instruction": "Pick up two the shoe with synthetic fabric body, tips left, and set them in the Nike-branded orange shoe-box."
+    },
+    {
+      "scene_seed": 620022,
+      "shoe_id": 4,
+      "instruction": "Place both items matching the shoe with thick ribbed sole inside the smooth bright orange box, make tips face left."
+    },
+    {
+      "scene_seed": 620023,
+      "shoe_id": 2,
+      "instruction": "Lay down two the brown sole shoe in the rectangular shoe-box with orange lid, tips oriented left."
+    },
+    {
+      "scene_seed": 620024,
+      "shoe_id": 0,
+      "instruction": "Ensure two the wearable foot protector shoe are in the rectangular orange shoe-box, tips facing left."
+    },
+    {
+      "scene_seed": 620025,
+      "shoe_id": 0,
+      "instruction": "Pick up two the wearable foot protector shoe and set them in the medium-sized box with Nike swoosh, tips left."
+    },
+    {
+      "scene_seed": 620026,
+      "shoe_id": 3,
+      "instruction": "Grasp two the sports shoe white and black, tips aligned left, and place them in the shoe-box with Nike printed logo."
+    },
+    {
+      "scene_seed": 620027,
+      "shoe_id": 0,
+      "instruction": "Handle two the wearable foot protector shoe, tips directed left, and drop them into the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620028,
+      "shoe_id": 2,
+      "instruction": "Pick up two the lace-up shoe, tips left, and set them in the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620029,
+      "shoe_id": 6,
+      "instruction": "Retrieve two the white sneaker with red accents, orienting tips left, and place in the orange shoe-box."
+    },
+    {
+      "scene_seed": 620030,
+      "shoe_id": 7,
+      "instruction": "Use arms to lift two the plastic brown shoe, tips left, and set in the medium-sized box with Nike swoosh."
+    },
+    {
+      "scene_seed": 620031,
+      "shoe_id": 0,
+      "instruction": "Grab a pair of the black and white shoe, tips left, put them into the shoe-box with Nike printed logo."
+    },
+    {
+      "scene_seed": 620032,
+      "shoe_id": 6,
+      "instruction": "Set two the rubber sole shoe into the bright orange shoe-box, align tips to the left."
+    },
+    {
+      "scene_seed": 620033,
+      "shoe_id": 6,
+      "instruction": "Lift two the medium-sized adult shoe, position them in the bright orange shoe-box, tips to the left."
+    },
+    {
+      "scene_seed": 620034,
+      "shoe_id": 3,
+      "instruction": "Position two the rounded-top white shoe into the orange Nike shoe-box with logo, shoe tips leftward."
+    },
+    {
+      "scene_seed": 620035,
+      "shoe_id": 9,
+      "instruction": "Put two the white shoe in the bright orange shoe-box with tips facing left."
+    },
+    {
+      "scene_seed": 620036,
+      "shoe_id": 5,
+      "instruction": "Pick up two the dark brown leather shoe together and place in the smooth orange box for shoes, tips left."
+    },
+    {
+      "scene_seed": 620037,
+      "shoe_id": 0,
+      "instruction": "Grab two the medium-sized black and white shoe, tips left, place them carefully in the rectangular orange shoe-box."
+    },
+    {
+      "scene_seed": 620038,
+      "shoe_id": 4,
+      "instruction": "Pick up two the smooth green shoe with laces together and place in the smooth bright orange box, tips left."
+    },
+    {
+      "scene_seed": 620039,
+      "shoe_id": 7,
+      "instruction": "Move two the shoe with red green white pattern, tip ends left, and set them in the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620040,
+      "shoe_id": 4,
+      "instruction": "Grab both the shoe with beige sole, ensure tips left, place in the orange Nike shoe-box with logo."
+    },
+    {
+      "scene_seed": 620041,
+      "shoe_id": 5,
+      "instruction": "Arrange the two the shoe for everyday wear, tips left, inside the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620042,
+      "shoe_id": 9,
+      "instruction": "Put two the medium-sized casual shoe into the Nike-branded orange shoe-box, shoe tips left."
+    },
+    {
+      "scene_seed": 620043,
+      "shoe_id": 8,
+      "instruction": "Grab two the shoe with flat rubber sole, tips left, place them carefully in the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620044,
+      "shoe_id": 7,
+      "instruction": "Move two the shoe with colorful stripes into the smooth orange box for shoes, ensure tips point left."
+    },
+    {
+      "scene_seed": 620045,
+      "shoe_id": 5,
+      "instruction": "Hold two the brown shoe, drop them in the orange Nike shoe-box with logo, tips pointing left."
+    },
+    {
+      "scene_seed": 620047,
+      "shoe_id": 4,
+      "instruction": "Use arms to lift two the white and green shoe, tips left, and set in the orange cardboard shoe-box."
+    },
+    {
+      "scene_seed": 620048,
+      "shoe_id": 1,
+      "instruction": "Grab and place both items matching the rubber sole shoe in the smooth bright orange box, tips left."
+    },
+    {
+      "scene_seed": 620049,
+      "shoe_id": 1,
+      "instruction": "Slide both the white sneaker shoe into the shoe-box with Nike printed logo with tips pointing left."
+    },
+    {
+      "scene_seed": 620050,
+      "shoe_id": 2,
+      "instruction": "Position two the sports shoe into the medium-sized box with Nike swoosh, shoe tips leftward."
+    },
+    {
+      "scene_seed": 620051,
+      "shoe_id": 7,
+      "instruction": "Place both items matching the shoe with textured bottom inside the orange shoe-box, make tips face left."
+    },
+    {
+      "scene_seed": 620052,
+      "shoe_id": 5,
+      "instruction": "Move two the rounded tip leather shoe into the smooth bright orange box, ensure tips point left."
+    },
+    {
+      "scene_seed": 620053,
+      "shoe_id": 8,
+      "instruction": "Ensure two the white bottom sports shoe are in the smooth orange box for shoes, tips facing left."
+    },
+    {
+      "scene_seed": 620054,
+      "shoe_id": 2,
+      "instruction": "Lay down two the brown sole shoe in the rectangular orange shoe-box, tips oriented left."
+    },
+    {
+      "scene_seed": 620055,
+      "shoe_id": 0,
+      "instruction": "Put two the dual-tone shoe with sleek design, tips to the left, into the rectangular shoe-box with orange lid."
+    },
+    {
+      "scene_seed": 620056,
+      "shoe_id": 6,
+      "instruction": "Lift two the comfortable white and red shoe, position them in the rectangular orange shoe-box, tips to the left."
+    },
+    {
+      "scene_seed": 620057,
+      "shoe_id": 8,
+      "instruction": "Ensure two the white bottom sports shoe are in the orange Nike shoe-box with logo, tips facing left."
+    },
+    {
+      "scene_seed": 620058,
+      "shoe_id": 2,
+      "instruction": "Set two the lace-up black and white shoe into the medium-sized box with Nike swoosh, align tips to the left."
+    },
+    {
+      "scene_seed": 620059,
+      "shoe_id": 9,
+      "instruction": "Grab two the sleek white walking shoe, tip left, place them in the shoe-box with Nike printed logo."
+    },
+    {
+      "scene_seed": 620060,
+      "shoe_id": 3,
+      "instruction": "Pick two the smooth surface white shoe, ensure tips facing left, and position in the orange Nike shoe-box with logo."
+    },
+    {
+      "scene_seed": 620061,
+      "shoe_id": 2,
+      "instruction": "Put two the lace-up black and white shoe in the orange shoe-box with tips facing left."
+    },
+    {
+      "scene_seed": 620062,
+      "shoe_id": 4,
+      "instruction": "Retrieve two the smooth green shoe with laces, orienting tips left, and place in the orange shoe-box."
+    },
+    {
+      "scene_seed": 620063,
+      "shoe_id": 9,
+      "instruction": "Put two the white shoe with curved sole into the orange shoe-box, shoe tips left."
+    },
+    {
+      "scene_seed": 620064,
+      "shoe_id": 7,
+      "instruction": "Ensure two the light brown shoe with white sole are in the rectangular orange shoe-box, tips facing left."
+    },
+    {
+      "scene_seed": 620065,
+      "shoe_id": 6,
+      "instruction": "Grab two the white shoe with red tag, tips left, place them carefully in the medium-sized box with Nike swoosh."
+    },
+    {
+      "scene_seed": 620066,
+      "shoe_id": 1,
+      "instruction": "Pick up two the smooth white shoe together and place in the orange shoe-box, tips left."
+    },
+    {
+      "scene_seed": 620067,
+      "shoe_id": 7,
+      "instruction": "Place both items matching the shoe with textured bottom inside the rectangular orange shoe-box, make tips face left."
+    },
+    {
+      "scene_seed": 620068,
+      "shoe_id": 4,
+      "instruction": "Stick both the smooth green shoe with laces in the rectangular orange shoe-box, shoe tips pointing left."
+    },
+    {
+      "scene_seed": 620069,
+      "shoe_id": 3,
+      "instruction": "Set two the white shoe with curved top in the rectangular shoe-box with orange lid with tips left."
+    },
+    {
+      "scene_seed": 620070,
+      "shoe_id": 6,
+      "instruction": "Place both items matching the white sneaker with red accents into the smooth bright orange box, ensure shoe tips face left."
+    },
+    {
+      "scene_seed": 620071,
+      "shoe_id": 9,
+      "instruction": "Use arms to lift two the medium-sized casual shoe, tips left, and set in the medium orange box with smooth surface."
+    },
+    {
+      "scene_seed": 620072,
+      "shoe_id": 8,
+      "instruction": "Pick two the red shoe with white sole, ensure tips facing left, and position in the smooth bright orange box."
+    },
+    {
+      "scene_seed": 620073,
+      "shoe_id": 2,
+      "instruction": "Handle two the sports shoe, tips directed left, and drop them into the medium orange box with smooth surface."
+    },
+    {
+      "scene_seed": 620074,
+      "shoe_id": 1,
+      "instruction": "Pick up two the white sneaker shoe and set them in the medium-sized box with Nike swoosh, tips left."
+    },
+    {
+      "scene_seed": 620075,
+      "shoe_id": 1,
+      "instruction": "Put two the white shoe with rubber sole in the smooth bright orange box with tips facing left."
+    },
+    {
+      "scene_seed": 620076,
+      "shoe_id": 7,
+      "instruction": "Grab both the shoe with colorful stripes, ensure tips left, place in the smooth bright orange box."
+    },
+    {
+      "scene_seed": 620077,
+      "shoe_id": 5,
+      "instruction": "Stick both the shoe with lace holes in the smooth bright orange box, shoe tips pointing left."
+    },
+    {
+      "scene_seed": 620078,
+      "shoe_id": 5,
+      "instruction": "Position two the shoe with thick rubber sole into the orange shoe-box, shoe tips leftward."
+    },
+    {
+      "scene_seed": 620079,
+      "shoe_id": 8,
+      "instruction": "Grab two the medium red shoe, tips left, place them carefully in the rectangular orange shoe-box."
+    },
+    {
+      "scene_seed": 620080,
+      "shoe_id": 4,
+      "instruction": "Set two the white and green shoe into the medium orange box with smooth surface, align tips to the left."
+    },
+    {
+      "scene_seed": 620081,
+      "shoe_id": 7,
+      "instruction": "Handle two the shoe with rounded and open form, tips directed left, and drop them into the bright orange shoe-box."
+    },
+    {
+      "scene_seed": 620082,
+      "shoe_id": 9,
+      "instruction": "Grab and place both items matching the white shoe with curved sole in the smooth orange box for shoes, tips left."
+    },
+    {
+      "scene_seed": 620083,
+      "shoe_id": 8,
+      "instruction": "Collect two the medium red shoe, tips facing left, and put in the rectangular shoe-box with orange lid."
+    },
+    {
+      "scene_seed": 620084,
+      "shoe_id": 2,
+      "instruction": "Pick up two the shoe with smooth leather upper together and place in the smooth orange box for shoes, tips left."
+    },
+    {
+      "scene_seed": 620085,
+      "shoe_id": 5,
+      "instruction": "Transfer two the dark shoe with grooves on sole, tips left-aligned, into the orange Nike shoe-box with logo."
+    },
+    {
+      "scene_seed": 620086,
+      "shoe_id": 5,
+      "instruction": "Put two the rounded front shoe, tips to the left, into the orange cardboard shoe-box."
+    },
+    {
+      "scene_seed": 620087,
+      "shoe_id": 0,
+      "instruction": "Use both arms to set two the dual-tone shoe with sleek design in the shoe-box with Nike printed logo, tips left."
+    },
+    {
+      "scene_seed": 620088,
+      "shoe_id": 6,
+      "instruction": "Handle two the comfortable white and red shoe, tips directed left, and drop them into the rectangular orange shoe-box."
+    },
+    {
+      "scene_seed": 620089,
+      "shoe_id": 6,
+      "instruction": "Pick two the medium-sized adult shoe, ensure tips facing left, and position in the rectangular orange shoe-box."
+    },
+    {
+      "scene_seed": 620090,
+      "shoe_id": 9,
+      "instruction": "Lift two the white shoe with curved sole, position them in the rectangular orange shoe-box, tips to the left."
+    },
+    {
+      "scene_seed": 620091,
+      "shoe_id": 6,
+      "instruction": "Place both items matching the white sneaker with red accents inside the medium orange box with smooth surface, make tips face left."
+    },
+    {
+      "scene_seed": 620092,
+      "shoe_id": 5,
+      "instruction": "Lift two the smooth leather shoe, ensure left tips, drop in the medium-sized box with Nike swoosh."
+    },
+    {
+      "scene_seed": 620093,
+      "shoe_id": 5,
+      "instruction": "Use hands to grab two the smooth leather shoe, tips left, drop into the medium orange box with smooth surface."
+    },
+    {
+      "scene_seed": 620094,
+      "shoe_id": 8,
+      "instruction": "Place both items matching the footwear with red top white sole in the shoe-box with Nike printed logo, tip left when set."
+    },
+    {
+      "scene_seed": 620095,
+      "shoe_id": 0,
+      "instruction": "Make sure tips point left, then place the shoe with smooth top and grippy sole in the medium-sized box with Nike swoosh."
+    },
+    {
+      "scene_seed": 620096,
+      "shoe_id": 2,
+      "instruction": "Lift two the shoe with smooth leather upper, position them in the orange shoe-box, tips to the left."
+    },
+    {
+      "scene_seed": 620097,
+      "shoe_id": 1,
+      "instruction": "Take two the shoe with curved sole, ensure tips left, place in the smooth bright orange box."
+    },
+    {
+      "scene_seed": 620098,
+      "shoe_id": 4,
+      "instruction": "Use both arms to place both items matching the footwear with padded heel into the bright orange shoe-box, tips left."
+    },
+    {
+      "scene_seed": 620099,
+      "shoe_id": 8,
+      "instruction": "Drop a pair of the red shoe with white sole into the smooth bright orange box, tips align left."
+    },
+    {
+      "scene_seed": 620100,
+      "shoe_id": 6,
+      "instruction": "Move a pair of the white shoe with red tag into the smooth orange box for shoes, left tips first."
+    },
+    {
+      "scene_seed": 620101,
+      "shoe_id": 9,
+      "instruction": "Put two the white shoe with curved sole in the medium orange box with smooth surface with tips facing left."
+    },
+    {
+      "scene_seed": 620102,
+      "shoe_id": 2,
+      "instruction": "Grab both the lace-up shoe, ensure tips left, place in the medium-sized box with Nike swoosh."
+    }
+  ]
+}

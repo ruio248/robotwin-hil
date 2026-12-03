@@ -1,0 +1,28 @@
+{
+  "host": "JG",
+  "initial_gpu": "name, driver_version, memory.total [MiB], memory.used [MiB]\nNVIDIA GeForce RTX 5090 D v2, 580.173.02, 24455 MiB, 41 MiB",
+  "cpu": 20,
+  "meminfo": [
+    "MemTotal:       65530100 kB",
+    "MemFree:        20253808 kB",
+    "MemAvailable:   62201676 kB"
+  ],
+  "versions": {
+    "sapien": "3.0.0b1",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "1.26.4"
+  },
+  "disk_free_bytes": 27220189184,
+  "training_environment_interactions": 0,
+  "planned_episodes": 600,
+  "source_actor_sha": "071e0175eba7d6349f6c24e9fa1db361483dd71002660bcbb76958dcd7f5196b",
+  "render_shader": "rt",
+  "samples_per_pixel": 32,
+  "ray_tracing_path_depth": 8,
+  "ubuntu_sapien": "3.0.0b1",
+  "ubuntu_torch": "2.3.1",
+  "ubuntu_torchvision": "0.18.1",
+  "ubuntu_gpu": "NVIDIA GeForce RTX 4090 (driver 570.211.01)",
+  "rgb_preprocess_script_sha256": "88640c0722a4ce4377ada1dfbb2768a3efca360e5e3025f29746cbf6c563eefa"
+}
