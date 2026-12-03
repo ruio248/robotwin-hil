@@ -10,16 +10,18 @@ import numpy as np
 
 from .cup_batches import random_selection_index
 from .cup_metrics import (attach_physics, load_mode, max_replay_query_error,
-                          validate_random_pool)
+                          validate_random_pool, validate_q_pool)
 
 
 def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def summarize(scenes_path, formal_root, replay_root, mode):
-    if mode not in ('native', 'random'):
-        raise ValueError('This summary supports Native or Random cup arms')
+def summarize(scenes_path, formal_root, replay_root, mode, checkpoint_sha256=None):
+    if mode not in ('native', 'random', 'max', 'min'):
+        raise ValueError('Unknown formal cup arm')
+    if mode in ('max', 'min') and not checkpoint_sha256:
+        raise ValueError('MC Q cup arms require the selected checkpoint SHA-256')
     scenes_path = Path(scenes_path)
     scenes = json.loads(scenes_path.read_text())['episodes']
     if len(scenes) != 100 or len({int(s['scene_seed']) for s in scenes}) != 100:
@@ -43,16 +45,18 @@ def summarize(scenes_path, formal_root, replay_root, mode):
                   geometric_failure_proxy_counts=dict(Counter(row['failure']['type'] for row in rows)),
                   geometric_stage_counts=dict(Counter(row['failure']['stage'] for row in rows)),
                   max_replay_query_joint_error=max_replay_query_error(rows, replay_root))
-    if mode == 'random':
+    if mode != 'native':
         pool_hashes = set()
         noise_hashes = set()
         selected = Counter()
+        q_spreads = []
         pools = 0
         for batch_index in range(10):
             batch_root = Path(formal_root) / f'batch_{batch_index:02d}'
             manifest = json.loads((batch_root / 'trace/manifest.json').read_text())
             for episode in manifest['episodes']:
-                pools += validate_random_pool(batch_root, episode)
+                pools += (validate_random_pool(batch_root, episode) if mode == 'random'
+                          else validate_q_pool(batch_root, episode, mode, checkpoint_sha256))
                 seed = int(episode['scene_seed'])
                 for query in episode['queries']:
                     index = int(query['query_index'])
@@ -61,7 +65,9 @@ def summarize(scenes_path, formal_root, replay_root, mode):
                         candidate_hash = str(pool['candidate_sha256'])
                         microbatch_hashes = [str(value) for value in pool['noise_sha256']]
                         chosen = int(pool['selected'])
-                    if (chosen != random_selection_index(seed, index)
+                        if mode != 'random':
+                            q_spreads.append(float(np.ptp(pool['scores'])))
+                    if ((mode == 'random' and chosen != random_selection_index(seed, index))
                             or len(microbatch_hashes) != 8
                             or len(set(microbatch_hashes)) != 8
                             or len(np.unique(actions.reshape(32, -1), axis=0)) != 32):
@@ -70,12 +76,20 @@ def summarize(scenes_path, formal_root, replay_root, mode):
                     noise_hashes.update(microbatch_hashes)
                     selected[chosen] += 1
         if pools != output['total_queries'] or len(pool_hashes) != pools or len(noise_hashes) != 8 * pools:
-            raise ValueError('Random candidate pool count or uniqueness audit failed')
-        output.update(selection='uniformly selected from 32 frozen SFT candidates per query',
-                      candidate_pools=pools, candidate_actions=32 * pools,
+            raise ValueError('Candidate pool count or uniqueness audit failed')
+        output.update(candidate_pools=pools, candidate_actions=32 * pools,
                       unique_candidate_pool_hashes=len(pool_hashes),
                       unique_noise_microbatch_hashes=len(noise_hashes),
                       selected_index_counts={str(i): selected[i] for i in range(32)})
+        if mode == 'random':
+            output['selection'] = 'uniformly selected from 32 frozen SFT candidates per query'
+        else:
+            output.update(selection=f'{mode} frozen cup MC Q risk among 32 SFT candidates per query',
+                          checkpoint_sha256=checkpoint_sha256,
+                          candidate_q_spread=dict(mean=float(np.mean(q_spreads)),
+                                                  median=float(np.median(q_spreads)),
+                                                  p05=float(np.quantile(q_spreads, .05)),
+                                                  p95=float(np.quantile(q_spreads, .95))))
     else:
         output['selection'] = 'one frozen SFT actor sample per query'
     output['limitations'] = [
@@ -96,10 +110,12 @@ if __name__ == '__main__':
     parser.add_argument('--scenes', type=Path, required=True)
     parser.add_argument('--formal-root', type=Path, required=True)
     parser.add_argument('--replay-root', type=Path, required=True)
-    parser.add_argument('--mode', choices=('native', 'random'), required=True)
+    parser.add_argument('--mode', choices=('native', 'random', 'max', 'min'), required=True)
+    parser.add_argument('--checkpoint-sha256')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
-    result = summarize(args.scenes, args.formal_root, args.replay_root, args.mode)
+    result = summarize(args.scenes, args.formal_root, args.replay_root,
+                       args.mode, checkpoint_sha256=args.checkpoint_sha256)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output.with_suffix(args.output.suffix + '.tmp')
     temporary.write_text(json.dumps(result, indent=2) + '\n')
