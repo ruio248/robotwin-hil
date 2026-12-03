@@ -65,9 +65,13 @@ def quartile_table(aggregate):
     lines = ['| Method | Split | Defined seed × anchors | Q1 low score | Q2 | Q3 | Q4 high score |',
              '| --- | --- | ---: | ---: | ---: | ---: | ---: |']
     for label, key in METHODS:
-        if key == 'historical':
-            continue
         for stage in ('development', 'final'):
+            if key == 'historical':
+                baseline = aggregate['historical_mc_q_s10_quartiles'][stage]
+                rates = baseline['low_to_high_mean'] or [None] * 4
+                lines.append('| ' + ' | '.join([label, stage, str(baseline['defined_anchors'])]
+                                             + [display(value) for value in rates]) + ' |')
+                continue
             by_seed = aggregate['methods'][key][stage]['failure_quartiles']
             defined = [row['low_to_high_mean'] for row in by_seed.values()
                        if row['low_to_high_mean'] is not None]

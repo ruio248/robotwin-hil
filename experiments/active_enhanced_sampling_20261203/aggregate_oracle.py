@@ -149,10 +149,29 @@ def run(args):
     baseline = json.loads((report / 'MC_Q_ORACLE_BASELINE_METRICS.json').read_text())
     if baseline['anchor_plan_sha256'] != json.loads((report / 'ASSET_MANIFEST.json').read_text())['oracle']['anchor_plan_sha256']:
         raise ValueError('Historical MC baseline Oracle plan changed')
+    parity = json.loads((report / 'MC_Q_ORACLE_BASELINE_PARITY.json').read_text())
+    if parity['anchor_plan_sha256'] != baseline['anchor_plan_sha256'] or len(parity['anchors']) != 12:
+        raise ValueError('Historical MC baseline scores changed')
+    baseline_quartiles = {}
+    for stage in ('development', 'final'):
+        control = json.loads((report / 'phase5/oracle/mc_control/1042' / f'{stage}.json').read_text())
+        failures = {anchor_identity(row): row['oracle_qf'] for row in control['anchors']}
+        rows = []
+        for row in parity['anchors']:
+            if row['split'] == stage:
+                identity = anchor_identity(row)
+                if identity not in failures:
+                    raise ValueError('Historical MC baseline and matched control anchors differ')
+                rows.append(dict(scene_seed=identity[0], query_index=identity[1],
+                                 score_logits=row['scores'], oracle_qf=failures[identity]))
+        if len(rows) != (8 if stage == 'development' else 4):
+            raise ValueError('Historical MC baseline anchor count changed')
+        baseline_quartiles[stage] = failure_quartiles(rows)
     atomic_json(report / 'ORACLE_AGGREGATE.json',
                 dict(status='complete_oracle_aggregate',
                      plan_sha256=baseline['anchor_plan_sha256'],
                      historical_mc_q_s10_step5000=baseline,
+                     historical_mc_q_s10_quartiles=baseline_quartiles,
                      methods=models, paired_comparisons=comparisons,
                      scope='Shoes offline Oracle only; cup closed-loop result is separate',
                      note='The frozen archive has Q-D returns and binary failure outcomes. Its Q-F label is the mean binary failure rate; no independent third target exists.'))
