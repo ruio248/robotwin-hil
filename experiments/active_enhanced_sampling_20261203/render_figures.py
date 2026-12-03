@@ -37,7 +37,7 @@ def oracle_ranking(aggregate, output):
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.6), sharex=True)
     for ax, metric, title in zip(axes,
                                   ('qf_spearman', 'failure_selection_gain'),
-                                  ('Failure ordering (Spearman)', 'Failure selection gain')):
+                                  ('Failure ordering (Spearman)', 'High-score failure excess')):
         positions = np.arange(len(methods))
         for shift, stage, color in ((-.16, 'development', '#2563eb'),
                                     (.16, 'final', '#f59e0b')):

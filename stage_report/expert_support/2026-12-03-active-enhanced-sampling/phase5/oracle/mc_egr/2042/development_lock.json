@@ -1,0 +1,10 @@
+{
+  "kind": "mc_egr",
+  "seed": 2042,
+  "step": 10000,
+  "checkpoint_sha256": "5d9ff51e2b50ab00190d28c66b656d32917b77004a8c08f1c0664f8ca0ee145c",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase5/oracle/mc_egr/2042/development.json",
+  "development_result_sha256": "4e6a7f091be8b734f9d9b7a512f3c4f2477c1c3f4824a9de1deaf237a443a292",
+  "selection_rule": "fixed 10000-step protocol; no Oracle-based checkpoint tuning"
+}

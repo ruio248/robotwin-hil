@@ -118,6 +118,12 @@ def run(args):
         'NaN denotes an undefined correlation and is never zero-imputed.', '',
         'The frozen Oracle archive contains D-return and binary failure outcomes. Its historical `Q-F` name refers '
         'to the mean binary failure rate; it is the same target as `Fail`, not an independent third target.', '',
+        'Failure selection gain (FSG) is failure(argmax raw score) minus mean candidate failure. '
+        'Positive FSG means the highest-scoring action fails more often. For MC-return heads, where larger '
+        'scores are intended as better, positive FSG is adverse for max-score action selection. For failure '
+        'and geometry-risk heads, where larger scores mean riskier, positive FSG indicates high-risk '
+        'identification; a safety selector would choose the minimum-risk action. Values across opposite '
+        'score orientations must not be called a common success improvement.', '',
         '## Cup closed-loop success', '',
         '| Arm | Success / 100 |', '| --- | ---: |',
         *[f"| {arm} | {success[arm]['count']} / 100 |" for arm in ('native', 'random', 'max', 'min')],
@@ -129,8 +135,10 @@ def run(args):
                           ('Max−Min', 'max_minus_min_failure'))),
         '', '## Action spread and calibration diagnostics', '',
         table(aggregate, (('score spread', 'learned_q_range'), ('Action R²', 'action_r2'))),
-        '', 'Score spread is in each model head’s own units; compare its direction within matched methods '
-        'and use the rank-based diagnostics for comparisons across output scales.',
+        '', 'Score spread is in each model head’s own units. Action R² compares raw scores to '
+        'Oracle D-return and is interpretable only for MC-return heads; its values for failure '
+        'logits, geometry risk, and rank fusion are archived numerical diagnostics, not '
+        'cross-method performance measures. Use rank-based diagnostics across output scales.',
         '', '## Paired comparisons', '', paired_table(aggregate),
         '', '## Candidate score quartiles versus true failure', '',
         'Each anchor is ranked by the method score and split into four groups of eight candidates. '

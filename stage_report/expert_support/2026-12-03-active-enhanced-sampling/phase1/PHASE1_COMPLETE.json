@@ -1,0 +1,316 @@
+{
+  "status": "complete_phase1",
+  "task": "place_empty_cup",
+  "episodes_per_arm": 100,
+  "scene_manifest_sha256": "cf22378ba8cc3c51155161f1d7a630317ccc5d3adef7c42da72c61d8ba1d11d1",
+  "discriminator_sha256": "e96721494302542f08fc9625151c2d5431a2235615ef5177d60ce1c5144d8d83",
+  "encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "selected_cup_mc_q_sha256": "3c6a2b5b0e89d96c9bbef302320abc0f31164cbd1923ad7b2fd3b0da4ab45818",
+  "success": {
+    "scene_ids": [
+      500000,
+      500001,
+      500002,
+      500003,
+      500004,
+      500005,
+      500006,
+      500007,
+      500008,
+      500009,
+      500010,
+      500011,
+      500012,
+      500013,
+      500014,
+      500015,
+      500016,
+      500017,
+      500018,
+      500019,
+      500020,
+      500021,
+      500022,
+      500023,
+      500024,
+      500025,
+      500026,
+      500027,
+      500028,
+      500029,
+      500030,
+      500031,
+      500032,
+      500033,
+      500034,
+      500035,
+      500036,
+      500037,
+      500038,
+      500039,
+      500040,
+      500041,
+      500042,
+      500043,
+      500044,
+      500045,
+      500046,
+      500047,
+      500048,
+      500049,
+      500050,
+      500051,
+      500052,
+      500053,
+      500054,
+      500055,
+      500056,
+      500057,
+      500058,
+      500059,
+      500060,
+      500061,
+      500062,
+      500063,
+      500064,
+      500065,
+      500066,
+      500067,
+      500068,
+      500069,
+      500070,
+      500071,
+      500072,
+      500073,
+      500074,
+      500075,
+      500076,
+      500077,
+      500078,
+      500079,
+      500080,
+      500081,
+      500082,
+      500083,
+      500084,
+      500085,
+      500086,
+      500087,
+      500088,
+      500089,
+      500090,
+      500091,
+      500092,
+      500093,
+      500094,
+      500095,
+      500096,
+      500097,
+      500098,
+      500099
+    ],
+    "success": {
+      "native": {
+        "count": 72,
+        "episodes": 100,
+        "rate": 0.72,
+        "mean_episode_steps": 250.63,
+        "mean_queries": 25.37
+      },
+      "random": {
+        "count": 72,
+        "episodes": 100,
+        "rate": 0.72,
+        "mean_episode_steps": 252.11,
+        "mean_queries": 25.49
+      },
+      "max": {
+        "count": 71,
+        "episodes": 100,
+        "rate": 0.71,
+        "mean_episode_steps": 262.17,
+        "mean_queries": 26.5
+      },
+      "min": {
+        "count": 76,
+        "episodes": 100,
+        "rate": 0.76,
+        "mean_episode_steps": 241.0,
+        "mean_queries": 24.44
+      }
+    },
+    "failure_selection_gain_max_vs_random": {
+      "estimate": 0.01,
+      "ci95": [
+        -0.07,
+        0.09
+      ],
+      "first": "random",
+      "second": "max"
+    },
+    "min_minus_max_success_gap": {
+      "estimate": 0.05,
+      "ci95": [
+        -0.03,
+        0.13
+      ],
+      "first": "min",
+      "second": "max"
+    },
+    "random_minus_native": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.06,
+        0.06
+      ],
+      "first": "random",
+      "second": "native"
+    },
+    "min_minus_native": {
+      "estimate": 0.04,
+      "ci95": [
+        -0.03,
+        0.11
+      ],
+      "first": "min",
+      "second": "native"
+    },
+    "max_minus_native": {
+      "estimate": -0.01,
+      "ci95": [
+        -0.07,
+        0.05
+      ],
+      "first": "max",
+      "second": "native"
+    }
+  },
+  "rewards": {
+    "native": {
+      "mean_cumulative": 100.23676272086799,
+      "mean_discounted_cumulative": 26.87632788203691,
+      "mean_per_query": 3.950995771417737,
+      "mean_cap_fraction": 0.3855652600581394
+    },
+    "random": {
+      "mean_cumulative": 100.52465512438677,
+      "mean_discounted_cumulative": 26.60106687985733,
+      "mean_per_query": 3.9436898832635063,
+      "mean_cap_fraction": 0.382941863265285
+    },
+    "max": {
+      "mean_cumulative": 103.85795108438936,
+      "mean_discounted_cumulative": 26.10806430490335,
+      "mean_per_query": 3.9191679654486546,
+      "mean_cap_fraction": 0.3758461900019832
+    },
+    "min": {
+      "mean_cumulative": 95.24717253995128,
+      "mean_discounted_cumulative": 26.316294716271965,
+      "mean_per_query": 3.897183819146943,
+      "mean_cap_fraction": 0.3658711441594181
+    },
+    "max_minus_random_cumulative": {
+      "first": "max",
+      "second": "random",
+      "estimate": 3.333295960002579,
+      "ci95": [
+        -9.689980932026867,
+        16.81391264394099
+      ]
+    },
+    "min_minus_random_cumulative": {
+      "first": "min",
+      "second": "random",
+      "estimate": -5.277482584435493,
+      "ci95": [
+        -16.126574151620268,
+        5.155765409830247
+      ]
+    },
+    "max_minus_min_cumulative": {
+      "first": "max",
+      "second": "min",
+      "estimate": 8.610778544438071,
+      "ci95": [
+        -5.373958656383561,
+        23.274575621115623
+      ]
+    }
+  },
+  "mean_low_motion_fraction": {
+    "native": 0.30695107192702864,
+    "random": 0.30732526813271493,
+    "max": 0.3163657405314199,
+    "min": 0.30525969438227635
+  },
+  "failure_proxy_counts": {
+    "native": {
+      "success": 72,
+      "never_near_target": 15,
+      "off_table": 2,
+      "no_lift": 10,
+      "near_target_not_success": 1
+    },
+    "random": {
+      "success": 72,
+      "near_target_not_success": 4,
+      "never_near_target": 16,
+      "no_lift": 8
+    },
+    "max": {
+      "success": 71,
+      "never_near_target": 8,
+      "near_target_not_success": 6,
+      "no_lift": 14,
+      "off_table": 1
+    },
+    "min": {
+      "success": 76,
+      "never_near_target": 12,
+      "no_lift": 9,
+      "near_target_not_success": 2,
+      "off_table": 1
+    }
+  },
+  "candidate_q_spread": {
+    "max": {
+      "mean": 0.2407457180068178,
+      "median": 0.11502552032470703,
+      "p05": 0.018127059936523436,
+      "p95": 0.8371036529540988
+    },
+    "min": {
+      "mean": 0.19425193947143915,
+      "median": 0.10265350341796875,
+      "p05": 0.01967754364013672,
+      "p95": 0.6104350090026853
+    }
+  },
+  "source_sha256": {
+    "native": {
+      "summary": "65228085f167c8b8669abfa0b7679f1e89129706cbafd653518cf5bc07f950b0",
+      "reward": "269e4627be6b6769a17b2ac68a2a535dedc4415769746174c6b198428054d9e1"
+    },
+    "random": {
+      "summary": "48f92b01561602d1d5c149bb18d65bb8424cedf417803e0539c124c22ce22024",
+      "reward": "8425dda8ccfa4453efe9e84c9d3ea2f8073950ea603e414f75802ec6a2cbe005"
+    },
+    "max": {
+      "summary": "8aa2825dde0208a7425903fad66065704911f9cd01ef356c48e9822dfb7cbb88",
+      "reward": "e15b98b888070746555fe1a0cedaca0e2700d48e7e15f9401ed68ae479eb6244"
+    },
+    "min": {
+      "summary": "f4c427abf046739aa2d5fe97de38f8a04111223d29c08c1e9c4a5d6f1501dec8",
+      "reward": "d103b000ed8ca07819f2a724dd45c247d81bd5dc7681b68bbbdd98bbdbd4f738"
+    }
+  },
+  "limitations": [
+    "The newly trained cup MC Q is a user-authorized exception to the original existing-only Q evaluation rule.",
+    "Its training uses 16 old SFT episodes and four validation episodes; validation MC RMSE is high.",
+    "The frozen cup occupancy D was historically found to saturate and may reflect visual source differences.",
+    "Three smoke seeds overlap the formal cohort but were independently reset and excluded.",
+    "Fresh formal scenes passed setup and observation preflight but not expert-success screening.",
+    "Geometric failure stage/type categories are proxies, not script-expert labels."
+  ]
+}

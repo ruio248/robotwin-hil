@@ -1,0 +1,10 @@
+{
+  "kind": "failure_egr",
+  "seed": 2042,
+  "step": 10000,
+  "checkpoint_sha256": "c519c82ac7fa620cbfa66fd1400d9ba28729f885b1c920a825d0792c38bd714d",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/oracle/failure_egr/2042/development.json",
+  "development_result_sha256": "bbf5daf3bf4f8875c6b14a6441da4b044bf4e76891f560d23b19398a686513bc",
+  "selection_rule": "fixed 10000-step protocol; no Oracle-based checkpoint tuning"
+}

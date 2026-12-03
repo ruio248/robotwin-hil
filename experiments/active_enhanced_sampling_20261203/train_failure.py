@@ -45,6 +45,14 @@ def atomic_checkpoint(path, record):
     tmp.replace(path)
 
 
+def restore_rng_state(saved, device):
+    # map_location=device also moves the serialized RNG byte tensors to CUDA.
+    # PyTorch's RNG setters require CPU byte tensors even for a CUDA generator.
+    torch.set_rng_state(saved['rng_cpu'].cpu())
+    if device.type == 'cuda':
+        torch.cuda.set_rng_state(saved['rng_cuda'].cpu(), device)
+
+
 def summarize_predictions(logits, labels, episode_ids):
     logits = np.asarray(logits, dtype=np.float64).reshape(-1)
     labels = np.asarray(labels, dtype=np.int64).reshape(-1)
@@ -125,9 +133,7 @@ def train(args):
             raise ValueError('Checkpoint does not match this run')
         model.load_state_dict(saved['model'])
         optimizer.load_state_dict(saved['optimizer'])
-        torch.set_rng_state(saved['rng_cpu'])
-        if device.type == 'cuda':
-            torch.cuda.set_rng_state(saved['rng_cuda'], device)
+        restore_rng_state(saved, device)
         curve = json.loads(curve_path.read_text())
         start_step = saved['step']
         previous_elapsed = saved['elapsed_seconds']

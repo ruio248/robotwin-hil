@@ -1,0 +1,10 @@
+{
+  "kind": "full",
+  "seed": 3042,
+  "step": 10000,
+  "checkpoint_sha256": "56142467d0e52d08142e18c95985dd5fe812e08a32113d1a2ef0648dc0fcfec5",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase7/oracle/full/3042/development.json",
+  "development_result_sha256": "ddaa22fafed7098a710074311d2c3ea22bcc672d8cabb4f1512a54f4bbc06b8b",
+  "selection_rule": "fixed 10000-step checkpoint; equal within-pool rank weights 0.5/0.5"
+}

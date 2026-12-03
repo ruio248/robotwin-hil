@@ -126,18 +126,33 @@ def score_items(model, items, kind):
         if actions.ndim != 3 or actions.shape[1:] != (10, 14):
             raise ValueError('Oracle actions must be H10 14D chunks')
         count = len(actions)
-        features = torch.as_tensor(item['features'], device=device, dtype=torch.float32).reshape(1, -1).expand(count, -1)
-        state = torch.as_tensor(item['state'], device=device, dtype=torch.float32).reshape(1, -1).expand(count, -1)
-        time = torch.full((count, 1), float(item['time']), device=device)
+        batch_size = count if kind == 'q' else 1
+        features = torch.as_tensor(item['features'], device=device, dtype=torch.float32).reshape(1, -1).expand(batch_size, -1)
+        state = torch.as_tensor(item['state'], device=device, dtype=torch.float32).reshape(1, -1).expand(batch_size, -1)
+        time = torch.full((batch_size, 1), float(item['time']), device=device)
         if kind == 'q':
             result = model(features, state, torch.as_tensor(actions, device=device), time)
+            scores = result.detach().cpu().numpy().astype(float)
         else:
             result = model(features, state, time)
-        scores = result.detach().cpu().numpy().astype(float)
+            scores = np.full(count, float(result.item()), dtype=float)
         if scores.shape != (count,) or not np.isfinite(scores).all():
             raise ValueError('Failure model produced invalid Oracle scores')
         output.append(scores)
     return output
+
+
+def mask_state_only_selection(metrics):
+    """A state-only score cannot choose among actions at the same anchor."""
+    masked = dict(metrics)
+    for key in ('max_failure_rate', 'min_failure_rate', 'failure_selection_gain',
+                'max_minus_min_failure', 'top4_failure_rate', 'top8_failure_rate',
+                'qd_selection_gain', 'qd_selection_regret', 'max_index', 'min_index',
+                'first_half_max_failure', 'second_half_max_failure',
+                'first_half_failure_gain', 'second_half_failure_gain'):
+        if key in masked:
+            masked[key] = None
+    return masked
 
 
 def evaluate(args):
@@ -184,6 +199,8 @@ def evaluate(args):
     rows = []
     for item, q in zip(items, scores):
         metrics = score_anchor(q, item['returns'], item['failures'])
+        if args.kind == 'v':
+            metrics = mask_state_only_selection(metrics)
         rows.append(dict(scene_seed=item['anchor']['scene_seed'],
                          query_index=item['anchor']['query_index'],
                          split=args.stage, metrics=metrics,

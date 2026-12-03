@@ -1,0 +1,12 @@
+{
+  "status": "complete_phase3_geometry_cache",
+  "phase2_complete_sha256": "f5d3762a179f2389a53191007147969fd5daf34749c27d012d9c9a32ea4159d7",
+  "asset_manifest_sha256": "6470580454c3badb304e1b58a2a88454df18dcfa231c21a4ffeb0cc8c04ff76f",
+  "cache_manifest_sha256": "7ea25e3abb202e2b4723e41fdf376acb77e204cfda90809b386feaed0be0917a",
+  "expert_train_episodes": 50,
+  "expert_validation_episodes": 20,
+  "observations": 1553,
+  "policy_candidate_actions": 49696,
+  "delta": 0.00015607824752805755,
+  "environment_interactions": 0
+}

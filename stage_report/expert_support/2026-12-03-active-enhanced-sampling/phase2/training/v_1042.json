@@ -1,0 +1,192 @@
+{
+  "kind": "v",
+  "seed": 1042,
+  "step": 1000,
+  "checkpoint": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/v/1042/checkpoint_1000.pt",
+  "checkpoint_sha256": "2465fe777ad0f0cd4c53617bdfd62d6c4a1420e846db25709ff4794b838bc313",
+  "selection_rule": "minimum validation state BCE",
+  "phase1_complete_sha256": "926cef3132102be7b936e98ebf4bd36690bde9a5094cce0e265390ad60a0c302",
+  "asset_manifest_sha256": "6470580454c3badb304e1b58a2a88454df18dcfa231c21a4ffeb0cc8c04ff76f",
+  "curve": [
+    {
+      "step": 1000,
+      "loss": 0.00041434128070250154,
+      "train": {
+        "states": 3861,
+        "episodes": 90,
+        "state_bce": 0.0004303322551070919,
+        "episode_balanced_bce": 0.0005106751588301553,
+        "state_auc": 1.0,
+        "mean_predicted_failure": 0.7303376502194527,
+        "observed_failure": 0.7303807303807304,
+        "mean_success_score": 0.0007178606590827122,
+        "mean_failure_score": 0.9996760193443976,
+        "score_quantiles": [
+          0.0003132444266619018,
+          0.00043169425185679886,
+          0.0013855174983368609,
+          0.9997157033151038,
+          0.9998028529485711,
+          0.9998172992262037,
+          0.9998302105076226
+        ]
+      },
+      "validation": {
+        "states": 409,
+        "episodes": 10,
+        "state_bce": 1.0550835515527817,
+        "episode_balanced_bce": 1.1827197892902752,
+        "state_auc": 0.8667584097859327,
+        "mean_predicted_failure": 0.6761122535806812,
+        "observed_failure": 0.7334963325183375,
+        "mean_success_score": 0.29309579564793076,
+        "mean_failure_score": 0.8152748999629138,
+        "score_quantiles": [
+          0.00035634653799251247,
+          0.0004520104468187496,
+          0.028118050770084918,
+          0.9986002610942797,
+          0.9997861295862603,
+          0.9998106540403955,
+          0.999822301467978
+        ]
+      },
+      "elapsed_seconds": 0.9313024879666045
+    },
+    {
+      "step": 3000,
+      "loss": 4.5422093535307795e-05,
+      "train": {
+        "states": 3861,
+        "episodes": 90,
+        "state_bce": 4.629964435802658e-05,
+        "episode_balanced_bce": 5.488612066384527e-05,
+        "state_auc": 1.0,
+        "mean_predicted_failure": 0.730375860147197,
+        "observed_failure": 0.7303807303807304,
+        "mean_success_score": 7.682662807519537e-05,
+        "mean_failure_score": 0.9999649714569154,
+        "score_quantiles": [
+          4.142335589463604e-05,
+          5.354629557019893e-05,
+          0.00012903356984762636,
+          0.9999682214292517,
+          0.9999752891155673,
+          0.9999771100704429,
+          0.9999785253155951
+        ]
+      },
+      "validation": {
+        "states": 409,
+        "episodes": 10,
+        "state_bce": 1.3771780697150295,
+        "episode_balanced_bce": 1.5734540796666547,
+        "state_auc": 0.8647094801223241,
+        "mean_predicted_failure": 0.6850137612453172,
+        "observed_failure": 0.7334963325183375,
+        "mean_success_score": 0.30809391477954046,
+        "mean_failure_score": 0.8219613054612163,
+        "score_quantiles": [
+          4.759251804821532e-05,
+          5.658495601930906e-05,
+          0.008930933289415606,
+          0.999879726663599,
+          0.9999741019372297,
+          0.9999761869440077,
+          0.9999771558655527
+        ]
+      },
+      "elapsed_seconds": 2.4146516929613426
+    },
+    {
+      "step": 5000,
+      "loss": 1.145354144682642e-05,
+      "train": {
+        "states": 3861,
+        "episodes": 90,
+        "state_bce": 1.1671878935574752e-05,
+        "episode_balanced_bce": 1.3866302533494563e-05,
+        "state_auc": 1.0,
+        "mean_predicted_failure": 0.730379546078997,
+        "observed_failure": 0.7303807303807304,
+        "mean_success_score": 1.9448691285238353e-05,
+        "mean_failure_score": 0.9999911990508437,
+        "score_quantiles": [
+          1.111509785845715e-05,
+          1.4308587281354248e-05,
+          3.095160552562382e-05,
+          0.9999919102298814,
+          0.9999935299447185,
+          0.999994051518663,
+          0.9999944426666435
+        ]
+      },
+      "validation": {
+        "states": 409,
+        "episodes": 10,
+        "state_bce": 1.5909045422472101,
+        "episode_balanced_bce": 1.8192226108661829,
+        "state_auc": 0.8622018348623853,
+        "mean_predicted_failure": 0.6862551793408087,
+        "observed_failure": 0.7334963325183375,
+        "mean_success_score": 0.31302959256735763,
+        "mean_failure_score": 0.8218604758684959,
+        "score_quantiles": [
+          1.290498443854427e-05,
+          1.535160708580437e-05,
+          0.0036588902810398686,
+          0.9999688871979673,
+          0.9999931862014755,
+          0.9999937577690905,
+          0.999994081610668
+        ]
+      },
+      "elapsed_seconds": 3.9756998559460044
+    },
+    {
+      "step": 10000,
+      "loss": 5.976227157589165e-07,
+      "train": {
+        "states": 3861,
+        "episodes": 90,
+        "state_bce": 6.358227556604382e-07,
+        "episode_balanced_bce": 7.647124491940189e-07,
+        "state_auc": 1.0,
+        "mean_predicted_failure": 0.7303806826259701,
+        "observed_failure": 0.7303807303807304,
+        "mean_success_score": 1.0905521084878934e-06,
+        "mean_failure_score": 0.9999995320404702,
+        "score_quantiles": [
+          6.631499767346346e-07,
+          8.474288380187657e-07,
+          1.5693265002982811e-06,
+          0.9999995630313765,
+          0.9999996401021584,
+          0.999999675337483,
+          0.9999996993221827
+        ]
+      },
+      "validation": {
+        "states": 409,
+        "episodes": 10,
+        "state_bce": 2.0151839168442964,
+        "episode_balanced_bce": 2.3067590802866165,
+        "state_auc": 0.8585626911314986,
+        "mean_predicted_failure": 0.6899499806587042,
+        "observed_failure": 0.7334963325183375,
+        "mean_success_score": 0.31900720769194074,
+        "mean_failure_score": 0.824725854836628,
+        "score_quantiles": [
+          7.667280547250712e-07,
+          9.320289358615678e-07,
+          0.0007695298037087259,
+          0.999998120963631,
+          0.9999996168556744,
+          0.9999996553125792,
+          0.9999996792594271
+        ]
+      },
+      "elapsed_seconds": 7.934778689988889
+    }
+  ]
+}

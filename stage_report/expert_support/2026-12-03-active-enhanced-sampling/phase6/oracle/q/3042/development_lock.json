@@ -1,0 +1,10 @@
+{
+  "kind": "q",
+  "seed": 3042,
+  "step": 10000,
+  "checkpoint_sha256": "6195f8c40bbff425a492fb4eb47b5f71969f4dcdcec3e08c82498e59f192d6e6",
+  "anchor_plan_sha256": "595b54f234a728d57469c146f53dcd12341e2d9b89a141704a2a80ea80893971",
+  "development_result": "/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/stage_report/expert_support/2026-12-03-active-enhanced-sampling/phase6/oracle/q/3042/development.json",
+  "development_result_sha256": "514ab8eb739dc3333c38f1edc5eb0e986371803315dc8dee6e4b17e68586d65a",
+  "selection_rule": "Phase 2 executed-label Failure Q fixed 10000-step matched control"
+}
