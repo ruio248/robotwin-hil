@@ -1,0 +1,110 @@
+[
+  {
+    "scene_seed": 430002,
+    "official_episode_index": 0,
+    "query_index": 0,
+    "planned_phase": "initial",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430002.npz",
+    "sha256": "5c4ca2f4284f41e3430121a9b56b5eb4a9375d3aa0797222155270cc4aabfed6"
+  },
+  {
+    "scene_seed": 430003,
+    "official_episode_index": 1,
+    "query_index": 4,
+    "planned_phase": "early",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430003.npz",
+    "sha256": "dfaf6723d7d094a79542931af908bfc3b32a70245b32af252d7ec650ed5d1905"
+  },
+  {
+    "scene_seed": 430004,
+    "official_episode_index": 2,
+    "query_index": 8,
+    "planned_phase": "middle",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430004.npz",
+    "sha256": "b152576eef7a33b9725be25fd4a9a8909de7cb58974d8b0b4c2dc8721d732088"
+  },
+  {
+    "scene_seed": 430005,
+    "official_episode_index": 3,
+    "query_index": 12,
+    "planned_phase": "late",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430005.npz",
+    "sha256": "e52d48cfef1224d684600826a70b9ff08f893bc423ab310a5370aef5ec3df038"
+  },
+  {
+    "scene_seed": 430006,
+    "official_episode_index": 4,
+    "query_index": 0,
+    "planned_phase": "initial",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430006.npz",
+    "sha256": "1b729e4ce4108394949a5c270b695c03fb7e4449b470b443c5ace760ffbeb3df"
+  },
+  {
+    "scene_seed": 430007,
+    "official_episode_index": 5,
+    "query_index": 4,
+    "planned_phase": "early",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430007.npz",
+    "sha256": "e13e80953973337a9f681049bbb14f10e46d0e18ee6e3ef652c3fc0f41bf4992"
+  },
+  {
+    "scene_seed": 430008,
+    "official_episode_index": 6,
+    "query_index": 8,
+    "planned_phase": "middle",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430008.npz",
+    "sha256": "ca1c5b08baceb3a10c7e00d76e0bef136916a68ea90d61e4d6f6da9068f16838"
+  },
+  {
+    "scene_seed": 430009,
+    "official_episode_index": 7,
+    "query_index": 12,
+    "planned_phase": "late",
+    "split": "development",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430009.npz",
+    "sha256": "ad131b2cfab4f48d74a7e24da6b5f005c6a4885e1c326d1ed67b92f5943cd141"
+  },
+  {
+    "scene_seed": 430010,
+    "official_episode_index": 8,
+    "query_index": 0,
+    "planned_phase": "initial",
+    "split": "final",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430010.npz",
+    "sha256": "730af3ce939aa1825f6d942cde5a92a8f6002ac036542a7e66b05ea298b64996"
+  },
+  {
+    "scene_seed": 430012,
+    "official_episode_index": 9,
+    "query_index": 4,
+    "planned_phase": "early",
+    "split": "final",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430012.npz",
+    "sha256": "3689d3f13603ab681031e20b637a596a51adcdbd1870635a6c9f7582c93c6e72"
+  },
+  {
+    "scene_seed": 430013,
+    "official_episode_index": 10,
+    "query_index": 8,
+    "planned_phase": "middle",
+    "split": "final",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430013.npz",
+    "sha256": "998a7a4ba6e1c47bf5b35906b408907fab290f126bba61860b0c8ad1009912bf"
+  },
+  {
+    "scene_seed": 430014,
+    "official_episode_index": 11,
+    "query_index": 12,
+    "planned_phase": "late",
+    "split": "final",
+    "file": "/ssd_data/mc_egr_mechanism_20261203/oracle/430014.npz",
+    "sha256": "68b7e43cdbd354d265a22669901a50536ca9e64dadd83d3cfc917c6bc0f82230"
+  }
+]

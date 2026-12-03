@@ -110,7 +110,7 @@ def run():
         text.extend(['## '+title,table(['Model','ρ Q-D','ρ Q-F','FSG (pp)','Max−Min (pp)'],[[META[m],*[cell(m,sp,k,100 if k in M4[2:] else 1) for k in M4]] for m in METHODS]),
             '### Top and bottom selection gains (percentage points)',table(['Model',*tk],[[META[m],*[cell(m,sp,k,100) for k in tk]] for m in METHODS]),
             '### Sensitivity and quartile failure',table(['Model','Q SD','Range','Range / target SD','Centered variance','Action R²','Action gradient','ρ(‖Δa‖, |ΔQ|)','Quartile 1','Quartile 2','Quartile 3','Quartile 4'],[[META[m],*[cell(m,sp,k) for k in ('q_std','learned_q_range','spread_fixed_scale','q_variance','action_r2','action_gradient_norm','action_distance_abs_q_difference','quartile1','quartile2','quartile3','quartile4')]] for m in METHODS]),
-            '### Fixed learned selection by continuation half',table(['Model','FSG 1','FSG 2','Max−Min 1','Max−Min 2','Top4 1','Top4 2','Top8 1','Top8 2'],[[META[m],*[cell(m,sp,f'half{i}_{k}',100) for k in ('top1_gain','max_minus_min','top4_gain','top8_gain') for i in (1,2)]] for m in METHODS]))
+            '### Fixed learned selection by continuation half',table(['Model','FSG 1','FSG 2','Max−Min 1','Max−Min 2','Top4 1','Top4 2','Top8 1','Top8 2'],[[META[m],*[cell(m,sp,f'half{i}_{k}',100) for k in ('top1_gain','max_minus_min','top4_gain','top8_gain') for i in (1,2)]] for m in METHODS])])
         text.extend(['### Split-half oracle reliability',table(['QD halves','QF halves','QD1 vs QF2','QD2 vs QF1'],[[cell('matched_mc',sp,k) for k in ('oracle_qd_halves_spearman','oracle_qf_halves_spearman','first_qd_second_qf_spearman','second_qd_first_qf_spearman')]]),
             '### Cross-fitted oracle gains',table(['Selection','Evaluation','Select half 1 / evaluate 2','Select half 2 / evaluate 1'],[[x,y,*[cell('matched_mc',sp,f'cross{side}_{x}_{y}_top1_gain') for side in ('12','21')]] for x in ('QD','QF') for y in ('QD','QF')])])
     (REPORT/'TABLES.md').write_text('\n\n'.join(text)+'\n')
@@ -132,6 +132,25 @@ def run():
     for sp in SPLITS:
         m='negative_0.1'; samples=[r for r in detailed[m,2042] if r['split']==sp]
         report += [f"{sp.capitalize()} EGR− λ=.1 ranks an extreme with FSG {100*value(m,sp,'top1_gain'):+.1f} pp, top four {100*value(m,sp,'top4_gain'):+.1f} and top eight {100*value(m,sp,'top8_gain'):+.1f}. First/second continuation halves give {100*value(m,sp,'half1_top1_gain'):+.1f} / {100*value(m,sp,'half2_top1_gain'):+.1f} pp for identical selected actions. {sum(not r['qf_constant'] for r in samples)}/{len(samples)} anchors have a defined Q-F correlation."]
+    anchor_rows=[]
+    for e in primary:
+        for a in detailed[e['method'],e['seed']]:
+            anchor_rows.append([META[e['method']],e['seed'],a['split'],a['scene_seed'],svalue(a['qd_spearman']),svalue(a['qf_spearman']),svalue(100*a['failure_selection_gain'],1),svalue(100*a['max_minus_min_failure'],1)])
+    (REPORT/'ANCHORS.md').write_text('# Fixed-step results by anchor and training seed\n\n'+table(['Method','Seed','Split','Scene','ρ Q-D','ρ Q-F','FSG (pp)','Max−Min (pp)'],anchor_rows)+'\n')
+    report+=['## Stability of improvement', '[Individual scenes and training seeds](ANCHORS.md)']
+    for m in core[1:]:
+        for sp in SPLITS:
+            positives=0; seed_gains=[]; by_scene=defaultdict(list)
+            for seed in SEEDS:
+                b={r['scene_seed']:r for r in detailed['matched_mc',seed] if r['split']==sp}
+                v=[]
+                for row in detailed[m,seed]:
+                    if row['split']==sp:
+                        gain=row['failure_selection_gain']-b[row['scene_seed']]['failure_selection_gain']
+                        by_scene[row['scene_seed']].append(gain);v.append(gain)
+                seed_gains.append(mean(v))
+            positives=sum(mean(v)>0 for v in by_scene.values())
+            report += [f"{META[m]}, {sp}: FSG exceeds its seed-matched control on {positives}/{len(by_scene)} scenes after averaging over training seeds. The split-level change is positive for {sum(v>0 for v in seed_gains)}/3 seeds. Candidate Q spread is {value(m,sp,'learned_q_range'):.3f} vs {value('matched_mc',sp,'learned_q_range'):.3f} for matched MC; Q-F ρ is {value(m,sp,'qf_spearman'):.3f} vs {value('matched_mc',sp,'qf_spearman'):.3f}."]
     report+=['The direction ablation tests a signed geometry objective. Neither it nor a change in spread identifies a causal regularization mechanism. The data measure expert geometry on expert states and real label ordering on rollout states. The expert action at the Oracle rollout states was not observed. Different training seeds share those same scenes.','## Physical time audit',clock['raw_and_cache'],clock['physics'],clock['blocker'],clock['gripper'],clock['remaining_time'],f"Verified source-to-cache alignment for {clock['full_expert_H10_windows']} full H10 windows. Conditional aligned experiments cannot quantify a time-alignment effect with these inputs.",'## Closed-loop comparison',gate['disposition']+'. Official JG episodes: '+str(gate['official_episodes'])+'. See [cross-machine measurements](PHASE6_GATE.json). Trajectory-level transfer requires comparable closed-loop outcomes.','## Figures']
     report += [f'![{title}](figures/{name}.png)' for name,title in images]
     report+=['## Reproduction','See [commands and data layout](REPRODUCE.md), [checkpoint hashes](CHECKPOINT_MANIFEST.json), [gradient diagnostics](FIT_AND_GRADIENTS.json), and [stage-stratified expert ranks](GEOMETRY_SUMMARY.json).']

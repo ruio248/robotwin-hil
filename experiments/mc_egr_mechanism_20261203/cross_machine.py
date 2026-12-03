@@ -53,7 +53,7 @@ def run():
             q=qc(*gpu).cpu().numpy(); ep=egr(*inputs).numpy(); eq=egpu(*gpu).cpu().numpy()
             qchecks.append(dict(seed=seed,ubuntu_jg_mc_max_abs=float(np.abs(q-p['scores']).max()),mc_argmax_agrees=int(q.argmax())==int(p['selected']),egr_cpu_gpu_max_abs=float(np.abs(ep-eq).max()),egr_indices_agree=bool(ep.argmax()==eq.argmax() and ep.argmin()==eq.argmin())))
     status={}
-    render_env=dict(env,PATH=f'{HOME}/robotwin_hil/conda/bin:'+os.environ['PATH'],LD_LIBRARY_PATH=f'{HOME}/robotwin_hil/conda/lib:/usr/local/cuda-12.8/lib64',VK_ICD_FILENAMES='/usr/share/vulkan/icd.d/nvidia_icd.json',PYTHONNOUSERSITE='1',CUDA_HOME='/usr/local/cuda-12.8',ROBOTWIN_ROOT=str(DEST/'runtime'))
+    render_env=dict(env,PYTHONPATH=str(HOME/'robotwin_hil/RoboTwin/envs/curobo/src')+':'+str(ACTOR/'XPolicyLab'),PATH=f'{HOME}/robotwin_hil/conda/bin:'+os.environ['PATH'],LD_LIBRARY_PATH=f'{HOME}/robotwin_hil/conda/lib:/usr/local/cuda-12.8/lib64',VK_ICD_FILENAMES='/usr/share/vulkan/icd.d/nvidia_icd.json',PYTHONNOUSERSITE='1',CUDA_HOME='/usr/local/cuda-12.8',ROBOTWIN_ROOT=str(DEST/'runtime'))
     for row in qchecks:
         key=f"render_{row['seed']}"
         status[key]=probe(key,[str(HOME/'robotwin_hil/conda/bin/python'),str(HERE/'render_probe.py'),str(row['seed'])],env=render_env)

@@ -1,0 +1,595 @@
+{
+  "reconstruction_available": false,
+  "status": "physical_duration_unidentified",
+  "code": {
+    "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/handover_block_official_collect_pr510_20261031/runtime_robotwin/envs/_base_task.py": "76a12a3ce2254c019e5c291e29c99b421dabbb0c6e0b9ec24db9155b2dcf81f5",
+    "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/handover_block_official_collect_pr510_20261031/runtime_robotwin/envs/utils/pkl2hdf5.py": "c19a77f69d9b5c624c73f0162c2fee7b5f5979bdfddf9fdef3dda020912371bf",
+    "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/h10_dagger_lora_5050_68_ubuntu_20261115/runtime/eval_runtime/envs/_base_task.py": "3b4416f7e61833fe93442793bd9816aa9b6912ede30ccea16deffbb381f08f44",
+    "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/handover_block_official_collect_pr510_20261031/runtime_robotwin/env_cfg/task_config/demo_clean_four_tasks_20261117.yml": "c57ad86b8f80118f2622690846e05dea30a15d604150ebcd05f64effacac188d"
+  },
+  "rollouts_fields": [
+    "rgb",
+    "query_features",
+    "query_state",
+    "steps",
+    "actions",
+    "geometry",
+    "success",
+    "limit",
+    "terminated",
+    "truncated",
+    "policy_seed",
+    "scene_seed"
+  ],
+  "verified_train_raw_episodes": 50,
+  "verified_test_parquet_episodes": 20,
+  "full_expert_H10_windows": 1553,
+  "tail_windows": 0,
+  "raw_and_cache": "RGB and robot state share sample i; the HDF5 action is the next sampled absolute joint/gripper state. Cached index i starts a ten-action window at i. Tail checks are recorded separately.",
+  "physics": "Default simulation dt 1/250 s. Expert collector takes images at primitive boundaries and every 15 physics iterations within a primitive. HDF5 frequency copies save_freq. Rollout absolute qpos targets are TOPP planned with 1/250-s sampling; each target advances a path-dependent number of physics steps and may terminate early.",
+  "blocker": "Per-candidate executed substep clocks are absent for the 32 unexecuted chunks. Nominal parquet timestamps and the policy observation frequency cannot identify a shared physical interval. Dense expert arm plans omit a synchronized joint, gripper and camera clock. Resampling them to 0.2 s would impose an unsupported target duration.",
+  "gripper": "Both representations include left and right gripper aperture in indices 6 and 13. Intermediate values and switches occur in the source. A binary switch or linear command interpolation cannot be inferred from frame boundaries.",
+  "remaining_time": "Expert proxy counts sampled frame indices against the 600-target SFT budget. It mixes units. Original proxy preserved in every arm.",
+  "observations": [
+    {
+      "episode": "episode_0000000",
+      "split": "train",
+      "expert_displacement": 0.4921119511127472,
+      "candidate_displacement": 0.49330252408981323,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000001",
+      "split": "train",
+      "expert_displacement": 0.578971803188324,
+      "candidate_displacement": 0.5831326842308044,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "episode_0000002",
+      "split": "train",
+      "expert_displacement": 0.4587461054325104,
+      "candidate_displacement": 0.4621798098087311,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000003",
+      "split": "train",
+      "expert_displacement": 0.5267176628112793,
+      "candidate_displacement": 0.5346025824546814,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000004",
+      "split": "train",
+      "expert_displacement": 0.5079994201660156,
+      "candidate_displacement": 0.5115981101989746,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000005",
+      "split": "train",
+      "expert_displacement": 0.4733720123767853,
+      "candidate_displacement": 0.4784330725669861,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000006",
+      "split": "train",
+      "expert_displacement": 0.48379895091056824,
+      "candidate_displacement": 0.4880068600177765,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000007",
+      "split": "train",
+      "expert_displacement": 0.5131168961524963,
+      "candidate_displacement": 0.5187577605247498,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000008",
+      "split": "train",
+      "expert_displacement": 0.5273962616920471,
+      "candidate_displacement": 0.5315380692481995,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000009",
+      "split": "train",
+      "expert_displacement": 0.5700839757919312,
+      "candidate_displacement": 0.571995735168457,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000010",
+      "split": "train",
+      "expert_displacement": 0.5476940870285034,
+      "candidate_displacement": 0.5534172654151917,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000011",
+      "split": "train",
+      "expert_displacement": 0.4460414946079254,
+      "candidate_displacement": 0.4492514729499817,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000012",
+      "split": "train",
+      "expert_displacement": 0.4788026213645935,
+      "candidate_displacement": 0.4824468493461609,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000013",
+      "split": "train",
+      "expert_displacement": 0.5188539028167725,
+      "candidate_displacement": 0.52520751953125,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000014",
+      "split": "train",
+      "expert_displacement": 0.5446648597717285,
+      "candidate_displacement": 0.5511271953582764,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "episode_0000015",
+      "split": "train",
+      "expert_displacement": 0.4289743900299072,
+      "candidate_displacement": 0.43399056792259216,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000016",
+      "split": "train",
+      "expert_displacement": 0.47753003239631653,
+      "candidate_displacement": 0.4771500527858734,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000017",
+      "split": "train",
+      "expert_displacement": 0.4332245886325836,
+      "candidate_displacement": 0.4416027069091797,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000018",
+      "split": "train",
+      "expert_displacement": 0.4531272053718567,
+      "candidate_displacement": 0.46104612946510315,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000019",
+      "split": "train",
+      "expert_displacement": 0.495290607213974,
+      "candidate_displacement": 0.5021977424621582,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000020",
+      "split": "train",
+      "expert_displacement": 0.510158896446228,
+      "candidate_displacement": 0.5131654739379883,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000021",
+      "split": "train",
+      "expert_displacement": 0.5112231373786926,
+      "candidate_displacement": 0.5177760720252991,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000022",
+      "split": "train",
+      "expert_displacement": 0.5770570635795593,
+      "candidate_displacement": 0.5794336199760437,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "episode_0000023",
+      "split": "train",
+      "expert_displacement": 0.5136464238166809,
+      "candidate_displacement": 0.5188464522361755,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000024",
+      "split": "train",
+      "expert_displacement": 0.47395259141921997,
+      "candidate_displacement": 0.48142287135124207,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000025",
+      "split": "train",
+      "expert_displacement": 0.5284239649772644,
+      "candidate_displacement": 0.532401442527771,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000026",
+      "split": "train",
+      "expert_displacement": 0.45968368649482727,
+      "candidate_displacement": 0.4646955132484436,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000027",
+      "split": "train",
+      "expert_displacement": 0.5049992799758911,
+      "candidate_displacement": 0.5047435760498047,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000028",
+      "split": "train",
+      "expert_displacement": 0.4861239194869995,
+      "candidate_displacement": 0.4916922450065613,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000029",
+      "split": "train",
+      "expert_displacement": 0.5236643552780151,
+      "candidate_displacement": 0.5276811718940735,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000030",
+      "split": "train",
+      "expert_displacement": 0.5111749172210693,
+      "candidate_displacement": 0.519745409488678,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000031",
+      "split": "train",
+      "expert_displacement": 0.5513083934783936,
+      "candidate_displacement": 0.5558274388313293,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "episode_0000032",
+      "split": "train",
+      "expert_displacement": 0.5698487758636475,
+      "candidate_displacement": 0.5721914172172546,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "episode_0000033",
+      "split": "train",
+      "expert_displacement": 0.4555799067020416,
+      "candidate_displacement": 0.4585561752319336,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "episode_0000034",
+      "split": "train",
+      "expert_displacement": 0.5008960962295532,
+      "candidate_displacement": 0.5145106911659241,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000035",
+      "split": "train",
+      "expert_displacement": 0.5392157435417175,
+      "candidate_displacement": 0.5423443913459778,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000036",
+      "split": "train",
+      "expert_displacement": 0.4805830717086792,
+      "candidate_displacement": 0.4839923679828644,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000037",
+      "split": "train",
+      "expert_displacement": 0.5508809089660645,
+      "candidate_displacement": 0.5558338761329651,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000038",
+      "split": "train",
+      "expert_displacement": 0.5211818218231201,
+      "candidate_displacement": 0.5230379104614258,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000039",
+      "split": "train",
+      "expert_displacement": 0.46126028895378113,
+      "candidate_displacement": 0.4668811857700348,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000040",
+      "split": "train",
+      "expert_displacement": 0.5150496363639832,
+      "candidate_displacement": 0.5178477764129639,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000041",
+      "split": "train",
+      "expert_displacement": 0.5217045545578003,
+      "candidate_displacement": 0.5258263349533081,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000042",
+      "split": "train",
+      "expert_displacement": 0.5075505971908569,
+      "candidate_displacement": 0.5132583379745483,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000043",
+      "split": "train",
+      "expert_displacement": 0.4710771441459656,
+      "candidate_displacement": 0.473580002784729,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000044",
+      "split": "train",
+      "expert_displacement": 0.5317325592041016,
+      "candidate_displacement": 0.539063036441803,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000045",
+      "split": "train",
+      "expert_displacement": 0.49493399262428284,
+      "candidate_displacement": 0.5011991858482361,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000046",
+      "split": "train",
+      "expert_displacement": 0.4702714681625366,
+      "candidate_displacement": 0.47693920135498047,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "episode_0000047",
+      "split": "train",
+      "expert_displacement": 0.5870925784111023,
+      "candidate_displacement": 0.5920924544334412,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "episode_0000048",
+      "split": "train",
+      "expert_displacement": 0.54069584608078,
+      "candidate_displacement": 0.5431463122367859,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "episode_0000049",
+      "split": "train",
+      "expert_displacement": 0.5568856000900269,
+      "candidate_displacement": 0.5575320720672607,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6
+    },
+    {
+      "episode": "test_seed_8200000",
+      "split": "test",
+      "expert_displacement": 0.5565599799156189,
+      "candidate_displacement": 0.6175788640975952,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200003",
+      "split": "test",
+      "expert_displacement": 0.46640217304229736,
+      "candidate_displacement": 0.4398880898952484,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200004",
+      "split": "test",
+      "expert_displacement": 0.4808174669742584,
+      "candidate_displacement": 0.5125054121017456,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200005",
+      "split": "test",
+      "expert_displacement": 0.49626806378364563,
+      "candidate_displacement": 0.5323716998100281,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200006",
+      "split": "test",
+      "expert_displacement": 0.5159019827842712,
+      "candidate_displacement": 0.5578325390815735,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "test_seed_8200007",
+      "split": "test",
+      "expert_displacement": 0.4372778534889221,
+      "candidate_displacement": 0.4459795355796814,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200009",
+      "split": "test",
+      "expert_displacement": 0.5152766704559326,
+      "candidate_displacement": 0.5566092133522034,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200013",
+      "split": "test",
+      "expert_displacement": 0.4694587290287018,
+      "candidate_displacement": 0.48122623562812805,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200016",
+      "split": "test",
+      "expert_displacement": 0.5513425469398499,
+      "candidate_displacement": 0.597785472869873,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6166666666666667
+    },
+    {
+      "episode": "test_seed_8200018",
+      "split": "test",
+      "expert_displacement": 0.48051202297210693,
+      "candidate_displacement": 0.47026365995407104,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200019",
+      "split": "test",
+      "expert_displacement": 0.5037966370582581,
+      "candidate_displacement": 0.5105929970741272,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200021",
+      "split": "test",
+      "expert_displacement": 0.4532719552516937,
+      "candidate_displacement": 0.4836161434650421,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200022",
+      "split": "test",
+      "expert_displacement": 0.48416152596473694,
+      "candidate_displacement": 0.47568467259407043,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200023",
+      "split": "test",
+      "expert_displacement": 0.5649465918540955,
+      "candidate_displacement": 0.612149178981781,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "test_seed_8200025",
+      "split": "test",
+      "expert_displacement": 0.42656993865966797,
+      "candidate_displacement": 0.45089930295944214,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200027",
+      "split": "test",
+      "expert_displacement": 0.5094059109687805,
+      "candidate_displacement": 0.5486218929290771,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.65
+    },
+    {
+      "episode": "test_seed_8200028",
+      "split": "test",
+      "expert_displacement": 0.46274566650390625,
+      "candidate_displacement": 0.5100563764572144,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200029",
+      "split": "test",
+      "expert_displacement": 0.5565198659896851,
+      "candidate_displacement": 0.6645083427429199,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6333333333333333
+    },
+    {
+      "episode": "test_seed_8200032",
+      "split": "test",
+      "expert_displacement": 0.4483889043331146,
+      "candidate_displacement": 0.5298631191253662,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    },
+    {
+      "episode": "test_seed_8200034",
+      "split": "test",
+      "expert_displacement": 0.4805014431476593,
+      "candidate_displacement": 0.47196874022483826,
+      "max_time_proxy": 1.0,
+      "min_time_proxy": 0.6666666666666667
+    }
+  ]
+}

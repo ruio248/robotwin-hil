@@ -1,0 +1,177 @@
+[
+  {
+    "kind": "historical",
+    "seed": 2042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_5000.pt",
+    "sha256": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 1000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_1000.pt",
+    "sha256": "b7cfe0273fa03fc5a01c968e9e5518abb76d2c74152f1a7154b09ca53fe81f0f"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 3000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_3000.pt",
+    "sha256": "a0bd25905e8bbbad0cd1250975a9370ac4b660053de38c43b08cd61c9d5b7b7e"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_5000.pt",
+    "sha256": "9b7b268e1c24a2d7b11c1a37a88a1bbfd3ae464fe80523645f49fec1b553d1fe"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 1042,
+    "step": 10000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/1042/q_10000.pt",
+    "sha256": "2c1b8374f3265ebf2a32f4a6810af85154b7ce0ab315c928f18f14dfd815d0c4"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 1000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_1000.pt",
+    "sha256": "c6ee96870362a5f3b3e43c68f10234308b804dafa80dba4ecad95cfe867952d1"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 3000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_3000.pt",
+    "sha256": "41b1e1480a030f701648306d5fd230f81961f2fc8f8ed4fd9c22f116bb407681"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_5000.pt",
+    "sha256": "ed9e5c69cb73a8273c68a67258371622eaf448524cd24cb8089f7d8bf4826a66"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 2042,
+    "step": 10000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/2042/q_10000.pt",
+    "sha256": "cc11e07cd40dc29ca4542f323754d301c71e13cf4c97edfe676b2c1758b5f407"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 1000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_1000.pt",
+    "sha256": "96abac1183635432adf3ad2088a4f19b38cfbda465ae946aee4f3cbd2df0d351"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 3000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_3000.pt",
+    "sha256": "30d23f6c867b01533fcb021b8a7c84c14d017ee19019d2d2ddfb8e2e1ba1da55"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 5000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_5000.pt",
+    "sha256": "4e0ebcc6bc256f68000a7dbad89e73e3d83a93d29cffa4a56c2e3a0bff837300"
+  },
+  {
+    "kind": "matched_mc",
+    "seed": 3042,
+    "step": 10000,
+    "path": "/ssd_data/resample_offline_q_20261130/runs/mc/100/3042/q_10000.pt",
+    "sha256": "94fb8727e04ed43597b23e726534c5355171e76980cc690ebe34fe0286d0919f"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 1000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_1000.pt",
+    "sha256": "cf3164fc1262023633e95a1fccf2edd71a3ed6e3f401067cc4045024d4251619"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 3000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_3000.pt",
+    "sha256": "e7efdeb24df64c83112c14ab72bda5c6032597a4117e91916607a9a5c286c0b6"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 5000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_5000.pt",
+    "sha256": "349b8c427f28765e1b510aa1ac560385e2f6bb1776113e59a3defd312cba3d04"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 1042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/1042/checkpoint_10000.pt",
+    "sha256": "05f4a8fa77af7f6972eb75e3e97da906c8dbe2e23534eb9de751bf8fb1493329"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 1000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_1000.pt",
+    "sha256": "fee6c076ae3e5da08c023ea22993cbccf11368d83432136485189c2ba93e8894"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 3000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_3000.pt",
+    "sha256": "ffc5f08a138772aca1a182db7df7749cc9e0e2c113fdd900f36867812cf07650"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 5000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_5000.pt",
+    "sha256": "d4c478784e5db03489d9989445891af1f80ab6dd1aea5f75fda439da15a89488"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 2042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/2042/checkpoint_10000.pt",
+    "sha256": "5d9ff51e2b50ab00190d28c66b656d32917b77004a8c08f1c0664f8ca0ee145c"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 1000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_1000.pt",
+    "sha256": "4789eb5b96a739cb65d387b91921c87dfe5a8e8fb301dd6d54ffd5a034afce8c"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 3000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_3000.pt",
+    "sha256": "50fafec22c655176a340e5dc74deb44181ac3f25c71048c337b980f84034e15e"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 5000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_5000.pt",
+    "sha256": "47c703e01f77b17eff368c4822a71014874737e1bacaa587965294d0e381d895"
+  },
+  {
+    "kind": "historical_negative",
+    "seed": 3042,
+    "step": 10000,
+    "path": "/ssd_data/mc_egr_mechanism_20261203/frozen/hdd/robotwin-hil-worktrees/active-enhanced-sampling-20261203/outputs/active_enhanced_sampling_20261203/mc_egr/3042/checkpoint_10000.pt",
+    "sha256": "65ef35640495788744d07ba7028976512caa126fd9c46a96396cc3e8bcb15513"
+  }
+]

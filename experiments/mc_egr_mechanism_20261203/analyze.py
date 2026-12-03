@@ -113,7 +113,7 @@ def run():
     for a in data(REPORT/'ORACLE_INPUTS.json'):
         assert sha(a['file'])==a['sha256']
         with np.load(a['file']) as z: inputs.append((a,dict(z)))
-    groups=defaultdict(list); curves=[]; all_rows=[]; geos=[]
+    groups=defaultdict(list); curves=[]; geos=[]; parity=[]
     for i,e in enumerate(reg):
         folder=REPORT/'scores'/e['method']/str(e['seed'])
         file=folder/f"{e['step']}.json"
@@ -144,8 +144,18 @@ def run():
             rows=[a for a in result['anchors'] if a['split']==split]
             keys=[k for k in rows[0] if k not in ('scene_seed','split','planned_phase','qf_constant','max_index','min_index','reliable_pairs')]
             groups[e['method'],e['step'],split].append(dict(seed=e['seed'],metrics=macro(rows,keys)))
-        for a in result['anchors']: all_rows.append(dict(**ident,**a))
+        if e['step']==10000 and e['kind'] in ('historical_negative','matched_mc'):
+            reference='mc_egr' if e['kind']=='historical_negative' else 'mc_control'
+            for split in ('development','final'):
+                previous=data(OLD/'phase5/oracle'/reference/str(e['seed'])/f'{split}.json')
+                for row in previous['anchors']:
+                    pred=np.asarray(result['candidates'][str(row['scene_seed'])])
+                    error=float(np.max(np.abs(pred-np.asarray(row['score_logits']))))
+                    parity.append(dict(**ident,split=split,anchor=row['scene_seed'],max_abs=error,
+                        max_agrees=bool(pred.argmax()==np.argmax(row['score_logits'])),min_agrees=bool(pred.argmin()==np.argmin(row['score_logits']))))
+        
         save(ROOT/'analysis_progress.json',dict(scored=i+1,total=len(reg),updated_unix=time.time()))
+    save(REPORT/'HISTORICAL_SCORE_PARITY.json',parity)
     save(REPORT/'ORACLE_SUMMARY.json',aggregate(groups))
     save(REPORT/'FIT_AND_GRADIENTS.json',curves)
     save(REPORT/'GEOMETRY_SUMMARY.json',geos)
