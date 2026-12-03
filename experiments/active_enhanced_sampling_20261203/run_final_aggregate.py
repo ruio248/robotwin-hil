@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .aggregate_oracle import run as aggregate
 from .render_tables import run as render_tables
+from .render_figures import run as render_figures
 
 
 def wait_for_phase7(pid):
@@ -35,3 +36,4 @@ if __name__ == '__main__':
         raise ValueError('Phase 7 completion gate is invalid')
     aggregate(args)
     render_tables(args)
+    render_figures(args)
