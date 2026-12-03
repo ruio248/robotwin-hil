@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 
 from .aggregate_oracle import run as aggregate
+from .render_tables import run as render_tables
 
 
 def wait_for_phase7(pid):
@@ -33,3 +34,4 @@ if __name__ == '__main__':
     if completion['status'] != 'complete_phase7_dual_head_and_full':
         raise ValueError('Phase 7 completion gate is invalid')
     aggregate(args)
+    render_tables(args)
