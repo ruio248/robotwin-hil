@@ -125,5 +125,7 @@ def report():
     from discussion import documents
     documents(stats,cohorts,pairs,stages,by_stage,oracle,resources)
     write(ROOT/'published_artifacts_ready.json',dict(episodes=resources['formal_episodes'],figures=10,decision_files=len(modes),videos=len(list(video.glob('*.mp4')))))
+    from server import release_completed_actor
+    release_completed_actor()
 
 if __name__=='__main__':report()
