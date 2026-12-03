@@ -1,9 +1,42 @@
 import unittest
+import tempfile
+import json
+from pathlib import Path
 
-from experiments.active_enhanced_sampling_20261203.aggregate_oracle import paired_difference
+from experiments.active_enhanced_sampling_20261203.aggregate_oracle import (
+    METRICS, load_result, paired_difference, summarize_method)
 
 
 class AggregateOracleTest(unittest.TestCase):
+    def test_phase4_paths_and_dual_head_metrics_are_loaded_from_actual_schema(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for seed in (1042, 2042, 3042):
+                for stage, count in (('development', 8), ('final', 4)):
+                    rows = [dict(scene_seed=430000 + index, query_index=0, split=stage,
+                                 metrics={metric: .25 for metric in METRICS})
+                            for index in range(count)]
+                    payload = dict(stage=stage, seed=seed, anchor_count=count,
+                                   candidate_count=32, continuation_count=8,
+                                   checkpoint_sha256='fixed',
+                                   summary={metric: .25 for metric in METRICS}, anchors=rows)
+                    target = root / 'phase4/oracle' / str(seed) / f'{stage}.json'
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_text(json.dumps(payload))
+            summary = summarize_method(root, 'phase4', 'egr', None)
+            self.assertEqual(summary['final']['metrics']['qd_spearman']['defined_seeds'], 3)
+            target = root / 'dual.json'
+            rows = [dict(scene_seed=430000 + index, query_index=0, split='development',
+                         metrics={'fusion': {metric: .5 for metric in METRICS}},
+                         scores={'fusion': [float(index)] * 32}) for index in range(8)]
+            target.write_text(json.dumps(dict(stage='development', seed=1042,
+                anchor_count=8, candidate_count=32, continuation_count=8,
+                checkpoint_sha256='dual', summary={'fusion': {metric: .5 for metric in METRICS}},
+                anchors=rows)))
+            dual = load_result(target, 'development', 1042, 'fusion')
+            self.assertEqual(dual['metrics']['qd_spearman'], .5)
+            self.assertEqual(dual['anchors'][0]['score_logits'], [0.] * 32)
+
     def test_paired_correlation_excludes_undefined_anchor_without_zero_imputation(self):
         def method(values):
             return {'development': {'per_anchor': {
