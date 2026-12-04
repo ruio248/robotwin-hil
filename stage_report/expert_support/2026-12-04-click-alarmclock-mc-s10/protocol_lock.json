@@ -1,0 +1,43 @@
+{
+  "task": "click_alarmclock",
+  "host": "ruio-System-Product-Name",
+  "assets": {
+    "/hdd/official_nine_task_pi05_sft_5000_20261101/checkpoints/click_alarmclock/4999/params/manifest.ocdbt": "cd077fc91faf138452db93627982e1534e5d20ffc50893fa7122538720dae828",
+    "/hdd/official_nine_task_pi05_sft_5000_20261101/checkpoints/click_alarmclock/4999/assets/click_alarmclock_official50_v30_20261101/norm_stats.json": "693767f8dce0d99c15e06e8d3e13778dffc0c00fcbfe73aab3fe4c41474e17b0",
+    "/home/ruio/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "/hdd/click_alarmclock_mc_s10_20261204/deps/train_offline_q.py": "37e236684918e0a4ddcff644f390bab6f0453c355bea89bab6cb22c05b0fe5ea",
+    "/hdd/click_alarmclock_mc_s10_20261204/deps/serve_fixed_noise.py": "2cbbdd443562d94a8b75cc762e1d7bfad14817b8c71be1e8942271e1e3282a1f",
+    "/hdd/click_alarmclock_mc_s10_20261204/deps/encode_matched_pairs_r3m.py": "88640c0722a4ce4377ada1dfbb2768a3efca360e5e3025f29746cbf6c563eefa"
+  },
+  "source": {
+    "dispatch.py": "f5ea0c44780fd98d0eab90d8ab9119cc2bd5f2c8cbd4f48f40348f2d063d714d",
+    "fit.py": "4edac1293a379cca097fe7fcc9fae84c58dafce8ecd02fbcead4169f09fc7669",
+    "preflight.py": "af267a47caea9429029ae08f03d0abf29abeae0af333a4e8c5b5d8acbdb5ed98",
+    "rollout.py": "8b6507c531b38b0f82b4f7d055b0cced88d607388ba32fbe4275eed807e91108",
+    "run.py": "e15a8ded190b973e10e42a736ce6166ecee5cf012ca64a602fd495507682489c",
+    "settings.py": "772fb40822e1099e9b3098b0cb48aa73a072b27050f514e089fbdb95b0670ec4",
+    "summarize.py": "5100fa81d1a9b4e35fe447b9b873a1b777223b7e291868ea02bee20766bd3a84"
+  },
+  "actor_horizon": 50,
+  "executed_prefix": 10,
+  "training_stride": 10,
+  "test_decision_interval": 10,
+  "formal_per_arm": 100,
+  "formal_arms": [
+    "native",
+    "random",
+    "max",
+    "min"
+  ],
+  "development_native": 100,
+  "development_formal_seed_starts": {
+    "development": 730000,
+    "formal": 740000
+  },
+  "encoder": "ImageNet ResNet18, frozen",
+  "reward": "sigmoid(failure discriminator at reached state)",
+  "gamma": 0.9,
+  "q_seed": 2042,
+  "q_step": 5000,
+  "backend": "oidn"
+}

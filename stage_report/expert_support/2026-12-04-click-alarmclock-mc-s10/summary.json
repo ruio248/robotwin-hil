@@ -1,0 +1,125 @@
+{
+  "host": "ruio-System-Product-Name",
+  "backend": "oidn",
+  "groups": {
+    "native": {
+      "successes": 89,
+      "episodes": 100,
+      "discounted_return": 0.32267152971366864,
+      "steps": 104.26,
+      "queries": 10.84,
+      "low_motion_fraction": 0.5244533207328351,
+      "min_wrist_button_distance_m": 0.18504907374389162,
+      "any_clock_contact": 0.98,
+      "any_button_zone_contact": 0.9,
+      "outcomes": {
+        "success": 89,
+        "no_clock_contact": 2,
+        "contact_outside_button": 8,
+        "button_zone_contact_without_success": 1
+      }
+    },
+    "random": {
+      "successes": 94,
+      "episodes": 100,
+      "discounted_return": 0.23401623859424858,
+      "steps": 88.47,
+      "queries": 9.32,
+      "low_motion_fraction": 0.5186374498672616,
+      "min_wrist_button_distance_m": 0.18759701362352435,
+      "any_clock_contact": 0.99,
+      "any_button_zone_contact": 0.94,
+      "outcomes": {
+        "success": 94,
+        "contact_outside_button": 5,
+        "no_clock_contact": 1
+      }
+    },
+    "max": {
+      "successes": 93,
+      "episodes": 100,
+      "discounted_return": 0.29440423818653133,
+      "steps": 90.26,
+      "queries": 9.51,
+      "low_motion_fraction": 0.49895439316379897,
+      "min_wrist_button_distance_m": 0.18714797143440928,
+      "any_clock_contact": 0.99,
+      "any_button_zone_contact": 0.93,
+      "outcomes": {
+        "success": 93,
+        "contact_outside_button": 6,
+        "no_clock_contact": 1
+      }
+    },
+    "min": {
+      "successes": 92,
+      "episodes": 100,
+      "discounted_return": 0.2680209899716243,
+      "steps": 95.95,
+      "queries": 10.05,
+      "low_motion_fraction": 0.5396764974730172,
+      "min_wrist_button_distance_m": 0.18728069350344526,
+      "any_clock_contact": 0.98,
+      "any_button_zone_contact": 0.92,
+      "outcomes": {
+        "success": 92,
+        "no_clock_contact": 2,
+        "contact_outside_button": 6
+      }
+    }
+  },
+  "effects": {
+    "max_minus_native_failure": {
+      "difference": -0.04,
+      "ci95": [
+        -0.09,
+        0.0
+      ],
+      "positive": 1,
+      "negative": 5
+    },
+    "max_minus_random_failure": {
+      "difference": 0.01,
+      "ci95": [
+        -0.02,
+        0.05
+      ],
+      "positive": 2,
+      "negative": 1
+    },
+    "min_minus_random_success": {
+      "difference": -0.02,
+      "ci95": [
+        -0.05,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 2
+    },
+    "min_minus_max_success": {
+      "difference": -0.01,
+      "ci95": [
+        -0.05,
+        0.02
+      ],
+      "positive": 1,
+      "negative": 2
+    }
+  },
+  "first_observation_and_pool_match": {
+    "max": 100,
+    "min": 100
+  },
+  "models": {
+    "task": "click_alarmclock",
+    "q_sha256": "14dd1463104f36ba61c98ffa6515b44a939a3743f80ad6162b9bb07ac0738afc",
+    "d_sha256": "473ca5a9c8245654989a31d759e16896f0898b6d768113e4ddcc0fafac751c30",
+    "scene_sha256": "293b5a69ed83517db1ecff52afc04bea6c7e0de78f4e12fd41bcd125b7c621fe",
+    "split_sha256": "8d842f4369026dab1f6d534eb1237bc43bdf80e9701f4becd67ba1f8435077a9",
+    "q_seed": 2042,
+    "q_step": 5000,
+    "gamma": 0.9,
+    "discount_unit": "10-step decision",
+    "reward": "sigmoid(D(reached state)), including terminal"
+  }
+}

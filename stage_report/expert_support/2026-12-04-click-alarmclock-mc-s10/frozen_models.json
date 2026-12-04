@@ -1,0 +1,12 @@
+{
+  "task": "click_alarmclock",
+  "q_sha256": "14dd1463104f36ba61c98ffa6515b44a939a3743f80ad6162b9bb07ac0738afc",
+  "d_sha256": "473ca5a9c8245654989a31d759e16896f0898b6d768113e4ddcc0fafac751c30",
+  "scene_sha256": "293b5a69ed83517db1ecff52afc04bea6c7e0de78f4e12fd41bcd125b7c621fe",
+  "split_sha256": "8d842f4369026dab1f6d534eb1237bc43bdf80e9701f4becd67ba1f8435077a9",
+  "q_seed": 2042,
+  "q_step": 5000,
+  "gamma": 0.9,
+  "discount_unit": "10-step decision",
+  "reward": "sigmoid(D(reached state)), including terminal"
+}
