@@ -47,6 +47,7 @@ def main():
         return torch.cat(xs).cuda(),np.asarray(labels),np.asarray(weights)
     x,y,w=pack(tr)
     xv,yv,wv=pack(va)
+    validation_has_both_classes = np.unique(yv).size == 2
     torch.manual_seed(1042); torch.cuda.manual_seed_all(1042)
     model=mlp(1550).cuda()
     opt=torch.optim.AdamW(model.parameters(),lr=1e-4,weight_decay=1e-4)
@@ -61,13 +62,18 @@ def main():
         if step in (100,500,1000,5000,10000):
             with torch.inference_mode(): z=model(xv).flatten().cpu().numpy()
             bce=float(np.average(np.logaddexp(0,np.where(yv==1,-z,z)),weights=wv))
-            curve.append(dict(step=step,validation_bce=bce,validation_auc=float(roc_auc_score(yv,z,sample_weight=wv))))
+            validation_auc = None
+            if validation_has_both_classes:
+                validation_auc = float(roc_auc_score(yv,z,sample_weight=wv))
+            curve.append(dict(step=step,validation_bce=bce,validation_auc=validation_auc))
             if bce<best:
                 best=bce; selected=step
                 tmp=ROOT/'models/d.tmp.pt'
                 torch.save(dict(model=model.state_dict(),normalization=norm,step=step),tmp)
                 tmp.replace(ROOT/'models/d.pt')
     write(ROOT/'discriminator.json',dict(curve=curve,selected_step=selected,
+          validation_size=len(va),
+          validation_auc_reason=None if validation_has_both_classes else 'Only one outcome class in validation',
           train_failures=sum(rows[s][3] for s in tr),validation_failures=sum(rows[s][3] for s in va)))
     train(SimpleNamespace(data=ROOT,output=ROOT/'weights',method='mc',seed=2042,steps=5000,extra=None))
     q=torch.load(QFILE,map_location='cpu',weights_only=False)
