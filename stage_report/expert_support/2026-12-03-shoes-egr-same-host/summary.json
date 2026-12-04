@@ -1,0 +1,608 @@
+{
+  "arms": {
+    "native": {
+      "episodes": 100,
+      "success_count": 40,
+      "success": {
+        "estimate": 0.4,
+        "ci95": [
+          0.31,
+          0.5
+        ]
+      },
+      "discounted_return": {
+        "estimate": 3.15897187841737,
+        "ci95": [
+          2.7091081051214214,
+          3.6254461920373866
+        ]
+      },
+      "reward_per_decision": 0.6000735101056297,
+      "decision_count": 4558,
+      "mean_episode_steps": 453.66,
+      "mean_low_motion_fraction": 0.44667539301429904,
+      "q_spread_per_decision": null,
+      "stage_counts": {
+        "any_placed": 85,
+        "both_placed": 40,
+        "terminal_both_xy": 76,
+        "terminal_both_aligned": 40
+      },
+      "lifted_both": 98,
+      "terminal_placed_mean": 1.06,
+      "failure_modes": {
+        "终点平面位置达标，朝向未达标": 36,
+        "曾同时到位，终点有鞋偏离目标平面位置": 15,
+        "两鞋均抬起，未同时到达目标平面位置": 7,
+        "仅抬起一鞋": 2
+      },
+      "initial_observation_matches": 100,
+      "initial_pool_matches": null
+    },
+    "random": {
+      "episodes": 100,
+      "success_count": 41,
+      "success": {
+        "estimate": 0.41,
+        "ci95": [
+          0.31,
+          0.51
+        ]
+      },
+      "discounted_return": {
+        "estimate": 3.1400556728480495,
+        "ci95": [
+          2.6939536184078325,
+          3.5923137285432203
+        ]
+      },
+      "reward_per_decision": 0.5960275043430507,
+      "decision_count": 4535,
+      "mean_episode_steps": 451.21,
+      "mean_low_motion_fraction": 0.45024291924672083,
+      "q_spread_per_decision": null,
+      "stage_counts": {
+        "any_placed": 88,
+        "both_placed": 41,
+        "terminal_both_xy": 77,
+        "terminal_both_aligned": 42
+      },
+      "lifted_both": 98,
+      "terminal_placed_mean": 1.05,
+      "failure_modes": {
+        "终点平面位置达标，朝向未达标": 36,
+        "曾同时到位，终点有鞋偏离目标平面位置": 12,
+        "两鞋均抬起，未同时到达目标平面位置": 9,
+        "仅抬起一鞋": 2
+      },
+      "initial_observation_matches": 100,
+      "initial_pool_matches": 100
+    },
+    "max": {
+      "episodes": 100,
+      "success_count": 33,
+      "success": {
+        "estimate": 0.33,
+        "ci95": [
+          0.24,
+          0.42
+        ]
+      },
+      "discounted_return": {
+        "estimate": 3.336239829729532,
+        "ci95": [
+          2.874572084805299,
+          3.8088041853456494
+        ]
+      },
+      "reward_per_decision": 0.6438652030974454,
+      "decision_count": 4757,
+      "mean_episode_steps": 474.54,
+      "mean_low_motion_fraction": 0.4513543173655016,
+      "q_spread_per_decision": 0.02522448179681486,
+      "stage_counts": {
+        "any_placed": 87,
+        "both_placed": 33,
+        "terminal_both_xy": 69,
+        "terminal_both_aligned": 33
+      },
+      "lifted_both": 95,
+      "terminal_placed_mean": 0.9,
+      "failure_modes": {
+        "曾同时到位，终点有鞋偏离目标平面位置": 20,
+        "终点平面位置达标，朝向未达标": 36,
+        "两鞋均抬起，未同时到达目标平面位置": 6,
+        "仅抬起一鞋": 5
+      },
+      "initial_observation_matches": 100,
+      "initial_pool_matches": 100
+    },
+    "min": {
+      "episodes": 100,
+      "success_count": 40,
+      "success": {
+        "estimate": 0.4,
+        "ci95": [
+          0.31,
+          0.5
+        ]
+      },
+      "discounted_return": {
+        "estimate": 3.0975643981073646,
+        "ci95": [
+          2.6446774511505957,
+          3.5709820176691927
+        ]
+      },
+      "reward_per_decision": 0.5849409529653046,
+      "decision_count": 4581,
+      "mean_episode_steps": 456.47,
+      "mean_low_motion_fraction": 0.44825463872298404,
+      "q_spread_per_decision": 0.0259077771648332,
+      "stage_counts": {
+        "any_placed": 90,
+        "both_placed": 40,
+        "terminal_both_xy": 76,
+        "terminal_both_aligned": 40
+      },
+      "lifted_both": 99,
+      "terminal_placed_mean": 1.01,
+      "failure_modes": {
+        "曾同时到位，终点有鞋偏离目标平面位置": 13,
+        "终点平面位置达标，朝向未达标": 36,
+        "两鞋均抬起，未同时到达目标平面位置": 10,
+        "仅抬起一鞋": 1
+      },
+      "initial_observation_matches": 100,
+      "initial_pool_matches": 100
+    },
+    "egr_max": {
+      "episodes": 100,
+      "success_count": 43,
+      "success": {
+        "estimate": 0.43,
+        "ci95": [
+          0.33,
+          0.53
+        ]
+      },
+      "discounted_return": {
+        "estimate": 3.10375522870884,
+        "ci95": [
+          2.6740895015560255,
+          3.5480296215807425
+        ]
+      },
+      "reward_per_decision": 0.5960002590940201,
+      "decision_count": 4479,
+      "mean_episode_steps": 445.7,
+      "mean_low_motion_fraction": 0.44210482728018496,
+      "q_spread_per_decision": 0.030550899189094476,
+      "stage_counts": {
+        "any_placed": 91,
+        "both_placed": 43,
+        "terminal_both_xy": 78,
+        "terminal_both_aligned": 43
+      },
+      "lifted_both": 97,
+      "terminal_placed_mean": 1.11,
+      "failure_modes": {
+        "终点平面位置达标，朝向未达标": 35,
+        "曾同时到位，终点有鞋偏离目标平面位置": 13,
+        "两鞋均抬起，未同时到达目标平面位置": 6,
+        "仅抬起一鞋": 3
+      },
+      "initial_observation_matches": 100,
+      "initial_pool_matches": 0
+    },
+    "egr_min": {
+      "episodes": 100,
+      "success_count": 35,
+      "success": {
+        "estimate": 0.35,
+        "ci95": [
+          0.26,
+          0.45
+        ]
+      },
+      "discounted_return": {
+        "estimate": 3.3005893184594397,
+        "ci95": [
+          2.82974307134913,
+          3.7906194086131344
+        ]
+      },
+      "reward_per_decision": 0.6174657033972593,
+      "decision_count": 4695,
+      "mean_episode_steps": 467.94,
+      "mean_low_motion_fraction": 0.4638324751882709,
+      "q_spread_per_decision": 0.03089155103541173,
+      "stage_counts": {
+        "any_placed": 87,
+        "both_placed": 35,
+        "terminal_both_xy": 67,
+        "terminal_both_aligned": 35
+      },
+      "lifted_both": 97,
+      "terminal_placed_mean": 0.91,
+      "failure_modes": {
+        "终点平面位置达标，朝向未达标": 32,
+        "曾同时到位，终点有鞋偏离目标平面位置": 20,
+        "两鞋均抬起，未同时到达目标平面位置": 10,
+        "仅抬起一鞋": 3
+      },
+      "initial_observation_matches": 100,
+      "initial_pool_matches": 0
+    }
+  },
+  "paired_contrasts": {
+    "EGR Max 失败率减 Random": {
+      "estimate": -0.02,
+      "ci95": [
+        -0.12,
+        0.08
+      ]
+    },
+    "EGR Min 成功率减 Random": {
+      "estimate": -0.06,
+      "ci95": [
+        -0.17,
+        0.05
+      ]
+    },
+    "EGR Min−Max 成功率差": {
+      "estimate": -0.08,
+      "ci95": [
+        -0.19,
+        0.03
+      ]
+    },
+    "EGR Max 失败率减历史 MC Max": {
+      "estimate": -0.1,
+      "ci95": [
+        -0.18,
+        -0.02
+      ]
+    },
+    "EGR Min 成功率减历史 MC Min": {
+      "estimate": -0.05,
+      "ci95": [
+        -0.15,
+        0.05
+      ]
+    },
+    "历史 MC Max 失败率减 Random": {
+      "estimate": 0.08,
+      "ci95": [
+        -0.02,
+        0.18
+      ]
+    },
+    "历史 MC Min 成功率减 Random": {
+      "estimate": -0.01,
+      "ci95": [
+        -0.11,
+        0.09
+      ]
+    },
+    "历史 MC Min−Max 成功率差": {
+      "estimate": 0.07,
+      "ci95": [
+        -0.02,
+        0.16
+      ]
+    }
+  },
+  "paired_secondary": {
+    "egr_max_minus_mc_max_discounted_return": {
+      "estimate": -0.23248460102069324,
+      "ci95": [
+        -0.4002835853691559,
+        -0.06405761684497913
+      ]
+    },
+    "egr_max_minus_mc_max_low_motion_fraction": {
+      "estimate": -0.00924949008531651,
+      "ci95": [
+        -0.03593757157666646,
+        0.016858540674604985
+      ]
+    },
+    "egr_max_minus_mc_max_rollout_steps": {
+      "estimate": -28.84,
+      "ci95": [
+        -57.950500000000005,
+        -0.32
+      ]
+    },
+    "egr_min_minus_mc_min_discounted_return": {
+      "estimate": 0.20302492035207456,
+      "ci95": [
+        0.03047076919119653,
+        0.37721693767437614
+      ]
+    },
+    "egr_min_minus_mc_min_low_motion_fraction": {
+      "estimate": 0.01557783646528685,
+      "ci95": [
+        -0.014527009759567097,
+        0.04524346322425468
+      ]
+    },
+    "egr_min_minus_mc_min_rollout_steps": {
+      "estimate": 11.47,
+      "ci95": [
+        -24.010250000000003,
+        46.62024999999999
+      ]
+    }
+  },
+  "paired_scenes": 100,
+  "batch_checks": [
+    {
+      "batch": 0,
+      "episodes": 60,
+      "decisions": 2757,
+      "scene_seeds": [
+        620000,
+        620001,
+        620002,
+        620003,
+        620004,
+        620005,
+        620006,
+        620008,
+        620009,
+        620010
+      ],
+      "official_manifests": {
+        "native": "5dcce6813b902a5453cce5b3ed9a71813ba1e0ef858611af07d5f54465770e15",
+        "random": "cd27a085df88438f611ae709036b2d9e39c974f6151126fe60e7f97e475a30c2",
+        "max": "fe1fc0b77dc0a3616f790e8f5b3093d1972616ffa40c9f20a6b0ccc6fafd662a",
+        "min": "bc70d059f052c33c0122d48787440b3903a5e7357110ff7b258c4fe9270982bf",
+        "egr_max": "c80c4b71a4f878135f8a0e3aa16db092e992c8bbafd895a6ef56b81bf2a80023",
+        "egr_min": "f81db056a76d58f65b80b2fcc66bc01a29a823ab1831520c622361eaf0547326"
+      }
+    },
+    {
+      "batch": 1,
+      "episodes": 60,
+      "decisions": 2985,
+      "scene_seeds": [
+        620011,
+        620012,
+        620013,
+        620014,
+        620015,
+        620016,
+        620018,
+        620019,
+        620020,
+        620021
+      ],
+      "official_manifests": {
+        "native": "40e4723ba4da789de2a16d12ac9104dddcca6be7f6ebe9c48cb02985013737a5",
+        "random": "c21d7b201c8453cc3cf5f316d71915965b26bc8a12e418e759afa9d08afe84d3",
+        "max": "9a82a3244cb62016a05514c644d182f5d1d2ce8a9df0231fa40ae18c4ca3a24f",
+        "min": "25c956c52c394b80d25c1fd22c69785847f17abb19ef2abc4232052d09bfeff0",
+        "egr_max": "0a2ec285486cc36df4acbcfe63f5890e2f3bcf64b20479ae8bb643688cc51a2d",
+        "egr_min": "6a0d631772245b8028cb5e8717c7d1b5e1cb124faea72d98fbbc8cc65295c3ec"
+      }
+    },
+    {
+      "batch": 2,
+      "episodes": 60,
+      "decisions": 2871,
+      "scene_seeds": [
+        620022,
+        620023,
+        620024,
+        620025,
+        620026,
+        620027,
+        620028,
+        620029,
+        620030,
+        620031
+      ],
+      "official_manifests": {
+        "native": "6e4a487b9c2acd50031716d165251ba213b63103e88c1183b1d3b46123af6c79",
+        "random": "e1491cc03e67a4427984fb20a36792d84a8a6b8b07cecb26fc8d61d5bebaecbc",
+        "max": "2fdbe5dafcca37a39a9d72e183b07fe7f04d5a8865755bacdc12530fd5448343",
+        "min": "55e8eda57e38b02d25acaf5a04c0c93088c35b8e4558229cd59ae856d9d67290",
+        "egr_max": "884abee79f37234e449ab3d9544b66faffc12ff78680642c6aede61d1920e3c3",
+        "egr_min": "40ebbebf972439d39d8a17f72eb066e1a5788a62fad2929f9dc9d11249b983bd"
+      }
+    },
+    {
+      "batch": 3,
+      "episodes": 60,
+      "decisions": 2583,
+      "scene_seeds": [
+        620032,
+        620033,
+        620034,
+        620035,
+        620036,
+        620037,
+        620038,
+        620039,
+        620040,
+        620041
+      ],
+      "official_manifests": {
+        "native": "4c85fba6667706779da69e6cb55adb440e32578462133be2dfbebd3b1985c23b",
+        "random": "c11386b41cfaa5fe4c7437f12cbcc2cf7196908e2576f37fc294baf4397444cb",
+        "max": "2e1d525a7c36a33b8bbd0a1f499eb604fabc33009a08cc8c315cf0cee011557c",
+        "min": "70735845e5de5e98bae2a8d19875b2248d05429e19910571ac01bd592f0411e9",
+        "egr_max": "87dbf8728f3849378fe7dbbad7044dab6821e672b485a5142215d5b8eb5a2fc2",
+        "egr_min": "b6b5f00b0294f9eaffe1a003b4ccfcd1ae49e43a5d8298bc4bb04661f069669d"
+      }
+    },
+    {
+      "batch": 4,
+      "episodes": 60,
+      "decisions": 2610,
+      "scene_seeds": [
+        620042,
+        620043,
+        620044,
+        620045,
+        620047,
+        620048,
+        620049,
+        620050,
+        620051,
+        620052
+      ],
+      "official_manifests": {
+        "native": "d6fd6002039cd95f3aa3367aa7ea68412f98278e1a6ee809c5c24980fa7f768f",
+        "random": "84ca457c06ba4cdc36c0d8a696e12f3357517bed1b09376e56013c4638c1cdce",
+        "max": "0f1db57b75eae41edb6bb8c82bc6a38effa4fac9046732da100990b9dcc82873",
+        "min": "781f28a0c391f31240247762bf0c602a7abc60aaacc45f0da33874454bdcdbb7",
+        "egr_max": "7b27864051b50425dcfbcda67153c0070d08340e139b4c2e523f3930323b0ce4",
+        "egr_min": "1259c05c4ba783f74579a39d0d0043c5f98eba52a3ee559a6c5632a95d3f09fd"
+      }
+    },
+    {
+      "batch": 5,
+      "episodes": 60,
+      "decisions": 2865,
+      "scene_seeds": [
+        620053,
+        620054,
+        620055,
+        620056,
+        620057,
+        620058,
+        620059,
+        620060,
+        620061,
+        620062
+      ],
+      "official_manifests": {
+        "native": "b154e0b3d7d3a5f1edf01966e30d3d4440fbd8fa24301d035d3ec4fcdda0a80a",
+        "random": "22384ab4e7706037db8bbb75e1164380a03f6a6912708a97905e04ea35e71cb8",
+        "max": "1c51af25c3d5a237b3a04061030cbf68dd7540d8a8e39288433a5deb8df679b4",
+        "min": "457af5127348b78c0d45ca81136fa2b2fe546237c8ef9d4ee6e4b87b4b143c25",
+        "egr_max": "5cad699f9d136c32729e15b25074900e5ea63dc3e5b6caccbb5f09ab084572f0",
+        "egr_min": "6e74ea080ba3e97d847868f54dc654c21b8fd182cfeb387eb757a4aa081cc8fb"
+      }
+    },
+    {
+      "batch": 6,
+      "episodes": 60,
+      "decisions": 3234,
+      "scene_seeds": [
+        620063,
+        620064,
+        620065,
+        620066,
+        620067,
+        620068,
+        620069,
+        620070,
+        620071,
+        620072
+      ],
+      "official_manifests": {
+        "native": "d365b1e75cf9a9c06024402fa64326bf1cc451442bc1d5e580a817987a7da89c",
+        "random": "e6037e361d4be37bb83ef22ad7ad45be3f0aa9b3e18c71417780f14c86a8c59f",
+        "max": "46456ed38f4e8c3463749e5285ec14f33da3d3ee5f3f281dd45b0b0e7c3ced0b",
+        "min": "6302df1096b5012b8da40602502769ba3adc86a24cc4d143f5d85d670efb20aa",
+        "egr_max": "448cd46ba32ad1d3712a4219a922e7abbed0944485472bb01c54bca64e39073d",
+        "egr_min": "b72beacb21529252e83098d1b4a4406e43b11caaf4cb8446184f9c1c0ca26b95"
+      }
+    },
+    {
+      "batch": 7,
+      "episodes": 60,
+      "decisions": 2736,
+      "scene_seeds": [
+        620073,
+        620074,
+        620075,
+        620076,
+        620077,
+        620078,
+        620079,
+        620080,
+        620081,
+        620082
+      ],
+      "official_manifests": {
+        "native": "c6e9826e6d6bf9041240ce989ebaddb27886e978f4b0846a26878ebb5dba6ff7",
+        "random": "4a483a477141620f3ba1a607b4ac718c671a4585af1d576a5e09f7447470bf0f",
+        "max": "e226e4947091cd735b943784fd01dab4a5878004c1ad14121328cfba2a77d80e",
+        "min": "553a5e86c7d270bcea40788884eb3d33f24bb02c23d0ccf345a1ab348e08b4c1",
+        "egr_max": "2765cba90944a9ee5f26a51f276259d6b96cc2dfb761d4e99d4634ded5cec205",
+        "egr_min": "67d5a6a7b4d927cd5b7fe7ddc19bfe98ae95192d93b36bcaf98218d928bdb35a"
+      }
+    },
+    {
+      "batch": 8,
+      "episodes": 60,
+      "decisions": 2489,
+      "scene_seeds": [
+        620083,
+        620084,
+        620085,
+        620086,
+        620087,
+        620088,
+        620089,
+        620090,
+        620091,
+        620092
+      ],
+      "official_manifests": {
+        "native": "30fdd311fd09d39be86ea26758dabcc375f5df9cb03ccd65bca0e5be142fb077",
+        "random": "3af5ccd616c7345e8a7fd79e1089a7370c86600226df2a8af1e8a89d9a45b97c",
+        "max": "675b7fdfe0a05f31e89457bf33efcc420860308ce89f1d96b338a1cfad66bbc6",
+        "min": "41d69465cdadd163095a213e35a295a134ea46dd5f0e74a064d83d9b67b882ff",
+        "egr_max": "a7bacd6ecd684007f580deb979ab55d1b242c20ab16206c5f83acfbceb9eec82",
+        "egr_min": "989ec8f9f0b8371258d871da81a04fca9bc043a4cd28dc5a6a023a78b3434667"
+      }
+    },
+    {
+      "batch": 9,
+      "episodes": 60,
+      "decisions": 2475,
+      "scene_seeds": [
+        620093,
+        620094,
+        620095,
+        620096,
+        620097,
+        620098,
+        620099,
+        620100,
+        620101,
+        620102
+      ],
+      "official_manifests": {
+        "native": "e81cb6ce80ef595eb72f5a5ccf34f41c47b6141416d4b98595fe1413f40cef30",
+        "random": "9b8cd5f66358350d7174db87b921127a71f0168d078035ada2ce40f3ed343073",
+        "max": "efbc1fe30d6cbf096d9727c7fe195b5720ee39c09c969739d66165b66b59f7c0",
+        "min": "a7d61a043feab9fccc26c01b4344a7a303b8e2594d2eeafab78db667a066f58d",
+        "egr_max": "59d6c4ed5a905d6a99bc7840f57da893a8278ea6b7a4b6961492aaa1de03f3d0",
+        "egr_min": "0775114280ff2147ae447e712aed480f49522eec1507eb70db01fbab03aa794f"
+      }
+    }
+  ],
+  "new_formal_episodes": 200,
+  "new_simulator_action_steps": 91364,
+  "evaluation_wall_hours": 6.411299482979294,
+  "oracle_development": {
+    "failure_selection_gain": 0.0810546875,
+    "max_minus_min_failure": 0.0,
+    "random_failure_rate": 0.7470703125,
+    "min_failure_rate": 0.828125
+  },
+  "oracle_final": {
+    "failure_selection_gain": 0.044921875,
+    "max_minus_min_failure": 0.09375,
+    "random_failure_rate": 0.767578125,
+    "min_failure_rate": 0.71875
+  }
+}
