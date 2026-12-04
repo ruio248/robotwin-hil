@@ -1,0 +1,865 @@
+{
+  "progress_quintiles": {
+    "native": {
+      "0": {
+        "q_selected": 3.68333172439745,
+        "q_range": 0.0,
+        "reward": 0.339402824216988,
+        "mean_arm_motion": 0.02182264263832888,
+        "low_motion": 0.13298333333333334,
+        "lifted": 0.4958333333333333,
+        "placed": 0.0,
+        "q_minus_realized": -0.20011497989763435
+      },
+      "1": {
+        "q_selected": 4.520972917318344,
+        "q_range": 0.0,
+        "reward": 0.3989423021501862,
+        "mean_arm_motion": 0.010315271177468806,
+        "low_motion": 0.34876666666666667,
+        "lifted": 1.6289999999999998,
+        "placed": 0.25416666666666665,
+        "q_minus_realized": -0.3611067541484127
+      },
+      "2": {
+        "q_selected": 5.571728613039479,
+        "q_range": 0.0,
+        "reward": 0.5808552465780328,
+        "mean_arm_motion": 0.005759580382439012,
+        "low_motion": 0.4864166666666667,
+        "lifted": 1.96,
+        "placed": 0.3281666666666667,
+        "q_minus_realized": -0.19476413959110506
+      },
+      "3": {
+        "q_selected": 5.1916649231910705,
+        "q_range": 0.0,
+        "reward": 0.6480389631531822,
+        "mean_arm_motion": 0.009910241783233348,
+        "low_motion": 0.5165666666666667,
+        "lifted": 1.96,
+        "placed": 0.49883333333333335,
+        "q_minus_realized": -0.17591707385312808
+      },
+      "4": {
+        "q_selected": 4.333170670117562,
+        "q_range": 0.0,
+        "reward": 0.687961527733598,
+        "mean_arm_motion": 0.0025425872169062384,
+        "low_motion": 0.5737091269841269,
+        "lifted": 1.96,
+        "placed": 0.644,
+        "q_minus_realized": 1.3616242250066808
+      }
+    },
+    "random": {
+      "0": {
+        "q_selected": 3.630050400587886,
+        "q_range": 0.07571577236157222,
+        "reward": 0.32544924152238913,
+        "mean_arm_motion": 0.021328220003149833,
+        "low_motion": 0.13904166666666665,
+        "lifted": 0.5216666666666666,
+        "placed": 0.0,
+        "q_minus_realized": -0.27683807632317853
+      },
+      "1": {
+        "q_selected": 4.630724673648409,
+        "q_range": 0.03969826062372516,
+        "reward": 0.4255246954927487,
+        "mean_arm_motion": 0.011246389480321256,
+        "low_motion": 0.3330380952380952,
+        "lifted": 1.7166666666666668,
+        "placed": 0.24772222222222223,
+        "q_minus_realized": -0.3670747426238066
+      },
+      "2": {
+        "q_selected": 5.367284761299483,
+        "q_range": 0.02254368511835734,
+        "reward": 0.5754696827720821,
+        "mean_arm_motion": 0.0055644087694956676,
+        "low_motion": 0.511836507936508,
+        "lifted": 1.98,
+        "placed": 0.3679920634920635,
+        "q_minus_realized": -0.5213465790611757
+      },
+      "3": {
+        "q_selected": 5.059357199636532,
+        "q_range": 0.020538434077464487,
+        "reward": 0.6667743004204351,
+        "mean_arm_motion": 0.00843350242166944,
+        "low_motion": 0.5593142857142858,
+        "lifted": 1.98,
+        "placed": 0.4935,
+        "q_minus_realized": -0.5124223958556402
+      },
+      "4": {
+        "q_selected": 4.322824875470975,
+        "q_range": 0.016726136717501852,
+        "reward": 0.7060017882892788,
+        "mean_arm_motion": 0.002080018847839826,
+        "low_motion": 0.5967555555555555,
+        "lifted": 1.98,
+        "placed": 0.6095952380952382,
+        "q_minus_realized": 1.2200484865524832
+      }
+    },
+    "max": {
+      "0": {
+        "q_selected": 3.6457190233561256,
+        "q_range": 0.07803435550878446,
+        "reward": 0.32617179415695413,
+        "mean_arm_motion": 0.021507565920115206,
+        "low_motion": 0.1254,
+        "lifted": 0.4425,
+        "placed": 0.0,
+        "q_minus_realized": -0.1120442314245114
+      },
+      "1": {
+        "q_selected": 4.420699806197413,
+        "q_range": 0.03370908194815828,
+        "reward": 0.3960975762744257,
+        "mean_arm_motion": 0.010371964082994593,
+        "low_motion": 0.34005476190476197,
+        "lifted": 1.6171666666666669,
+        "placed": 0.2683333333333333,
+        "q_minus_realized": -0.3248030595523624
+      },
+      "2": {
+        "q_selected": 5.268456054748878,
+        "q_range": 0.023733324629565077,
+        "reward": 0.5537478208855415,
+        "mean_arm_motion": 0.006875939294077047,
+        "low_motion": 0.4499166666666667,
+        "lifted": 1.99,
+        "placed": 0.38890476190476186,
+        "q_minus_realized": -0.2371405196466606
+      },
+      "3": {
+        "q_selected": 5.01151042170632,
+        "q_range": 0.023994107779292832,
+        "reward": 0.6189830938812702,
+        "mean_arm_motion": 0.009583306526369533,
+        "low_motion": 0.5254452380952381,
+        "lifted": 1.99,
+        "placed": 0.59,
+        "q_minus_realized": -0.10407111599554321
+      },
+      "4": {
+        "q_selected": 4.319003127916605,
+        "q_range": 0.01875490112861042,
+        "reward": 0.6623403492878813,
+        "mean_arm_motion": 0.0026175098310449174,
+        "low_motion": 0.5554206349206349,
+        "lifted": 1.99,
+        "placed": 0.6693095238095239,
+        "q_minus_realized": 1.4599247933201283
+      }
+    },
+    "min": {
+      "0": {
+        "q_selected": 3.6429540486911622,
+        "q_range": 0.07118901052388052,
+        "reward": 0.33478238353024553,
+        "mean_arm_motion": 0.021113705699137068,
+        "low_motion": 0.14406666666666668,
+        "lifted": 0.6183333333333334,
+        "placed": 0.0,
+        "q_minus_realized": -0.3225609170394003
+      },
+      "1": {
+        "q_selected": 4.491879734670743,
+        "q_range": 0.03507090651243925,
+        "reward": 0.4076559713014091,
+        "mean_arm_motion": 0.01071687189291327,
+        "low_motion": 0.34388333333333326,
+        "lifted": 1.7625,
+        "placed": 0.315,
+        "q_minus_realized": -0.7523066912531954
+      },
+      "2": {
+        "q_selected": 6.028143925982216,
+        "q_range": 0.020131793705746533,
+        "reward": 0.6128907539929884,
+        "mean_arm_motion": 0.004523057596452806,
+        "low_motion": 0.5474,
+        "lifted": 1.97,
+        "placed": 0.4068333333333333,
+        "q_minus_realized": -0.3311382717329353
+      },
+      "3": {
+        "q_selected": 5.192117020300278,
+        "q_range": 0.01937331217465301,
+        "reward": 0.7191228992509034,
+        "mean_arm_motion": 0.007091190365310417,
+        "low_motion": 0.5485500000000001,
+        "lifted": 1.97,
+        "placed": 0.5178333333333334,
+        "q_minus_realized": -0.9582698639452474
+      },
+      "4": {
+        "q_selected": 3.73866271911771,
+        "q_range": 0.016385961711406705,
+        "reward": 0.7637025069572653,
+        "mean_arm_motion": 0.002257255334317818,
+        "low_motion": 0.5532751984126985,
+        "lifted": 1.9758333333333333,
+        "placed": 0.5858333333333333,
+        "q_minus_realized": 0.32175944987871896
+      }
+    },
+    "top4": {
+      "0": {
+        "q_selected": 3.716931295316101,
+        "q_range": 0.0763795519425933,
+        "reward": 0.3364782854415077,
+        "mean_arm_motion": 0.021752520108509154,
+        "low_motion": 0.12130714285714289,
+        "lifted": 0.44283333333333325,
+        "placed": 0.0,
+        "q_minus_realized": -0.13394383863461143
+      },
+      "1": {
+        "q_selected": 4.4847886543373265,
+        "q_range": 0.039607685898741085,
+        "reward": 0.4027741630332441,
+        "mean_arm_motion": 0.010698557051430437,
+        "low_motion": 0.33183333333333337,
+        "lifted": 1.564166666666667,
+        "placed": 0.2238888888888889,
+        "q_minus_realized": -0.4170973147434367
+      },
+      "2": {
+        "q_selected": 5.728017232654469,
+        "q_range": 0.023949117849507026,
+        "reward": 0.5822949248037952,
+        "mean_arm_motion": 0.0060974633926830545,
+        "low_motion": 0.46373095238095247,
+        "lifted": 1.96,
+        "placed": 0.3670238095238095,
+        "q_minus_realized": 0.13604114978100473
+      },
+      "3": {
+        "q_selected": 5.5058142193518576,
+        "q_range": 0.026785918691092068,
+        "reward": 0.6307310972670094,
+        "mean_arm_motion": 0.010979065600259177,
+        "low_motion": 0.5059111111111112,
+        "lifted": 1.96,
+        "placed": 0.5610555555555555,
+        "q_minus_realized": 0.39034216324140536
+      },
+      "4": {
+        "q_selected": 4.5135118847822575,
+        "q_range": 0.01851736326515675,
+        "reward": 0.6505288620178277,
+        "mean_arm_motion": 0.0020353475527410156,
+        "low_motion": 0.5693056216931217,
+        "lifted": 1.96,
+        "placed": 0.6424444444444446,
+        "q_minus_realized": 1.6825627022298593
+      }
+    },
+    "top8": {
+      "0": {
+        "q_selected": 3.6071398207640737,
+        "q_range": 0.07610533957990506,
+        "reward": 0.32177324894194803,
+        "mean_arm_motion": 0.021493717794318287,
+        "low_motion": 0.1231,
+        "lifted": 0.4908333333333333,
+        "placed": 0.0,
+        "q_minus_realized": -0.26250750877737195
+      },
+      "1": {
+        "q_selected": 4.408718119191005,
+        "q_range": 0.032644026932617025,
+        "reward": 0.4147685262826271,
+        "mean_arm_motion": 0.010555440498261485,
+        "low_motion": 0.33618333333333333,
+        "lifted": 1.6019999999999999,
+        "placed": 0.24333333333333335,
+        "q_minus_realized": -0.6851214205278114
+      },
+      "2": {
+        "q_selected": 5.829816796985766,
+        "q_range": 0.020988706767248608,
+        "reward": 0.5970304435921523,
+        "mean_arm_motion": 0.005689473000417021,
+        "low_motion": 0.48650000000000004,
+        "lifted": 1.96,
+        "placed": 0.3665,
+        "q_minus_realized": -0.17345370911088714
+      },
+      "3": {
+        "q_selected": 5.551162447975949,
+        "q_range": 0.02423460501548834,
+        "reward": 0.6764546672242383,
+        "mean_arm_motion": 0.009826130550416236,
+        "low_motion": 0.5307833333333334,
+        "lifted": 1.96,
+        "placed": 0.519,
+        "q_minus_realized": -0.005087391548947071
+      },
+      "4": {
+        "q_selected": 4.519967509441699,
+        "q_range": 0.017478437544079496,
+        "reward": 0.7161712619716613,
+        "mean_arm_motion": 0.002156134356097046,
+        "low_motion": 0.5861771825396825,
+        "lifted": 1.96,
+        "placed": 0.6268333333333334,
+        "q_minus_realized": 1.4648012268558797
+      }
+    }
+  },
+  "modes": {
+    "native": {
+      "discounted_return": 3.463081083985035,
+      "mean_reward": 0.5316204334050417,
+      "total_reward": 28.366145957671105,
+      "max_reward": 0.8832562324777246,
+      "steps": 457.06,
+      "low_motion": 0.40674008527208755,
+      "mean_arm_motion": 0.010296700362235218,
+      "longest_stagnation": 8.67,
+      "final_xy_error_m": 0.23172182244511078,
+      "at_target_end": 0.98,
+      "unproductive_fraction": 0.08784629809123311,
+      "success": 38,
+      "failure": 62,
+      "rate": 0.38,
+      "ci95": [
+        0.29097599252478734,
+        0.47790244704488916
+      ],
+      "failure_types": {
+        "placement_orientation": 32,
+        "placement_xy": 18,
+        "below_initial_support": 7,
+        "post_lift_drop_away_from_target": 1,
+        "only_one_shoe_lifted": 4
+      },
+      "failure_entropy_nats": 1.1900894008581726,
+      "flags": {
+        "stagnation_50": 0,
+        "unproductive_motion_50": 0,
+        "below_support": 7,
+        "drop_proxy": 8,
+        "progressed_failure": 55
+      },
+      "both_lifted": 96,
+      "any_placed": 88,
+      "decisions": 4589,
+      "interactions": 45706,
+      "actor_seconds": 304.5178232223261,
+      "score_seconds": 23.73784016421996
+    },
+    "random": {
+      "discounted_return": 3.4975480994644705,
+      "mean_reward": 0.5400854490883649,
+      "total_reward": 29.441267879344522,
+      "max_reward": 0.8894970369338989,
+      "steps": 471.52,
+      "low_motion": 0.42343062868988063,
+      "mean_arm_motion": 0.009966763144396689,
+      "longest_stagnation": 8.73,
+      "final_xy_error_m": 0.08692274011344801,
+      "at_target_end": 0.91,
+      "unproductive_fraction": 0.0825413077482482,
+      "success": 36,
+      "failure": 64,
+      "rate": 0.36,
+      "ci95": [
+        0.2727122040140433,
+        0.4576459754839126
+      ],
+      "failure_types": {
+        "placement_orientation": 37,
+        "placement_xy": 17,
+        "below_initial_support": 3,
+        "only_one_shoe_lifted": 2,
+        "post_lift_drop_away_from_target": 5
+      },
+      "failure_entropy_nats": 1.1198532332645672,
+      "flags": {
+        "stagnation_50": 0,
+        "unproductive_motion_50": 0,
+        "below_support": 3,
+        "drop_proxy": 8,
+        "progressed_failure": 61
+      },
+      "both_lifted": 98,
+      "any_placed": 87,
+      "decisions": 4733,
+      "interactions": 47152,
+      "actor_seconds": 5769.467419537017,
+      "score_seconds": 37.433830495225266
+    },
+    "max": {
+      "discounted_return": 3.372450623917246,
+      "mean_reward": 0.5118995394743979,
+      "total_reward": 27.05555056815967,
+      "max_reward": 0.8645959369465709,
+      "steps": 447.08,
+      "low_motion": 0.3946320852244626,
+      "mean_arm_motion": 0.010442922027192872,
+      "longest_stagnation": 8.8,
+      "final_xy_error_m": 0.32018076806621104,
+      "at_target_end": 1.03,
+      "unproductive_fraction": 0.08938078706007277,
+      "success": 42,
+      "failure": 58,
+      "rate": 0.42,
+      "ci95": [
+        0.3279838267435473,
+        0.5179351329695703
+      ],
+      "failure_types": {
+        "placement_orientation": 38,
+        "placement_xy": 8,
+        "post_lift_drop_away_from_target": 4,
+        "below_initial_support": 7,
+        "only_one_shoe_lifted": 1
+      },
+      "failure_entropy_nats": 1.0599196503583486,
+      "flags": {
+        "stagnation_50": 0,
+        "unproductive_motion_50": 0,
+        "below_support": 7,
+        "drop_proxy": 11,
+        "progressed_failure": 51
+      },
+      "both_lifted": 99,
+      "any_placed": 92,
+      "decisions": 4493,
+      "interactions": 44708,
+      "actor_seconds": 5481.70604898897,
+      "score_seconds": 35.337456410517916
+    },
+    "min": {
+      "discounted_return": 3.5982667338731273,
+      "mean_reward": 0.5677807533554733,
+      "total_reward": 32.245164487026635,
+      "max_reward": 0.8879412914440036,
+      "steps": 501.29,
+      "low_motion": 0.42479430552276526,
+      "mean_arm_motion": 0.009302938572684914,
+      "longest_stagnation": 8.86,
+      "final_xy_error_m": 0.36021304323507886,
+      "at_target_end": 0.79,
+      "unproductive_fraction": 0.07588866239702971,
+      "success": 26,
+      "failure": 74,
+      "rate": 0.26,
+      "ci95": [
+        0.18404698464748132,
+        0.3537098944918718
+      ],
+      "failure_types": {
+        "placement_orientation": 34,
+        "placement_xy": 24,
+        "below_initial_support": 6,
+        "post_lift_drop_away_from_target": 8,
+        "only_one_shoe_lifted": 2
+      },
+      "failure_entropy_nats": 1.2643092381335335,
+      "flags": {
+        "stagnation_50": 0,
+        "unproductive_motion_50": 0,
+        "below_support": 6,
+        "drop_proxy": 14,
+        "progressed_failure": 68
+      },
+      "both_lifted": 98,
+      "any_placed": 84,
+      "decisions": 5024,
+      "interactions": 50129,
+      "actor_seconds": 6130.075859724777,
+      "score_seconds": 39.57871797657572
+    },
+    "top4": {
+      "discounted_return": 3.4588458453881032,
+      "mean_reward": 0.5209011184982956,
+      "total_reward": 27.492991656009107,
+      "max_reward": 0.8693949048221111,
+      "steps": 443.71,
+      "low_motion": 0.3937789806669083,
+      "mean_arm_motion": 0.010537709579099903,
+      "longest_stagnation": 8.67,
+      "final_xy_error_m": 0.09381823387359599,
+      "at_target_end": 1.05,
+      "unproductive_fraction": 0.09199247765339669,
+      "success": 43,
+      "failure": 57,
+      "rate": 0.43,
+      "ci95": [
+        0.33733298524110106,
+        0.5278461045078767
+      ],
+      "failure_types": {
+        "placement_orientation": 31,
+        "placement_xy": 13,
+        "below_initial_support": 4,
+        "post_lift_drop_away_from_target": 6,
+        "contact_without_lift": 1,
+        "only_one_shoe_lifted": 2
+      },
+      "failure_entropy_nats": 1.2802447133256503,
+      "flags": {
+        "stagnation_50": 0,
+        "unproductive_motion_50": 0,
+        "below_support": 4,
+        "drop_proxy": 11,
+        "progressed_failure": 52
+      },
+      "both_lifted": 97,
+      "any_placed": 90,
+      "decisions": 4458,
+      "interactions": 44371,
+      "actor_seconds": 5440.70625653374,
+      "score_seconds": 34.997597713256255
+    },
+    "top8": {
+      "discounted_return": 3.434181289297368,
+      "mean_reward": 0.5452158160880208,
+      "total_reward": 28.918544120872394,
+      "max_reward": 0.8688762770593166,
+      "steps": 461.95,
+      "low_motion": 0.40779968887962403,
+      "mean_arm_motion": 0.010145731522553636,
+      "longest_stagnation": 8.79,
+      "final_xy_error_m": 0.174823120078341,
+      "at_target_end": 0.97,
+      "unproductive_fraction": 0.08655005651300048,
+      "success": 37,
+      "failure": 63,
+      "rate": 0.37,
+      "ci95": [
+        0.2818236053432453,
+        0.46779470419057084
+      ],
+      "failure_types": {
+        "placement_orientation": 35,
+        "placement_xy": 17,
+        "below_initial_support": 5,
+        "only_one_shoe_lifted": 4,
+        "post_lift_drop_away_from_target": 2
+      },
+      "failure_entropy_nats": 1.165666942758912,
+      "flags": {
+        "stagnation_50": 0,
+        "unproductive_motion_50": 0,
+        "below_support": 5,
+        "drop_proxy": 7,
+        "progressed_failure": 58
+      },
+      "both_lifted": 96,
+      "any_placed": 89,
+      "decisions": 4637,
+      "interactions": 46195,
+      "actor_seconds": 5659.698832935421,
+      "score_seconds": 36.27036657067947
+    }
+  },
+  "stage_counts": {
+    "native": {
+      "approach": 375,
+      "gripper_contact": 387,
+      "lift": 220,
+      "transport": 209,
+      "placement": 1859,
+      "release": 1501,
+      "success": 38
+    },
+    "random": {
+      "approach": 374,
+      "gripper_contact": 371,
+      "lift": 214,
+      "transport": 209,
+      "placement": 2007,
+      "release": 1522,
+      "success": 36
+    },
+    "max": {
+      "approach": 406,
+      "gripper_contact": 379,
+      "lift": 206,
+      "transport": 163,
+      "placement": 1626,
+      "release": 1671,
+      "success": 42
+    },
+    "min": {
+      "approach": 311,
+      "gripper_contact": 387,
+      "lift": 225,
+      "transport": 328,
+      "placement": 1981,
+      "release": 1766,
+      "success": 26
+    },
+    "top4": {
+      "approach": 373,
+      "gripper_contact": 412,
+      "lift": 205,
+      "transport": 272,
+      "placement": 1614,
+      "release": 1539,
+      "success": 43
+    },
+    "top8": {
+      "approach": 381,
+      "gripper_contact": 394,
+      "lift": 269,
+      "transport": 205,
+      "placement": 1793,
+      "release": 1558,
+      "success": 37
+    }
+  },
+  "reward_by_stage": {
+    "native": {
+      "approach": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3070800232770853
+      },
+      "gripper_contact": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3319278866088329
+      },
+      "lift": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.36793271298065583
+      },
+      "transport": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.34322741442287125
+      },
+      "placement": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.5199953948413871
+      },
+      "release": {
+        "visiting_episodes": 87,
+        "mean_reward": 0.5197922903795649
+      },
+      "success": {
+        "visiting_episodes": 38,
+        "mean_reward": 0.3204149506544988
+      }
+    },
+    "random": {
+      "approach": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.304621464640937
+      },
+      "gripper_contact": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3167496259895464
+      },
+      "lift": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.3591522081497969
+      },
+      "transport": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.33562109870790313
+      },
+      "placement": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.5097989103700681
+      },
+      "release": {
+        "visiting_episodes": 84,
+        "mean_reward": 0.5540330840492584
+      },
+      "success": {
+        "visiting_episodes": 36,
+        "mean_reward": 0.23699674838119084
+      }
+    },
+    "max": {
+      "approach": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3025385958891917
+      },
+      "gripper_contact": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3160401608433264
+      },
+      "lift": {
+        "visiting_episodes": 98,
+        "mean_reward": 0.35972249722361666
+      },
+      "transport": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.31226981745955223
+      },
+      "placement": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.4754990346640275
+      },
+      "release": {
+        "visiting_episodes": 89,
+        "mean_reward": 0.5584985934213084
+      },
+      "success": {
+        "visiting_episodes": 42,
+        "mean_reward": 0.2845436758140013
+      }
+    },
+    "min": {
+      "approach": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3123333076538207
+      },
+      "gripper_contact": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.34675127779166026
+      },
+      "lift": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.3720096112790232
+      },
+      "transport": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.35317621108374936
+      },
+      "placement": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.5408265684274605
+      },
+      "release": {
+        "visiting_episodes": 79,
+        "mean_reward": 0.5945828502210212
+      },
+      "success": {
+        "visiting_episodes": 26,
+        "mean_reward": 0.2056631573762458
+      }
+    },
+    "top4": {
+      "approach": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.29274014344412636
+      },
+      "gripper_contact": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.3323734014493176
+      },
+      "lift": {
+        "visiting_episodes": 96,
+        "mean_reward": 0.3627443221193971
+      },
+      "transport": {
+        "visiting_episodes": 97,
+        "mean_reward": 0.3294454049077446
+      },
+      "placement": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.4967751955246157
+      },
+      "release": {
+        "visiting_episodes": 89,
+        "mean_reward": 0.5317162080296454
+      },
+      "success": {
+        "visiting_episodes": 43,
+        "mean_reward": 0.23679713075330786
+      }
+    },
+    "top8": {
+      "approach": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.29199280950843215
+      },
+      "gripper_contact": {
+        "visiting_episodes": 100,
+        "mean_reward": 0.324238375207127
+      },
+      "lift": {
+        "visiting_episodes": 98,
+        "mean_reward": 0.3786458711812649
+      },
+      "transport": {
+        "visiting_episodes": 97,
+        "mean_reward": 0.333261639247304
+      },
+      "placement": {
+        "visiting_episodes": 99,
+        "mean_reward": 0.5158551176329798
+      },
+      "release": {
+        "visiting_episodes": 88,
+        "mean_reward": 0.5962759993457937
+      },
+      "success": {
+        "visiting_episodes": 37,
+        "mean_reward": 0.32158280493741903
+      }
+    }
+  },
+  "rank_counts": {
+    "native": {
+      "1": 4589
+    },
+    "random": {
+      "9": 137,
+      "31": 134,
+      "15": 155,
+      "4": 144,
+      "6": 148,
+      "12": 152,
+      "10": 175,
+      "26": 128,
+      "3": 182,
+      "25": 147,
+      "14": 142,
+      "22": 161,
+      "17": 181,
+      "5": 144,
+      "11": 162,
+      "27": 137,
+      "28": 160,
+      "21": 145,
+      "2": 140,
+      "20": 134,
+      "23": 140,
+      "24": 145,
+      "16": 166,
+      "32": 131,
+      "19": 141,
+      "13": 165,
+      "30": 138,
+      "7": 158,
+      "29": 140,
+      "18": 131,
+      "1": 135,
+      "8": 135
+    },
+    "max": {
+      "1": 4493
+    },
+    "min": {
+      "32": 5023,
+      "31": 1
+    },
+    "top4": {
+      "2": 1089,
+      "1": 1092,
+      "4": 1140,
+      "3": 1137
+    },
+    "top8": {
+      "3": 576,
+      "2": 587,
+      "8": 595,
+      "5": 602,
+      "6": 583,
+      "7": 573,
+      "4": 551,
+      "1": 570
+    }
+  }
+}

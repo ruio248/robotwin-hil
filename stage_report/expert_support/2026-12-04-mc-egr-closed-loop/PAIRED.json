@@ -1,0 +1,280 @@
+{
+  "top8_vs_random": {
+    "estimate": -0.01,
+    "ci95": [
+      -0.12,
+      0.1
+    ],
+    "first_only": 15,
+    "second_only": 16,
+    "ties": 69,
+    "quantity": "failure rate difference",
+    "discordant_seeds_first": [
+      620004,
+      620008,
+      620016,
+      620018,
+      620020,
+      620021,
+      620030,
+      620053,
+      620066,
+      620072,
+      620087,
+      620093,
+      620094,
+      620101,
+      620102
+    ],
+    "discordant_seeds_second": [
+      620005,
+      620011,
+      620013,
+      620023,
+      620028,
+      620040,
+      620047,
+      620050,
+      620062,
+      620080,
+      620082,
+      620083,
+      620092,
+      620095,
+      620098,
+      620099
+    ],
+    "paired_scenes": 100
+  },
+  "max_vs_random": {
+    "estimate": -0.06,
+    "ci95": [
+      -0.15,
+      0.03
+    ],
+    "first_only": 8,
+    "second_only": 14,
+    "ties": 78,
+    "quantity": "failure rate difference",
+    "discordant_seeds_first": [
+      620008,
+      620018,
+      620020,
+      620053,
+      620066,
+      620074,
+      620077,
+      620087
+    ],
+    "discordant_seeds_second": [
+      620005,
+      620025,
+      620031,
+      620039,
+      620047,
+      620048,
+      620059,
+      620078,
+      620083,
+      620085,
+      620092,
+      620095,
+      620099,
+      620100
+    ],
+    "paired_scenes": 100
+  },
+  "top4_vs_random": {
+    "estimate": -0.07,
+    "ci95": [
+      -0.17,
+      0.04
+    ],
+    "first_only": 11,
+    "second_only": 18,
+    "ties": 71,
+    "quantity": "failure rate difference",
+    "discordant_seeds_first": [
+      620018,
+      620020,
+      620021,
+      620030,
+      620034,
+      620035,
+      620053,
+      620063,
+      620066,
+      620093,
+      620102
+    ],
+    "discordant_seeds_second": [
+      620001,
+      620028,
+      620031,
+      620047,
+      620050,
+      620052,
+      620059,
+      620062,
+      620065,
+      620067,
+      620076,
+      620078,
+      620080,
+      620082,
+      620083,
+      620092,
+      620095,
+      620099
+    ],
+    "paired_scenes": 100
+  },
+  "min_vs_random": {
+    "estimate": 0.1,
+    "ci95": [
+      0.01,
+      0.19
+    ],
+    "first_only": 16,
+    "second_only": 6,
+    "ties": 78,
+    "quantity": "failure rate difference",
+    "discordant_seeds_first": [
+      620004,
+      620012,
+      620016,
+      620021,
+      620030,
+      620035,
+      620056,
+      620066,
+      620072,
+      620074,
+      620077,
+      620087,
+      620093,
+      620097,
+      620101,
+      620102
+    ],
+    "discordant_seeds_second": [
+      620040,
+      620044,
+      620050,
+      620052,
+      620059,
+      620092
+    ],
+    "paired_scenes": 100
+  },
+  "top4_vs_max": {
+    "estimate": -0.01,
+    "ci95": [
+      -0.11,
+      0.09
+    ],
+    "first_only": 13,
+    "second_only": 14,
+    "ties": 73,
+    "quantity": "failure rate difference",
+    "discordant_seeds_first": [
+      620005,
+      620021,
+      620025,
+      620030,
+      620034,
+      620035,
+      620039,
+      620048,
+      620063,
+      620085,
+      620093,
+      620100,
+      620102
+    ],
+    "discordant_seeds_second": [
+      620001,
+      620008,
+      620028,
+      620050,
+      620052,
+      620062,
+      620065,
+      620067,
+      620074,
+      620076,
+      620077,
+      620080,
+      620082,
+      620087
+    ],
+    "paired_scenes": 100
+  },
+  "top8_vs_max": {
+    "estimate": 0.05,
+    "ci95": [
+      -0.06,
+      0.16
+    ],
+    "first_only": 17,
+    "second_only": 12,
+    "ties": 71,
+    "quantity": "failure rate difference",
+    "discordant_seeds_first": [
+      620004,
+      620016,
+      620021,
+      620025,
+      620030,
+      620031,
+      620039,
+      620048,
+      620059,
+      620072,
+      620078,
+      620085,
+      620093,
+      620094,
+      620100,
+      620101,
+      620102
+    ],
+    "discordant_seeds_second": [
+      620011,
+      620013,
+      620023,
+      620028,
+      620040,
+      620050,
+      620062,
+      620074,
+      620077,
+      620080,
+      620082,
+      620098
+    ],
+    "paired_scenes": 100
+  },
+  "min_minus_max_success": {
+    "estimate": -0.16,
+    "ci95": [
+      -0.26,
+      -0.05
+    ],
+    "first_only": 8,
+    "second_only": 24,
+    "ties": 68,
+    "quantity": "success rate difference"
+  },
+  "min_minus_random_success": {
+    "estimate": -0.1,
+    "ci95": [
+      -0.19,
+      -0.01
+    ],
+    "first_only": 6,
+    "second_only": 16,
+    "ties": 78,
+    "quantity": "success rate difference"
+  }
+}

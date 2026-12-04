@@ -1,0 +1,30 @@
+{
+  "historical": {
+    "development": 0.0810546875,
+    "final": 0.076171875
+  },
+  "max": {
+    "development": 0.1435546875,
+    "final": 0.044921875,
+    "locked_seed2042": {
+      "development": 0.0810546875,
+      "final": 0.044921875
+    }
+  },
+  "top4": {
+    "development": 0.06673177083333333,
+    "final": 0.042317708333333336,
+    "locked_seed2042": {
+      "development": 0.0576171875,
+      "final": 0.044921875
+    }
+  },
+  "top8": {
+    "development": 0.039388020833333336,
+    "final": 0.047526041666666664,
+    "locked_seed2042": {
+      "development": 0.0205078125,
+      "final": 0.052734375
+    }
+  }
+}

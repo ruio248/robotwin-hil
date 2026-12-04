@@ -24,5 +24,2129 @@
   "ubuntu_torch": "2.3.1",
   "ubuntu_torchvision": "0.18.1",
   "ubuntu_gpu": "NVIDIA GeForce RTX 4090 (driver 570.211.01)",
-  "rgb_preprocess_script_sha256": "88640c0722a4ce4377ada1dfbb2768a3efca360e5e3025f29746cbf6c563eefa"
+  "rgb_preprocess_script_sha256": "88640c0722a4ce4377ada1dfbb2768a3efca360e5e3025f29746cbf6c563eefa",
+  "formal_episodes": 600,
+  "smoke_episodes": 18,
+  "formal_environment_steps": 278261,
+  "smoke_environment_steps": 7930,
+  "formal_gpu_episode_hours": 15.386233670937104,
+  "smoke_gpu_episode_hours": 0.4401783487534461,
+  "gpu_hours_definition": "one JG GPU multiplied by measured serial per-episode wall time, setup through artifact write; actor serving and simulator overlap",
+  "formal_actor_seconds": 28786.17224094225,
+  "formal_scoring_seconds": 207.35580933047459,
+  "worker_wall_ledger": [
+    {
+      "log": "formal_max_620000_1796316691392421492.log",
+      "sha256": "6de9af9268594342ac95ce38c6467f8e15c4fe657018b07f2ed734a147806e4e",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796316691.3924215,
+      "end_unix": 1796317003.7753894,
+      "wall_s": 312.3829679489136,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620003_1796318392537076034.log",
+      "sha256": "302f934ec2a6cd9dd5753a7567b97c373579dee02b1a31065e6f1dcdae7b372f",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796318392.537076,
+      "end_unix": 1796318659.7859383,
+      "wall_s": 267.2488622665405,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620006_1796320041539990805.log",
+      "sha256": "e505ebc5d183c6ad9c4dd9b226d3604b94dc8e9317dc01bd3bb2e8fd5d0ee180",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796320041.539991,
+      "end_unix": 1796320354.0488389,
+      "wall_s": 312.50884795188904,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620010_1796321612855920406.log",
+      "sha256": "f60dcad7d8db90278fce27ef88cbcbd0985acc19790642af5595a0d21dd27451",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796321612.8559203,
+      "end_unix": 1796321926.4765756,
+      "wall_s": 313.62065529823303,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620013_1796323425367921451.log",
+      "sha256": "73c7dc5dcdbf5959f169222d454421a50eec77a69d6a8b59527274a973b3694b",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796323425.3679214,
+      "end_unix": 1796323812.5549746,
+      "wall_s": 387.18705320358276,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620016_1796325317748570382.log",
+      "sha256": "946597155b56f3db0e15bf19794aa3bc5eea52b46112b2e2fd92a05800980b73",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796325317.7485704,
+      "end_unix": 1796325634.1304386,
+      "wall_s": 316.3818681240082,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620020_1796327013078130054.log",
+      "sha256": "90758ef9cf2a7630dd1a0d3d5df4fd020ae165b6f6e0abe5a53ca8a8eca0e09b",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796327013.0781302,
+      "end_unix": 1796327344.0709872,
+      "wall_s": 330.9928569793701,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620023_1796328888853149125.log",
+      "sha256": "69c1992ec5d4a1074801f2b462bbb1b61679067200b33d2a065524127bd000c3",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796328888.8531492,
+      "end_unix": 1796329124.326326,
+      "wall_s": 235.47317671775818,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620026_1796330522165490087.log",
+      "sha256": "af9e043624527ed916527f6cf5677efb74575cdda1a5c7f9c7e1b5ef24a4d2b2",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796330522.1654902,
+      "end_unix": 1796330904.1639087,
+      "wall_s": 381.9984185695648,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620029_1796332271294234027.log",
+      "sha256": "10533b64805c55d6334f1db3e9e94ba5b6b3455ba8a4bfd81cf9ce761e6c54f7",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796332271.294234,
+      "end_unix": 1796332450.648563,
+      "wall_s": 179.35432887077332,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620032_1796333667730447463.log",
+      "sha256": "ca600140f958624376bc0f3466dc233783ee0891889112b3a74762d565a4d34e",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796333667.7304473,
+      "end_unix": 1796333908.3487492,
+      "wall_s": 240.61830186843872,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620035_1796335044021500716.log",
+      "sha256": "2ae33c1c48e3fdf9e4e3d3ec6d4ef1ec3f436bd87d6b1fe003029c635abba461",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796335044.0215006,
+      "end_unix": 1796335274.9592412,
+      "wall_s": 230.9377405643463,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620038_1796336665694562583.log",
+      "sha256": "e0e1475e8128abee33a4547d5854dd6652068c425479843dcd59ccf37e4fe14a",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796336665.6945627,
+      "end_unix": 1796336984.6376088,
+      "wall_s": 318.94304609298706,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620041_1796338490896155331.log",
+      "sha256": "4a8eae5d4f8bb7e4162c66944ed7c58d3b30b75890eed473c9a9aaebbe670a8f",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796338490.8961554,
+      "end_unix": 1796338799.7114456,
+      "wall_s": 308.8152902126312,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620044_1796340178835614590.log",
+      "sha256": "87f1568f4c95ecba023eb772e05f508dcc3371ef2d28da7d1cf594b22fdb8080",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796340178.8356144,
+      "end_unix": 1796340419.2054045,
+      "wall_s": 240.36979007720947,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620048_1796341709073957798.log",
+      "sha256": "c04171baf9e1af6cef4e4df02aecf8f42d103463bae15d631288102641b29ce4",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796341709.073958,
+      "end_unix": 1796342017.9120176,
+      "wall_s": 308.8380596637726,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620051_1796343427966852225.log",
+      "sha256": "a2ae2942ab6035e08be2271942869c54750672431cade7af9a97fe88e8252dd8",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796343427.9668524,
+      "end_unix": 1796343811.9948792,
+      "wall_s": 384.0280268192291,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620054_1796345144692952011.log",
+      "sha256": "2125189f8bfdc30dffbd6a96066e6d360ac6d5334a9d0daaf089b10247204eb0",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796345144.6929522,
+      "end_unix": 1796345378.734395,
+      "wall_s": 234.04144287109375,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620057_1796346735727482287.log",
+      "sha256": "eee5299ec2515890439c1cc702525c5a462e5fcf819c6659dd5d26e38b31ebd4",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796346735.7274823,
+      "end_unix": 1796347044.3555686,
+      "wall_s": 308.62808632850647,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620060_1796348521309313669.log",
+      "sha256": "10d05915081758c4fca089fa1b85112fa43ea40abfe58ccd085cdeb91410bfd3",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796348521.3093138,
+      "end_unix": 1796348836.5513916,
+      "wall_s": 315.2420778274536,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620063_1796350162081826016.log",
+      "sha256": "777899e34b61b099c4808c1f845f8c86c02754cb831912c3a89196f0ed35b3ee",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796350162.081826,
+      "end_unix": 1796350471.655748,
+      "wall_s": 309.573921918869,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620066_1796351919024154219.log",
+      "sha256": "66f167457a2ac4f542fc4d219a4f53c67eea42e8a85ab1efafecdcc55e13ba72",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796351919.0241542,
+      "end_unix": 1796352307.5622697,
+      "wall_s": 388.5381155014038,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620069_1796353945967311118.log",
+      "sha256": "6f9ca1bc431fd431d2adde5bc7deee92e204a72f9d22ffee55b9df53157a6618",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796353945.9673111,
+      "end_unix": 1796354321.9697464,
+      "wall_s": 376.00243520736694,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620072_1796355880237738048.log",
+      "sha256": "f8a59963ab76a9079a2c49d4a956697961d98b24a013afcc0c96943728560443",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796355880.237738,
+      "end_unix": 1796356194.994033,
+      "wall_s": 314.7562952041626,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620075_1796357582969327748.log",
+      "sha256": "603366d9fa812901d6bd4de7ec3619af8f6cf1ba5909e71912fa69b56d1ed767",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796357582.969328,
+      "end_unix": 1796357967.3778715,
+      "wall_s": 384.40854358673096,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620078_1796359333529324560.log",
+      "sha256": "a3bf4203464b06e37aaa51ec2b1ab6ac28f0a2fed840be2e4ff20339a16638d2",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796359333.5293245,
+      "end_unix": 1796359587.052356,
+      "wall_s": 253.5230314731598,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620081_1796360871007822989.log",
+      "sha256": "d7e4623044f05541328e0afc6d28c9975e8ad93354bc5046b38d871fb5152a74",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796360871.007823,
+      "end_unix": 1796361177.3836017,
+      "wall_s": 306.37577867507935,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620084_1796362574807214795.log",
+      "sha256": "86ceb936fc5a608e23cfa13d0403ddca25b41b85c8f116cb8e5395b4b1cad386",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796362574.8072147,
+      "end_unix": 1796362893.9716432,
+      "wall_s": 319.1644284725189,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620087_1796364336519469169.log",
+      "sha256": "a0a28d829d22552a277a413d1c072f89b133a313335a69a1ef03b4027ab651bf",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796364336.519469,
+      "end_unix": 1796364569.109586,
+      "wall_s": 232.59011697769165,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620090_1796365729707280107.log",
+      "sha256": "60c13cbbeed8f8b7b7fefa792c2fa421cb67f60825bf801cf0c8d35100749492",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796365729.7072802,
+      "end_unix": 1796366034.8870914,
+      "wall_s": 305.17981123924255,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620093_1796367342470409640.log",
+      "sha256": "cc199c8ab72d29b0e9c89275080cc3221ea255da5fa2c936abe92e0e5bd36bfb",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796367342.4704096,
+      "end_unix": 1796367520.1073267,
+      "wall_s": 177.6369171142578,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620096_1796368853610034671.log",
+      "sha256": "ffb2a644c9e5290b34699943d4fca1d670f713a3c8efab775896c3f3254f6f22",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796368853.6100347,
+      "end_unix": 1796369164.3976762,
+      "wall_s": 310.78764152526855,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620099_1796370493495491364.log",
+      "sha256": "13a1f695ef8c9f3e5de109de7aff01317abd53e846434e76875860f1fdb1360b",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796370493.4954913,
+      "end_unix": 1796370677.80651,
+      "wall_s": 184.31101870536804,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_max_620102_1796371789224895397.log",
+      "sha256": "aa2fd60affe268d07d40f156073fbb02067daed9d29d3286c99616f2cfbfa158",
+      "cohort": "formal",
+      "mode": "max",
+      "start_unix": 1796371789.2248955,
+      "end_unix": 1796371863.7504048,
+      "wall_s": 74.52550935745239,
+      "committed_episodes": 1
+    },
+    {
+      "log": "formal_min_620000_1796317004837311139.log",
+      "sha256": "3e7fc563966eeace2ad4038abfd3b278f363e7e9ebfc9922a09ed12d131401e4",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796317004.8373113,
+      "end_unix": 1796317322.5709593,
+      "wall_s": 317.7336480617523,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620003_1796318660823328740.log",
+      "sha256": "3868cc10d3c3c1ea33de7a7c1abf75149b6dd184651817c40576b30d3266d0ea",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796318660.8233287,
+      "end_unix": 1796319045.8439786,
+      "wall_s": 385.02064990997314,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620006_1796320355113579284.log",
+      "sha256": "9dfab9c88bbec4badcc2e9e708fdf41b4983a7ba9b90e4980ce8c7c924b88bcd",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796320355.1135793,
+      "end_unix": 1796320592.8806994,
+      "wall_s": 237.76712012290955,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620010_1796321927556100875.log",
+      "sha256": "19d80ebe4ee4451889ca693c1e66b7ef7c541c618ea88d452c4f243d8a641ebd",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796321927.5561008,
+      "end_unix": 1796322307.892672,
+      "wall_s": 380.33657121658325,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620013_1796323813646519407.log",
+      "sha256": "4608a554b568e0934f3aa33ade823ab5a9f030678668d2a128cd4ba9f3322e73",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796323813.6465192,
+      "end_unix": 1796324199.3098552,
+      "wall_s": 385.6633360385895,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620016_1796325635206082258.log",
+      "sha256": "1df300fb0534602d6e397b7181e7e814d59a5ed346c8d498167ba58edd157f1c",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796325635.2060823,
+      "end_unix": 1796325945.899692,
+      "wall_s": 310.69360971450806,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620020_1796327345154286939.log",
+      "sha256": "6ea7ffd7bbdfe88d1b4a705ea71977b7d4b3cf547953fb52fdf93b966f9ff158",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796327345.1542869,
+      "end_unix": 1796327665.9165547,
+      "wall_s": 320.76226782798767,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620023_1796329125379725480.log",
+      "sha256": "797ed78fb43f1a5e064efa85851d77661541814a3e0cf98c762bbdcac6db058d",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796329125.3797255,
+      "end_unix": 1796329428.6241307,
+      "wall_s": 303.2444052696228,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620026_1796330905261578090.log",
+      "sha256": "8b3e1bd96ba2bd0786fc76e364b2abe069f1f5dc957ef4281ac80224008f640d",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796330905.261578,
+      "end_unix": 1796331289.4566712,
+      "wall_s": 384.1950931549072,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620029_1796332451677736987.log",
+      "sha256": "38447edc0d0601df39d28433abc18b8364efd09010c651b656ea58e25f5c19ca",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796332451.677737,
+      "end_unix": 1796332761.9537678,
+      "wall_s": 310.2760307788849,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620032_1796333909399690243.log",
+      "sha256": "c39ddcee8e45a8728ac01818c69492bdbe17236a6cfb29e968f7b16111730c9c",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796333909.3996902,
+      "end_unix": 1796334145.1433325,
+      "wall_s": 235.74364233016968,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620035_1796335276008909867.log",
+      "sha256": "21f0749c017217f8680732666fb46ba8a5f494c4936c9d410b79e1ed756eb9c4",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796335276.00891,
+      "end_unix": 1796335577.8067656,
+      "wall_s": 301.79785561561584,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620038_1796336985727335048.log",
+      "sha256": "aee6c776cc66a10fd997987f58dbcd8eddb7ada6e5a8a5cb0dc5a3ffc0d2e275",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796336985.7273352,
+      "end_unix": 1796337311.0815818,
+      "wall_s": 325.3542466163635,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620041_1796338800798217510.log",
+      "sha256": "da4fe5dd57882763b8611aa89a861605e7f2440c957bc54dab803eaf1d06f1cf",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796338800.7982175,
+      "end_unix": 1796339110.7569664,
+      "wall_s": 309.95874881744385,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620044_1796340420260369340.log",
+      "sha256": "dc4c9a253d1501e48eb7d38a3ebe033409cb7ee0e4f2a8175cb8711d69268476",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796340420.2603693,
+      "end_unix": 1796340659.5309238,
+      "wall_s": 239.2705545425415,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620048_1796342018990394125.log",
+      "sha256": "4c660af142e2360110e58a8a7b9b65f37f631e22b3b4c6cf48cb7a80cbf45b23",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796342018.990394,
+      "end_unix": 1796342333.3020124,
+      "wall_s": 314.3116183280945,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620051_1796343813109639870.log",
+      "sha256": "a120380bd43db91ccb3e06d260e3b320ee90fa9903e3201fc4f3cc3b1dbd3323",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796343813.10964,
+      "end_unix": 1796344051.0157042,
+      "wall_s": 237.90606427192688,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620054_1796345379785278685.log",
+      "sha256": "807e1f4c45df0c6ac3606fdcae555d78643692898cd562c4c740b2147e271388",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796345379.7852788,
+      "end_unix": 1796345687.6149669,
+      "wall_s": 307.8296880722046,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620057_1796347045441313448.log",
+      "sha256": "229211c2512740273fe882c88cb774e54980671b2d0e7572662e753754ec9f50",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796347045.4413135,
+      "end_unix": 1796347353.5929704,
+      "wall_s": 308.1516568660736,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620060_1796348837633754655.log",
+      "sha256": "e8cd3e61cbcd14783a614080dc702e4959e456111af4348acfc1aab8e50e3641",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796348837.6337547,
+      "end_unix": 1796349155.986132,
+      "wall_s": 318.3523771762848,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620063_1796350472746701566.log",
+      "sha256": "aa31ddef55b0fa46ba4b01390dfca14b2fc1f690204adaa600f628a5677ccc0c",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796350472.7467015,
+      "end_unix": 1796350781.330777,
+      "wall_s": 308.5840754508972,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620066_1796352308675129271.log",
+      "sha256": "b5b53ae0ed9a6cf062e2b6291713604af231749f33f44d0e7e57de99d6ba6cb0",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796352308.6751294,
+      "end_unix": 1796352695.0205977,
+      "wall_s": 386.3454682826996,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620069_1796354323090087389.log",
+      "sha256": "97dc47214870ea95e02426becd12a6b5c370eb4494f6a73ca7f5c46c24e7bab7",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796354323.0900874,
+      "end_unix": 1796354707.9189603,
+      "wall_s": 384.82887291908264,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620072_1796356196087492098.log",
+      "sha256": "2a2e082bba1ef96e31e7aa2a1c714cf325ca31bb24ca0243d036433aacb94328",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796356196.087492,
+      "end_unix": 1796356583.056183,
+      "wall_s": 386.96869111061096,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620075_1796357968499441572.log",
+      "sha256": "1b62ce4fb387c21211c92abce0244f8ca5a00aa2c439851bcc421b2e3e39e7a0",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796357968.4994416,
+      "end_unix": 1796358358.2098792,
+      "wall_s": 389.7104375362396,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620078_1796359588118453098.log",
+      "sha256": "fee45c037345bad6e21308d344515571c28438d12488e61a6873959c78e54f8c",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796359588.118453,
+      "end_unix": 1796359903.8886187,
+      "wall_s": 315.770165681839,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620081_1796361178469802438.log",
+      "sha256": "ebb63beb01c83ae8dd372fbd3e240ed2df84bf41329684d9f3ee21aab02e467f",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796361178.4698024,
+      "end_unix": 1796361559.9115736,
+      "wall_s": 381.4417712688446,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620084_1796362895064631692.log",
+      "sha256": "8b5ac800d4652fa11573ff5d42461f784309b3b5535a25fce51de8abac751760",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796362895.0646317,
+      "end_unix": 1796363284.9554849,
+      "wall_s": 389.8908531665802,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620087_1796364570174288539.log",
+      "sha256": "6b608dc315f1482fd764fc3722db6a96944260bc0c9469cceaadc6a62fe20d13",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796364570.1742887,
+      "end_unix": 1796364801.7335677,
+      "wall_s": 231.55927896499634,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620090_1796366035968200632.log",
+      "sha256": "fc693e29e10ba792e16bf8517f5b2f2fc38c7bc0e24fac65b22fbb40303a9e25",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796366035.9682007,
+      "end_unix": 1796366350.7535374,
+      "wall_s": 314.7853367328644,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620093_1796367521149532926.log",
+      "sha256": "d1ca4154ec6d669f1ef109b11130eac69e129a95033ea53debf09749c93b3fc9",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796367521.149533,
+      "end_unix": 1796367829.8806965,
+      "wall_s": 308.7311635017395,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620096_1796369165477969608.log",
+      "sha256": "e20fca1b25161f30bc9d447ede0816a59e357a177f140f487e15274c086ba48c",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796369165.4779696,
+      "end_unix": 1796369548.6821117,
+      "wall_s": 383.20414209365845,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620099_1796370678860853361.log",
+      "sha256": "ef936bbbede5d495318c5e50bba579ca65b745490e40264befb3f21ee8114576",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796370678.8608532,
+      "end_unix": 1796371058.7008252,
+      "wall_s": 379.83997201919556,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_min_620102_1796371864694692346.log",
+      "sha256": "7d7f16f94d581db0c127be24a80f6291d314c72978cd4b4cab7fe2e255d75f7d",
+      "cohort": "formal",
+      "mode": "min",
+      "start_unix": 1796371864.6946924,
+      "end_unix": 1796371996.3650296,
+      "wall_s": 131.6703372001648,
+      "committed_episodes": 1
+    },
+    {
+      "log": "formal_native_620000_1796316230644029870.log",
+      "sha256": "edac7bdfa19908e0a1d5f899073b9529f34602e5dce84347101fb8901173a538",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796316230.6440299,
+      "end_unix": 1796316376.1433113,
+      "wall_s": 145.4992814064026,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620003_1796317925762547523.log",
+      "sha256": "eebb55bb36ba03ada282fde81aed17d15b67c0c3fe34f9bd5491215d537e353f",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796317925.7625475,
+      "end_unix": 1796318074.0866504,
+      "wall_s": 148.32410287857056,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620006_1796319681070560284.log",
+      "sha256": "68234ff4f86cc021e02a929c50add17fd58bd3fa0805b8b1f162b9e52aa11f51",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796319681.0705602,
+      "end_unix": 1796319800.3274267,
+      "wall_s": 119.25686645507812,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620010_1796321152131857933.log",
+      "sha256": "1e83c518643193424b18d55214c87a96a6912e9d2faf8ce88b21ab5ed1d6758c",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796321152.1318579,
+      "end_unix": 1796321297.6606708,
+      "wall_s": 145.52881288528442,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620013_1796322865531677891.log",
+      "sha256": "e2116fc04c946e5750395e152b23ef264b538192a412c26b80cda26f8c0f7e56",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796322865.531678,
+      "end_unix": 1796323039.524167,
+      "wall_s": 173.99248909950256,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620016_1796324904263788540.log",
+      "sha256": "c1628caddab033642f3e58a27b12e965725d1522a12e801a990e77ee12c15af8",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796324904.2637885,
+      "end_unix": 1796325080.9465132,
+      "wall_s": 176.68272471427917,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620020_1796326645814722514.log",
+      "sha256": "edd483ffc6e89b0e036f917eadf8e8cbc7e16d8b7eb79d64365a86052b4778e8",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796326645.8147225,
+      "end_unix": 1796326765.0577714,
+      "wall_s": 119.2430489063263,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620023_1796328441358135932.log",
+      "sha256": "6b46ca932604a1ee7c7b29b8ef3e67c461dfc229ae2c6e8385ce031d403cbae0",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796328441.3581357,
+      "end_unix": 1796328580.8312674,
+      "wall_s": 139.47313165664673,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620026_1796329963222693580.log",
+      "sha256": "55bad554ccb0a1d844ce7aef5e014098bea7ed2d0c531fb06e95b9e1545a5da4",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796329963.2226937,
+      "end_unix": 1796330137.220981,
+      "wall_s": 173.99828720092773,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620029_1796331913415128656.log",
+      "sha256": "36ea60c5ce13c13c763a5f86faa465757b2257406f0198bdcff79a3aee1839e1",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796331913.4151285,
+      "end_unix": 1796332029.0725884,
+      "wall_s": 115.65745997428894,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620032_1796333323035677804.log",
+      "sha256": "24176a2f1fc7ab7127f3586a1fc37c8f348b28032caf49d9092b1f8063706f28",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796333323.0356777,
+      "end_unix": 1796333435.2385042,
+      "wall_s": 112.20282649993896,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620035_1796334698018634891.log",
+      "sha256": "0ab70b4e129f13916b3186aa32fc965dfee01ebcc80d197a758f9e864e6a8ee2",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796334698.018635,
+      "end_unix": 1796334810.9569929,
+      "wall_s": 112.93835783004761,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620038_1796336126170200065.log",
+      "sha256": "839b229d3dcc0dce3ba2d4d5f6307bf19c4fde694b73ef934b140e7ae0058396",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796336126.1702,
+      "end_unix": 1796336271.3588974,
+      "wall_s": 145.18869733810425,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620041_1796338027237974118.log",
+      "sha256": "4e4798bd5c041638bddf8178320257fbf2bd310c441f3e27915788c5fa18f380",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796338027.237974,
+      "end_unix": 1796338176.8376746,
+      "wall_s": 149.5997006893158,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620044_1796339739961397128.log",
+      "sha256": "5784c2226174a1e13ebe9c7641a827b6277748ef8cab6e7ce238e2e10befb037",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796339739.9613972,
+      "end_unix": 1796339859.9777126,
+      "wall_s": 120.01631546020508,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620048_1796341151210859214.log",
+      "sha256": "47cd0657d4e88fb60326b99dd52d82ae41f0c3f7b7708928eac0ee03f615b9a7",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796341151.2108593,
+      "end_unix": 1796341323.1761146,
+      "wall_s": 171.96525526046753,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620051_1796342964712419651.log",
+      "sha256": "3f65a4194c78bdc35a027a2f4dfa6be1d1e2e873fa6ef264de9db38b3971839c",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796342964.7124195,
+      "end_unix": 1796343105.188036,
+      "wall_s": 140.47561645507812,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620054_1796344755167090592.log",
+      "sha256": "4e338753c58d81d0d53a02c26fd1b33381ed194a583cc4e6f8b01bcd8231365d",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796344755.1670907,
+      "end_unix": 1796344896.74445,
+      "wall_s": 141.5773594379425,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620057_1796346174990054107.log",
+      "sha256": "7c207f50734d99432c723dd1e1baa482bff321afa0e4d8b7c92e3cbbd2a1b62f",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796346174.9900541,
+      "end_unix": 1796346351.6553762,
+      "wall_s": 176.6653220653534,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620060_1796348054393024387.log",
+      "sha256": "3e7563904343081a37fbd35efd7c23aa5c5f7c657e01b66ab3f0c5dccbe9b0e7",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796348054.3930244,
+      "end_unix": 1796348204.2826998,
+      "wall_s": 149.88967537879944,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620063_1796349661129478795.log",
+      "sha256": "f3da73402d103ef0071671d782c327aa53a7baa67e12873ee5485945374fdf3e",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796349661.129479,
+      "end_unix": 1796349800.1314971,
+      "wall_s": 139.0020182132721,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620066_1796351398625531268.log",
+      "sha256": "28e9c0d302339565ec12bf2c585395d6d1f5698a1b5fd3d3be449ff4b9d90e83",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796351398.6255314,
+      "end_unix": 1796351576.6662407,
+      "wall_s": 178.04070925712585,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620069_1796353396181120527.log",
+      "sha256": "8f91634dc002fffbb9f08367bacdc251166de3c665195f12d6ed7b34cb46912e",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796353396.1811204,
+      "end_unix": 1796353568.1746407,
+      "wall_s": 171.99352025985718,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620072_1796355467723772183.log",
+      "sha256": "89d88e3f2b50a437b051857f0b9b5373df964bd6ec7eb3a015a0735564106e19",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796355467.723772,
+      "end_unix": 1796355641.2918892,
+      "wall_s": 173.56811714172363,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620075_1796357147649007950.log",
+      "sha256": "b14106939416b65435896ae32bd8236fcedadf44b573931b348c6c67c3553874",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796357147.6490078,
+      "end_unix": 1796357265.8451,
+      "wall_s": 118.19609212875366,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620078_1796358921441905634.log",
+      "sha256": "206852dfb04d9e43033101c4a41c7b585297a32d7dbe5fc71b6df2b77af792f2",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796358921.4419057,
+      "end_unix": 1796359017.5342677,
+      "wall_s": 96.09236192703247,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620081_1796360343818708457.log",
+      "sha256": "18fce255ca5a415446e9d1061cd47ebef0372d5c85e782e20365695183f7a66a",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796360343.8187084,
+      "end_unix": 1796360485.3432534,
+      "wall_s": 141.52454495429993,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620084_1796362040088047104.log",
+      "sha256": "20fdddea6f2f17ffc309809f7b233cc5483f67ca7f878bbbe1503ed66556438f",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796362040.088047,
+      "end_unix": 1796362188.9129195,
+      "wall_s": 148.8248724937439,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620087_1796364063412768677.log",
+      "sha256": "def8a85725984233df2ebb1317a73a40fa189225cb5242601d6d087364885458",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796364063.4127688,
+      "end_unix": 1796364173.8965826,
+      "wall_s": 110.4838137626648,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620090_1796365197962172651.log",
+      "sha256": "da5e00dd87f38e278338c2bd335970723d1dbed7b572749c6dd63329bf2811ae",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796365197.9621727,
+      "end_unix": 1796365340.215928,
+      "wall_s": 142.25375533103943,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620093_1796366970114735206.log",
+      "sha256": "486305d19d81d67d39f0eec51a87d3a8b712fddb8142a78c68741be890543714",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796366970.1147351,
+      "end_unix": 1796367090.3784156,
+      "wall_s": 120.26368045806885,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620096_1796368393496272930.log",
+      "sha256": "6110f19b0bcb405c5adfad684d5e63987eb42ca6efd297a13a4a0d84c7bd84ac",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796368393.4962728,
+      "end_unix": 1796368540.9670498,
+      "wall_s": 147.47077703475952,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620099_1796370098688083228.log",
+      "sha256": "703ca4e027785e6d6e13fb67d8a5b5988500e64688b780631d27c8e0dad5e6b2",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796370098.6880832,
+      "end_unix": 1796370183.149441,
+      "wall_s": 84.46135783195496,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_native_620102_1796371611665157128.log",
+      "sha256": "e334e806991e7f5a332da038df04e3243214b7eb45776b5e8dd0da1f3796936e",
+      "cohort": "formal",
+      "mode": "native",
+      "start_unix": 1796371611.665157,
+      "end_unix": 1796371674.4501972,
+      "wall_s": 62.78504014015198,
+      "committed_episodes": 1
+    },
+    {
+      "log": "formal_random_620000_1796316377186437885.log",
+      "sha256": "f015ce94a853cce0f636179ff459a8c16500beba2a20e29dd62b8fb71888a7ea",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796316377.1864378,
+      "end_unix": 1796316690.3384597,
+      "wall_s": 313.1520218849182,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620003_1796318075131145395.log",
+      "sha256": "38112de04a70243ce0e447c05279d58b8a77f321872bde5c92b997aa9bf19f14",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796318075.1311455,
+      "end_unix": 1796318391.4786263,
+      "wall_s": 316.3474807739258,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620006_1796319801351131706.log",
+      "sha256": "786107a8a33f49ec67e48960e8f41251584383ccda9e02037e2d2e4609dd4e5d",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796319801.3511317,
+      "end_unix": 1796320040.5079675,
+      "wall_s": 239.15683579444885,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620010_1796321298716860374.log",
+      "sha256": "e1ca0ee6b55649711c3e66af9688910f92685042754e5bbe4b03212bfad99e44",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796321298.7168605,
+      "end_unix": 1796321611.7898872,
+      "wall_s": 313.0730266571045,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620013_1796323040596444069.log",
+      "sha256": "3fe7a335a6c413a325bed8d3d72a15af590458f5c97b01d4a95a0af42e995ae4",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796323040.5964441,
+      "end_unix": 1796323424.2724526,
+      "wall_s": 383.6760084629059,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620016_1796325082027123831.log",
+      "sha256": "1ed1270b26b929fa0fcd0884d39c518aa2c8ae12624d8c8f98e8a337364d689b",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796325082.0271237,
+      "end_unix": 1796325316.698015,
+      "wall_s": 234.67089128494263,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620020_1796326766106817239.log",
+      "sha256": "fd41073560c3ce5aa59d7e0b2d0c8a1f0ab55b98cdb623c7cc907d9b60734368",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796326766.1068172,
+      "end_unix": 1796327012.0209734,
+      "wall_s": 245.9141561985016,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620023_1796328581896758287.log",
+      "sha256": "c2008f3240171e8777b4737451230392c314ab3ce229b3026aefa1e28b10e5bd",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796328581.8967583,
+      "end_unix": 1796328887.771589,
+      "wall_s": 305.87483072280884,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620026_1796330138309224155.log",
+      "sha256": "d9a6383321155b17889941096618a7510e2f6249aafe6424ac761c542d9d4f18",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796330138.3092241,
+      "end_unix": 1796330521.0565205,
+      "wall_s": 382.747296333313,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620029_1796332030112806243.log",
+      "sha256": "70304b9ceb879aa952fad8fdbba525b83f665680ae4ae3b26016f4d9f138d06f",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796332030.112806,
+      "end_unix": 1796332270.2370605,
+      "wall_s": 240.12425446510315,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620032_1796333436283797903.log",
+      "sha256": "3a82327f2086fd5db08f8dc2f1fa6558b6ef83a9c5cc38c61e26c69e920a1616",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796333436.283798,
+      "end_unix": 1796333666.6777518,
+      "wall_s": 230.39395380020142,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620035_1796334811997611866.log",
+      "sha256": "227a3d757b1d786f6acbcec2ab1602eff1613e01ed612a9ac0d3fbd3a158e894",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796334811.9976118,
+      "end_unix": 1796335042.972971,
+      "wall_s": 230.97535920143127,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620038_1796336272423130760.log",
+      "sha256": "02cf61be7a94685b4b301abaadcd0bf6ddc29dd5d20a092eb2eb26fbaa4e7f7d",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796336272.423131,
+      "end_unix": 1796336664.5841198,
+      "wall_s": 392.1609888076782,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620041_1796338177909265177.log",
+      "sha256": "3f01ace58de4a3940c3e16c291c04a3444daaa185a1b5a4583dc148396cde286",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796338177.909265,
+      "end_unix": 1796338489.8093898,
+      "wall_s": 311.9001247882843,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620044_1796339861028799387.log",
+      "sha256": "7b58156fe1d54029f50cff35309eb32f3cd9a9599fe4db94a02c0878b1e18806",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796339861.0287995,
+      "end_unix": 1796340177.752758,
+      "wall_s": 316.72395849227905,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620048_1796341324284404188.log",
+      "sha256": "c8653dcdbe588c379fc8f96fc8d76b2aa3b2c76fb529bae203fdbba02fe31ee8",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796341324.2844043,
+      "end_unix": 1796341707.9625099,
+      "wall_s": 383.67810559272766,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620051_1796343106260441196.log",
+      "sha256": "111437f6a8f92195aa1263084f6e353051af3061b5c072bd738db05b4e73de88",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796343106.260441,
+      "end_unix": 1796343426.8909676,
+      "wall_s": 320.6305265426636,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620054_1796344897812443731.log",
+      "sha256": "af4af7a1a429dc834117214071f5971bbf096aa54c99c415be835b409445b8ec",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796344897.8124437,
+      "end_unix": 1796345143.6323476,
+      "wall_s": 245.81990385055542,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620057_1796346352743715055.log",
+      "sha256": "ab263a2b0836a2c690618e5ab67b257659678f44a1f3cf992eac59ffc4d95dcc",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796346352.743715,
+      "end_unix": 1796346734.6200564,
+      "wall_s": 381.876341342926,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620060_1796348205361954859.log",
+      "sha256": "f734c9072ccd59502e42636c3cac24da2e0286d100494b753e17627d170a6efa",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796348205.361955,
+      "end_unix": 1796348520.2254364,
+      "wall_s": 314.86348152160645,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620063_1796349801207804854.log",
+      "sha256": "dc5942f18e8c3d41f059428f55904e4f3b5dd72ffcfd7ccebee3fa7c5516de7f",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796349801.207805,
+      "end_unix": 1796350160.9792695,
+      "wall_s": 359.77146458625793,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620066_1796351577764819196.log",
+      "sha256": "33420257aa8d1b74ae5aebbe62128c1843b5eef1ea233a349cd014f90d62ddff",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796351577.7648191,
+      "end_unix": 1796351917.9249036,
+      "wall_s": 340.1600844860077,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620069_1796353569273761273.log",
+      "sha256": "2ea9ded3256d4028bbb672b8cab5ed2baa1ec300cc165d2aa553b7f2439f51bf",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796353569.2737613,
+      "end_unix": 1796353944.8582094,
+      "wall_s": 375.58444809913635,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620072_1796355642385931858.log",
+      "sha256": "c0b5b17f31ef8d16b7ee65bb528bcdaef22bab9904cf804900de914e0e7134a7",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796355642.3859317,
+      "end_unix": 1796355879.178229,
+      "wall_s": 236.79229736328125,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620075_1796357266894683533.log",
+      "sha256": "c1d21265445cf9478420a08e93a7fd32fc8a3bfd5ed62cab6f2359dbbcc8126d",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796357266.8946836,
+      "end_unix": 1796357581.876751,
+      "wall_s": 314.9820673465729,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620078_1796359018568467432.log",
+      "sha256": "5d12cc8d5bf2dcdc50ed58c543e6f7bcb451242edb93dcae0dcdd0b5722875c2",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796359018.5684674,
+      "end_unix": 1796359332.442964,
+      "wall_s": 313.8744966983795,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620081_1796360486418392116.log",
+      "sha256": "2a5956b58c8f8174581a52dedb99473fc37e9f26a5dffbb58cda06f94d35d715",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796360486.4183922,
+      "end_unix": 1796360869.904729,
+      "wall_s": 383.48633670806885,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620084_1796362189991343819.log",
+      "sha256": "9d12324acacd9baf097ff4d1a495887fb2436b23d5e952eb945e77483632f24f",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796362189.991344,
+      "end_unix": 1796362573.6913557,
+      "wall_s": 383.7000117301941,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620087_1796364174948129677.log",
+      "sha256": "0636af3f6a43071ec5f700716118837d79efac54c6b1de1b8354bc69f0b4337e",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796364174.94813,
+      "end_unix": 1796364335.4839857,
+      "wall_s": 160.53585577011108,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620090_1796365341289121259.log",
+      "sha256": "518c44a7b80812f6651214efc6c96b29d9f9d447e8aef2b0c6258d8d82976fbf",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796365341.2891214,
+      "end_unix": 1796365728.5933335,
+      "wall_s": 387.30421209335327,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620093_1796367091441095206.log",
+      "sha256": "1c8f6777119979bb839ed2987ee3087febae46103e5185bf55450c98f0074aae",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796367091.441095,
+      "end_unix": 1796367341.3927562,
+      "wall_s": 249.95166110992432,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620096_1796368542036638207.log",
+      "sha256": "aaf6569e4174a859affca3b9f9108d0a97ba08621fce4b0bbddf0e6a9e9d28af",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796368542.0366383,
+      "end_unix": 1796368852.5235922,
+      "wall_s": 310.48695397377014,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620099_1796370184180213613.log",
+      "sha256": "86c16766bde3bdb2fc9e48e6d2ec71a5d5c54773f4b5485818bd7b3ce11d6660",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796370184.1802135,
+      "end_unix": 1796370492.4226537,
+      "wall_s": 308.24244022369385,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_random_620102_1796371675409767596.log",
+      "sha256": "b29e28e760356b4e0a09daa791dd22ceaf3961326702671cd68ea9504c1c7a51",
+      "cohort": "formal",
+      "mode": "random",
+      "start_unix": 1796371675.4097676,
+      "end_unix": 1796371788.273401,
+      "wall_s": 112.86363339424133,
+      "committed_episodes": 1
+    },
+    {
+      "log": "formal_top4_620000_1796317323625912385.log",
+      "sha256": "3678af7bf8847db287e335a93095657e9929efdf3414fda909285c2052a08546",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796317323.6259124,
+      "end_unix": 1796317610.05308,
+      "wall_s": 286.4271676540375,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620003_1796319046930223414.log",
+      "sha256": "f2b72e731150a929f67c8eb624dc7b5068c2e8bc9f8e90a8a279c569e13e2fd8",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796319046.9302235,
+      "end_unix": 1796319362.77685,
+      "wall_s": 315.84662652015686,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620006_1796320593919461941.log",
+      "sha256": "d1243f05841d6bcbb13d7d17097d4508a1a577de9452b927fa84db31cf83853b",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796320593.919462,
+      "end_unix": 1796320835.8994465,
+      "wall_s": 241.97998452186584,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620010_1796322308983053566.log",
+      "sha256": "1463fdcf4d622871098cfecd8ebafa02e038b4016b820cc2c5147b0075d438e9",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796322308.9830537,
+      "end_unix": 1796322623.9181094,
+      "wall_s": 314.93505573272705,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620013_1796324200406611319.log",
+      "sha256": "f89dca8652a18c81f9bb48021c40b275627439e97cde63cdd75f08d38b7fb0db",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796324200.4066112,
+      "end_unix": 1796324587.9425027,
+      "wall_s": 387.53589153289795,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620016_1796325947035703731.log",
+      "sha256": "eb4acf6638623de89bc018809909238b4160eeda485ba132be9c91916b54f3ae",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796325947.035704,
+      "end_unix": 1796326259.5027738,
+      "wall_s": 312.46706986427307,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620020_1796327666998378759.log",
+      "sha256": "db4e3a3036d7c83815ce7839ac41550c37027856c58de4d548d9be880f6d17a1",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796327666.9983788,
+      "end_unix": 1796328054.065678,
+      "wall_s": 387.06729912757874,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620023_1796329429699372304.log",
+      "sha256": "9daecdd5a04a49bc54c446e7b18518d7b8f50f1e33bb7f412d367e152d15facc",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796329429.6993723,
+      "end_unix": 1796329732.2386174,
+      "wall_s": 302.5392451286316,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620026_1796331290551141652.log",
+      "sha256": "28c95eedaded40a03614ccd12f19c101ee06d8ce6495d5f6f7911a85546dcaa7",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796331290.5511417,
+      "end_unix": 1796331599.0872083,
+      "wall_s": 308.536066532135,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620029_1796332763032524056.log",
+      "sha256": "56400b3aa0170c2fa27884ac0df7fcb1e706e95a69907d217b332e0777ccccdb",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796332763.032524,
+      "end_unix": 1796333011.7511399,
+      "wall_s": 248.71861577033997,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620032_1796334146198164145.log",
+      "sha256": "83bd7de25ac02b90a72b881059d94502a5941e9654eee723fdbc3e58f21aa6e9",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796334146.1981642,
+      "end_unix": 1796334457.0656288,
+      "wall_s": 310.8674645423889,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620035_1796335578884685171.log",
+      "sha256": "bd4d46603f32a1c12b6965cb3b296d4b1d99651e4588174a1c1a094678a0bd07",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796335578.884685,
+      "end_unix": 1796335885.465308,
+      "wall_s": 306.58062291145325,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620038_1796337312162641285.log",
+      "sha256": "eb8f441c952f9b37fd81674a4beddc758f0512b25e9366367a675b2aaceee493",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796337312.1626415,
+      "end_unix": 1796337697.5298998,
+      "wall_s": 385.367258310318,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620041_1796339111842809326.log",
+      "sha256": "dca083f481eb7abc1fc4ec3c6142a1983be76976bd54cb93202c73018ba4cfca",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796339111.8428094,
+      "end_unix": 1796339425.0847375,
+      "wall_s": 313.24192810058594,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620044_1796340660596431846.log",
+      "sha256": "c00f21034591f9094ad44cb743a3b6fd2df3ae2d46cbe2e70c8a502d26b92408",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796340660.596432,
+      "end_unix": 1796340907.4332979,
+      "wall_s": 246.83686590194702,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620048_1796342334389810836.log",
+      "sha256": "a42e5337cb8cf7a344e3a9587914300221ac2e515be15c744003fec9bde5c6d7",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796342334.389811,
+      "end_unix": 1796342642.6363366,
+      "wall_s": 308.24652552604675,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620051_1796344052070826711.log",
+      "sha256": "58d8b9698eec46ab07a7feda464c99bc632365787886a47fd6962a67c072fd08",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796344052.0708268,
+      "end_unix": 1796344369.2339764,
+      "wall_s": 317.1631495952606,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620054_1796345688690598661.log",
+      "sha256": "5185e676dd57882d6bc9de4e880e56a5dba2d2391ba4690864e652030d541096",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796345688.6905987,
+      "end_unix": 1796345926.9441984,
+      "wall_s": 238.25359964370728,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620057_1796347354681337951.log",
+      "sha256": "7d632841e64f58242146f08d2c4ec05da42ac3ca0ac00f723b1369b9f6c323f7",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796347354.6813378,
+      "end_unix": 1796347668.1738307,
+      "wall_s": 313.49249291419983,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620060_1796349157073306422.log",
+      "sha256": "74a6d39a052e8c45b6ba39786af79c77829c113232e4d9f042f0e71fa9eb8d97",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796349157.0733063,
+      "end_unix": 1796349411.9953814,
+      "wall_s": 254.92207503318787,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620063_1796350782414099570.log",
+      "sha256": "bb3fd24b6d5ab6b9cf727bb065d3ea6c607fddd19cd0d7de7232a28e82838218",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796350782.4140995,
+      "end_unix": 1796351091.5892618,
+      "wall_s": 309.17516231536865,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620066_1796352696132802746.log",
+      "sha256": "f8b043c788e742cd0402cdb8d2b4baf0fc9f02502ff8268314d2328980621228",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796352696.1328027,
+      "end_unix": 1796353008.7615442,
+      "wall_s": 312.62874150276184,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620069_1796354709033492105.log",
+      "sha256": "93ec6526ed967c4bb6c23e1d910acd8e7e5222e32ef7f65fed61d0b4b94473c4",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796354709.0334923,
+      "end_unix": 1796355085.2035522,
+      "wall_s": 376.1700599193573,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620072_1796356584171315197.log",
+      "sha256": "73c3f8780d561ec840f91d9fd9f5c41ae5e54ed312a8e7590f7c98bed431c94e",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796356584.1713152,
+      "end_unix": 1796356834.3174732,
+      "wall_s": 250.1461579799652,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620075_1796358359323869059.log",
+      "sha256": "3bebd302d79e66738839d35527ba660f7de69e173a374823c11b4f7680c343fb",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796358359.3238692,
+      "end_unix": 1796358598.9064217,
+      "wall_s": 239.58255243301392,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620078_1796359904982162589.log",
+      "sha256": "7f8a8e67b5486cecce6b0f672624c7ba97a54ccc3b2d1619345ab2127a218fc4",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796359904.9821627,
+      "end_unix": 1796360099.8668976,
+      "wall_s": 194.8847348690033,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620081_1796361561023448310.log",
+      "sha256": "f641b18ee87805c5569da2f0d87539383998d9b33e7d2951bd39c26d1d0132a1",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796361561.0234482,
+      "end_unix": 1796361801.3271835,
+      "wall_s": 240.30373525619507,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620084_1796363286078184199.log",
+      "sha256": "643e77c40f4bde4bd506940e42bf333871425e1e634df2530cde52c974f97916",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796363286.0781841,
+      "end_unix": 1796363673.7846248,
+      "wall_s": 387.70644068717957,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620087_1796364802786489867.log",
+      "sha256": "6ce1c475637df351f0cc649c6908753c470ff8017502ccd820b4f39491da25a0",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796364802.78649,
+      "end_unix": 1796364961.3309176,
+      "wall_s": 158.54442763328552,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620090_1796366351839385347.log",
+      "sha256": "bbb47e98b0240e300b2a9aec6f40a1dc4137dded46e11c76c5f30ec67775b805",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796366351.8393853,
+      "end_unix": 1796366660.8365886,
+      "wall_s": 308.99720335006714,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620093_1796367830988028748.log",
+      "sha256": "79170ce7517b04623ba4402247effb96ad3c037bb82fc77f2b4f877916836ef3",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796367830.9880288,
+      "end_unix": 1796368079.0820282,
+      "wall_s": 248.09399938583374,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620096_1796369549797938811.log",
+      "sha256": "a74f7b6246603f81d3a689749438533c3c5cd259d7d9d2ea8fe3e41ac62fd7d4",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796369549.7979386,
+      "end_unix": 1796369862.5458415,
+      "wall_s": 312.7479028701782,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620099_1796371059813942091.log",
+      "sha256": "a0b8631832e632387587bbc32c48d0dca66b42b39142876260edbdb9a7439510",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796371059.813942,
+      "end_unix": 1796371302.768093,
+      "wall_s": 242.95415115356445,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top4_620102_1796371997326782612.log",
+      "sha256": "81d6d45247b3e8b502040857dcc9d38c005072d81a962d0ac80072783ff064bc",
+      "cohort": "formal",
+      "mode": "top4",
+      "start_unix": 1796371997.3267827,
+      "end_unix": 1796372130.8717122,
+      "wall_s": 133.54492950439453,
+      "committed_episodes": 1
+    },
+    {
+      "log": "formal_top8_620000_1796317611095638909.log",
+      "sha256": "87486bf1a2330fccecf9681fda458785f2b23d3069af937feee7e91cbaa765e2",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796317611.0956388,
+      "end_unix": 1796317924.7057495,
+      "wall_s": 313.6101107597351,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620003_1796319363826535074.log",
+      "sha256": "612972463efec874c2710e0b99d9f9b1b45ce8bb3ce347c09c57a008c0b46b1b",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796319363.8265352,
+      "end_unix": 1796319680.0151083,
+      "wall_s": 316.18857312202454,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620006_1796320836939481064.log",
+      "sha256": "a31fbb49e2a3a23e0da14255483735c1ac55179a8440058cd01090fd8eb4e34c",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796320836.939481,
+      "end_unix": 1796321151.0721467,
+      "wall_s": 314.1326656341553,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620010_1796322624982103788.log",
+      "sha256": "adf7d8f437d6183f1148b6ac1195fe1fa3cf3fbfc6f41984f47b9c51e7f55010",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796322624.9821038,
+      "end_unix": 1796322864.4895751,
+      "wall_s": 239.5074713230133,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620013_1796324589032759261.log",
+      "sha256": "abf64c2f048a9da5f29cd4495bae5decd36de4588be78fa540c454010b752ddb",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796324589.0327592,
+      "end_unix": 1796324903.1833475,
+      "wall_s": 314.1505882740021,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620016_1796326260586252006.log",
+      "sha256": "8dd231e2300584a830f9119547914a17460d40cdc9723ace151998cb5c331857",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796326260.586252,
+      "end_unix": 1796326644.706665,
+      "wall_s": 384.12041306495667,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620020_1796328055163147179.log",
+      "sha256": "3a78b73ed70fbcd9faf96bfccb82bccb9925b891c578fd827c07b8c7c9dd186e",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796328055.1631472,
+      "end_unix": 1796328440.2540803,
+      "wall_s": 385.0909330844879,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620023_1796329733306865162.log",
+      "sha256": "55d3cffca49ce73396dcc398b764d6da489d8402f578295cb9a0273115e08023",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796329733.3068652,
+      "end_unix": 1796329962.1675055,
+      "wall_s": 228.8606402873993,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620026_1796331600158977913.log",
+      "sha256": "085fde4d5a721b12a143b6726c187dc7d5b1dece20a957020b3fadf3ecafe779",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796331600.1589777,
+      "end_unix": 1796331912.3290806,
+      "wall_s": 312.17010283470154,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620029_1796333012806877518.log",
+      "sha256": "bb679f5315ea03dfe3678285520a88f9643ede825f04aac26871a99b53c580ca",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796333012.8068774,
+      "end_unix": 1796333321.9637015,
+      "wall_s": 309.1568241119385,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620032_1796334458145665882.log",
+      "sha256": "139e6270b09b2acc279771f82c5825f416ec1ab33af258a95c53dbcb42ebe433",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796334458.145666,
+      "end_unix": 1796334696.9542296,
+      "wall_s": 238.80856370925903,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620035_1796335886549127712.log",
+      "sha256": "8ab6fa60fea80b7398ed8b42223926326fc6ef9b88afdf8ab0967b10f08c6beb",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796335886.5491276,
+      "end_unix": 1796336125.1238482,
+      "wall_s": 238.574720621109,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620038_1796337698642413787.log",
+      "sha256": "bba03cad25b579242abe4a0fb53b4c4285776e2d9aaa8fd7cde208ad84635934",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796337698.6424139,
+      "end_unix": 1796338026.1433256,
+      "wall_s": 327.5009117126465,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620041_1796339426171795829.log",
+      "sha256": "b85c703deb13d72565aa3cbfccd361a9f4f8cccf38ccccf0e3fc612374bbc173",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796339426.1717956,
+      "end_unix": 1796339738.875629,
+      "wall_s": 312.7038333415985,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620044_1796340908490024496.log",
+      "sha256": "ed3d93a4e508aea1ad90f96dc55f3828679a73ea5569b4c4beeb9a7d15143510",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796340908.4900246,
+      "end_unix": 1796341150.1553087,
+      "wall_s": 241.66528415679932,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620048_1796342643712107345.log",
+      "sha256": "acf79d4ab284817a1e9bd522a4aa2bd8094ac91ae05bf4d1365b7eb8d2e04367",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796342643.7121072,
+      "end_unix": 1796342963.6235573,
+      "wall_s": 319.9114501476288,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620051_1796344370322418466.log",
+      "sha256": "3446ac796901c6b243905b4fa29606680d38d444de10abf10349071592602a92",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796344370.3224185,
+      "end_unix": 1796344754.0604556,
+      "wall_s": 383.738037109375,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620054_1796345927998727922.log",
+      "sha256": "28cf38230e35d28868bde9859c95ce9922c101ca7053d3e9a1401dcb8bd3d866",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796345927.998728,
+      "end_unix": 1796346173.9300342,
+      "wall_s": 245.93130612373352,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620057_1796347669262298770.log",
+      "sha256": "639ebf9445c389623d01c3fcd923ac22477d7164e67db33c94985c0688ea56b7",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796347669.2622988,
+      "end_unix": 1796348053.2811043,
+      "wall_s": 384.0188055038452,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620060_1796349413065903196.log",
+      "sha256": "37a8cc76d4d6143c8ffdb04b6d81e07e08f77bd77d7aa26a36be0ee7e3ef9a0b",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796349413.0659032,
+      "end_unix": 1796349660.071326,
+      "wall_s": 247.00542283058167,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620063_1796351092677027848.log",
+      "sha256": "14f69ce2faccec0f898db595c9e6fd34af79c586ec937a9b2c76f032b6ec9fdb",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796351092.677028,
+      "end_unix": 1796351397.538922,
+      "wall_s": 304.8618941307068,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620066_1796353009857355532.log",
+      "sha256": "dace3e4f0a00bba2ce3b1e635fd010bf06fb3a0116865ff79a7cf1843dfa6328",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796353009.8573556,
+      "end_unix": 1796353395.0721262,
+      "wall_s": 385.2147705554962,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620069_1796355086318197900.log",
+      "sha256": "a7d614eb7eebd467efdb06b007d22c3e2473a05f4a0289470dce15e777d8842e",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796355086.318198,
+      "end_unix": 1796355466.608872,
+      "wall_s": 380.29067397117615,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620072_1796356835379604445.log",
+      "sha256": "4e36dadf8acd3462cdffe598f6c0b516d38654200e1a65de4519e585596f1f25",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796356835.3796046,
+      "end_unix": 1796357146.5633247,
+      "wall_s": 311.1837201118469,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620075_1796358599968364792.log",
+      "sha256": "2d6a8111757bb19fb8e8dcd8205c9a130e1b030190a0841069cce22f74e13323",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796358599.9683647,
+      "end_unix": 1796358920.3569646,
+      "wall_s": 320.3885998725891,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620078_1796360100910978355.log",
+      "sha256": "c2d44975f721b2a755f8523580b8206fb1a71088f4e4d9ddd6ceb34cac1eaad1",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796360100.9109783,
+      "end_unix": 1796360342.7609599,
+      "wall_s": 241.84998154640198,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620081_1796361802391069564.log",
+      "sha256": "82c7fea78a9bd76f4197a0ff11a9f8a71171d2bde291cede792b784efb9fc2f4",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796361802.3910694,
+      "end_unix": 1796362039.0215447,
+      "wall_s": 236.63047528266907,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620084_1796363674901842242.log",
+      "sha256": "de7640276980b74a9bd4c60c752fc620171e29c25bbd6a4b7a7670f7d5e72881",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796363674.901842,
+      "end_unix": 1796364062.2971666,
+      "wall_s": 387.39532446861267,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620087_1796364962367100190.log",
+      "sha256": "6f0723c50af90a70068b2e89fdd65041b3e6016ee14a85f86882186158b4b85d",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796364962.3671002,
+      "end_unix": 1796365196.8974168,
+      "wall_s": 234.53031659126282,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620090_1796366661927882225.log",
+      "sha256": "1fcd3919a6a5833db554350371235d274626c691f55af668f059d4bea34c9bcd",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796366661.9278822,
+      "end_unix": 1796366969.031829,
+      "wall_s": 307.1039469242096,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620093_1796368080150928884.log",
+      "sha256": "fcfda384cf6339427641c927caae31f6c8aab4503e8a0b6de3fac2a1fac49d2e",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796368080.150929,
+      "end_unix": 1796368392.4080818,
+      "wall_s": 312.2571527957916,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620096_1796369863638013321.log",
+      "sha256": "9f3788053eb87fc08e87edef9a9eb48181adc7206ed2ad08f7ff0a23fb8eb453",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796369863.6380134,
+      "end_unix": 1796370097.6313953,
+      "wall_s": 233.9933819770813,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620099_1796371303833459471.log",
+      "sha256": "fb7173f2ded65b38098700ec51a245e32e2bea20410803c53a2b4a9afc1e80f5",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796371303.8334594,
+      "end_unix": 1796371610.5652604,
+      "wall_s": 306.73180103302,
+      "committed_episodes": 3
+    },
+    {
+      "log": "formal_top8_620102_1796372131835600413.log",
+      "sha256": "7351c5d819d2c85cb6089ec82513dcfcc1e9a579fd3ce1267d5cf01c4abc7a2e",
+      "cohort": "formal",
+      "mode": "top8",
+      "start_unix": 1796372131.8356004,
+      "end_unix": 1796372264.8763695,
+      "wall_s": 133.0407691001892,
+      "committed_episodes": 1
+    },
+    {
+      "log": "smoke_max_720000_1796315041349209592.log",
+      "sha256": "d7e305af125b8985bca728a2e4c3a834d1795cca378de530a674afa694891659",
+      "cohort": "smoke",
+      "mode": "max",
+      "start_unix": 1796315041.3492095,
+      "end_unix": 1796315362.2998989,
+      "wall_s": 320.9506893157959,
+      "committed_episodes": 3
+    },
+    {
+      "log": "smoke_min_720000_1796315363355023224.log",
+      "sha256": "a3fde16b479556f14426da3f3cb98282e9d568e61fc2d33171040dd4af99dea8",
+      "cohort": "smoke",
+      "mode": "min",
+      "start_unix": 1796315363.3550231,
+      "end_unix": 1796315670.8574064,
+      "wall_s": 307.5023832321167,
+      "committed_episodes": 3
+    },
+    {
+      "log": "smoke_native_720000_1796314561281431525.log",
+      "sha256": "b07ffa2c4c274ffa551f49cb43df3ab4c078e98d6735f3ca4ccb4cfc50db0f0d",
+      "cohort": "smoke",
+      "mode": "native",
+      "start_unix": 1796314561.2814314,
+      "end_unix": 1796314621.568541,
+      "wall_s": 60.28710961341858,
+      "committed_episodes": 1
+    },
+    {
+      "log": "smoke_native_720000_1796314626447236502.log",
+      "sha256": "d267ad1eb461ea81536bf5372a93ad53c524b5390350a20cb11ad0e1d242f593",
+      "cohort": "smoke",
+      "mode": "native",
+      "start_unix": 1796314626.4472365,
+      "end_unix": 1796314770.5649433,
+      "wall_s": 144.11770677566528,
+      "committed_episodes": 3
+    },
+    {
+      "log": "smoke_random_720000_1796314771665846770.log",
+      "sha256": "c44a9576ea15e1756e00afc4ec7ade2bec385a71e395e260f618a0a83a2a5c23",
+      "cohort": "smoke",
+      "mode": "random",
+      "start_unix": 1796314771.6658468,
+      "end_unix": 1796315040.3148563,
+      "wall_s": 268.64900946617126,
+      "committed_episodes": 3
+    },
+    {
+      "log": "smoke_top4_720000_1796315671907904747.log",
+      "sha256": "39a06526857e49de035793c666a230239efa0b9fc94a28054a504a98411016c0",
+      "cohort": "smoke",
+      "mode": "top4",
+      "start_unix": 1796315671.9079049,
+      "end_unix": 1796315909.5600402,
+      "wall_s": 237.65213537216187,
+      "committed_episodes": 3
+    },
+    {
+      "log": "smoke_top8_720000_1796315910585280978.log",
+      "sha256": "676d0c2f34344f5041fe98affac6edacfb1a3142a8f14031d2314b153f42355b",
+      "cohort": "smoke",
+      "mode": "top8",
+      "start_unix": 1796315910.5852811,
+      "end_unix": 1796316228.6679738,
+      "wall_s": 318.0826926231384,
+      "committed_episodes": 3
+    }
+  ],
+  "formal_gpu_worker_hours": 15.504483440650834,
+  "smoke_gpu_worker_hours_including_debug": 0.46034492399957444,
+  "worker_hours_definition": "serial one-GPU worker wall time from per-worker dispatch timestamp to final log write, including worker startup and failed/retried attempts"
 }
